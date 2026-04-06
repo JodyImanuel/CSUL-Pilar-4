@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Entries_custom-text bold fa fa-angle-left fa-2x</name>
+   <tag></tag>
+   <elementGuidId>c422d304-0a39-4079-a010-ea25ff435862</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.custom-text.bold.fa.fa-angle-left.fa-2x</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='b3-b1-b4-b2-Content']/a/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>a3f0ebf3-2f6f-455d-961c-552965a3b6b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>custom-text bold fa fa-angle-left fa-2x</value>
+      <webElementGuid>a4982967-1276-46d6-b210-1a417196be72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-b1-b4-b2-Content&quot;)/a[1]/i[@class=&quot;custom-text bold fa fa-angle-left fa-2x&quot;]</value>
+      <webElementGuid>25b9172f-0b7b-41f6-968e-776b878622e3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-b1-b4-b2-Content']/a/i</value>
+      <webElementGuid>2f3d490b-c01a-472a-9bf0-40979b9e4d17</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div/div/div[3]/div/div/div[2]/div/div/a/i</value>
+      <webElementGuid>50637661-06c0-4f35-b108-3d59738b6ca5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Tanggal Reposses Cabang Pilih OpsiBANDU_d61dd3</name>
+   <tag></tag>
+   <elementGuidId>717348c1-fb71-44a0-bf1e-63f509a7300f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.card-filter</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='b3-b1-$b1']/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>cff92fcd-4550-4974-a7f8-4159da5aaaac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card-filter</value>
+      <webElementGuid>3c46add2-62a5-43d1-b534-b390727a5a3c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tanggal Reposses :ーCabang :Pilih OpsiBANDUNG ABU 1SURABAYA ABU 1SEMARANG RBU 1JAKARTA ABU 1JAKARTA ABU 2JAKARTA ABU 3PALEMBANG ABU 1JAKARTA ABU 4PEKANBARU ABU 1TANGERANG ABU 1BALI ABU 1JAMBI ABU 1NDF BANDUNGNDF KALIMALANGNDF ALAM SUTRANDF DENPASARNDF JOGLOMALANG RBU 1BANJARMASIN RBU 1KARAWANG RBU 1PONTIANAK RBUPALANGKARAYA RBUMAKASAR ABU 1SAMPIT RBUBATAM RBUStatus :Pilih OpsiBaruPenugasanDalam ProsesMenunggu PersetujuanDisetujuiDikembalikanTidak SelesaiCara Pembiayaan :Pilih OpsiFactoring with recourseFasilitas DanaInstallment FinancingSales and Lease BackFinance LeaseFasilitas Modal UsahaProject FinancingPembiayaan LainnyaSurat Pengakuan HutangStatus Asset :Pilih OpsiReleaseReposesPencarian :Pilih OpsiNo. KontrakNo. MOUNama DebiturLokasi Aset    Cari</value>
+      <webElementGuid>88b73a25-c1eb-4bfe-9780-36da418ac488</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-b1-$b1&quot;)/div[@class=&quot;card-filter&quot;]</value>
+      <webElementGuid>39c0fb9c-65b8-428a-87e8-96a73db4d557</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-b1-$b1']/div</value>
+      <webElementGuid>cdba68f4-e1e4-4623-9adf-392a1adb1859</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ops Risk RBU Supervisor'])[1]/following::div[17]</value>
+      <webElementGuid>cb5a27a4-847b-4f2c-a20c-634bef79c51f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TAUFAN MINANGGA NASUTION'])[1]/following::div[18]</value>
+      <webElementGuid>1c0886f5-70ac-4310-a913-fa86a93aa224</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div/div/div[3]/div/div/div/div/div/div/div</value>
+      <webElementGuid>8ce49462-60e9-4fa9-a172-0e0982ae8ef7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Tanggal Reposses :ーCabang :Pilih OpsiBANDUNG ABU 1SURABAYA ABU 1SEMARANG RBU 1JAKARTA ABU 1JAKARTA ABU 2JAKARTA ABU 3PALEMBANG ABU 1JAKARTA ABU 4PEKANBARU ABU 1TANGERANG ABU 1BALI ABU 1JAMBI ABU 1NDF BANDUNGNDF KALIMALANGNDF ALAM SUTRANDF DENPASARNDF JOGLOMALANG RBU 1BANJARMASIN RBU 1KARAWANG RBU 1PONTIANAK RBUPALANGKARAYA RBUMAKASAR ABU 1SAMPIT RBUBATAM RBUStatus :Pilih OpsiBaruPenugasanDalam ProsesMenunggu PersetujuanDisetujuiDikembalikanTidak SelesaiCara Pembiayaan :Pilih OpsiFactoring with recourseFasilitas DanaInstallment FinancingSales and Lease BackFinance LeaseFasilitas Modal UsahaProject FinancingPembiayaan LainnyaSurat Pengakuan HutangStatus Asset :Pilih OpsiReleaseReposesPencarian :Pilih OpsiNo. KontrakNo. MOUNama DebiturLokasi Aset    Cari' or . = 'Tanggal Reposses :ーCabang :Pilih OpsiBANDUNG ABU 1SURABAYA ABU 1SEMARANG RBU 1JAKARTA ABU 1JAKARTA ABU 2JAKARTA ABU 3PALEMBANG ABU 1JAKARTA ABU 4PEKANBARU ABU 1TANGERANG ABU 1BALI ABU 1JAMBI ABU 1NDF BANDUNGNDF KALIMALANGNDF ALAM SUTRANDF DENPASARNDF JOGLOMALANG RBU 1BANJARMASIN RBU 1KARAWANG RBU 1PONTIANAK RBUPALANGKARAYA RBUMAKASAR ABU 1SAMPIT RBUBATAM RBUStatus :Pilih OpsiBaruPenugasanDalam ProsesMenunggu PersetujuanDisetujuiDikembalikanTidak SelesaiCara Pembiayaan :Pilih OpsiFactoring with recourseFasilitas DanaInstallment FinancingSales and Lease BackFinance LeaseFasilitas Modal UsahaProject FinancingPembiayaan LainnyaSurat Pengakuan HutangStatus Asset :Pilih OpsiReleaseReposesPencarian :Pilih OpsiNo. KontrakNo. MOUNama DebiturLokasi Aset    Cari')]</value>
+      <webElementGuid>a2d633bc-1784-4da9-9f8d-cb3e5f93685b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

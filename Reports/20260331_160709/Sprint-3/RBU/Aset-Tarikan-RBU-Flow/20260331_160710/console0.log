@@ -1,0 +1,174 @@
+2026-03-31 16:07:17.508 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KSE-10.3.0\configuration\org.eclipse.osgi\132\0\.cp\resources\logback\logback-execution.xml
+2026-03-31 16:07:17.515 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-03-31 16:07:18.267 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-3/RBU/Aset-Tarikan-RBU-Flow
+2026-03-31 16:07:18.413 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-03-31 16:07:18.414 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-03-31 16:07:18.416 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-03-31 16:07:18.417 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-03-31 16:07:18.418 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-03-31 16:07:18.420 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.2.0
+2026-03-31 16:07:19.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 16:07:19.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff
+2026-03-31 16:07:19.881 DEBUG testcase.SPV-RBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-03-31 16:07:20.139 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 16:07:20.140 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-03-31 16:07:20.250 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-03-31 16:07:20.529 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-03-31 16:07:20.661 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Mar 31, 2026 4:07:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 31, 2026 4:07:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-03-31 16:07:24.110 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7275ecbd3530b84ea2acf5b38b17eee1
+2026-03-31 16:07:24.113 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-03-31 16:07:24.118 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-03-31 16:07:24.121 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-03-31 16:07:24.152 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-03-31 16:07:24.286 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-03-31 16:07:26.574 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 16:07:26.587 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 16:07:26.592 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-03-31 16:07:26.869 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-03-31 16:07:30.878 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-03-31 16:07:31.737 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-03-31 16:07:31.743 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-03-31 16:07:31.745 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-03-31 16:07:32.667 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-03-31 16:07:36.255 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-03-31 16:07:41.352 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-03-31 16:07:41.354 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 16:07:41.372 DEBUG testcase.SPV-RBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Monitoring  Review"))
+2026-03-31 16:07:42.149 DEBUG testcase.SPV-RBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Collection  Recovery"))
+2026-03-31 16:07:43.053 DEBUG testcase.SPV-RBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-03-31 16:07:44.025 DEBUG testcase.SPV-RBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "01-01-2026")
+2026-03-31 16:07:49.123 DEBUG testcase.SPV-RBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "01-03-2026")
+2026-03-31 16:07:50.380 DEBUG testcase.SPV-RBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-03-31 16:07:52.325 DEBUG testcase.SPV-RBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-03-31 16:07:53.625 DEBUG testcase.SPV-RBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-03-31 16:07:54.350 DEBUG testcase.SPV-RBU-Assign-Staff            - 10: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2"))
+2026-03-31 16:08:05.016 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-RBU-Assign-Staff.run(SPV-RBU-Assign-Staff:42)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1774948030904.run(TempTestSuite1774948030904.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div/table/tbody/tr[1]/td[1]/div/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Script1773721416467.run(Script1773721416467.groovy:42)
+	... 15 more
+)
+2026-03-31 16:08:05.025 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-RBU-Assign-Staff.run(SPV-RBU-Assign-Staff:42)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1774948030904.run(TempTestSuite1774948030904.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div/table/tbody/tr[1]/td[1]/div/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 21 more
+
+2026-03-31 16:08:05.038 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff
+2026-03-31 16:08:05.048 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 16:08:05.049 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/RBU/Staff-RBU-Assign-Task
+2026-03-31 16:08:05.207 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-03-31 16:08:05.243 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem2 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum2.pdf
+2026-03-31 16:08:05.658 DEBUG testcase.Staff-RBU-Assign-Task           - 1: callTestCase(findTestCase("Login/Staff-RBU"), [:], STOP_ON_FAILURE)
+2026-03-31 16:08:05.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 16:08:05.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-RBU
+2026-03-31 16:08:05.982 DEBUG testcase.Staff-RBU                       - 1: openBrowser("")
+2026-03-31 16:08:05.991 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-03-31 16:08:06.652 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-03-31 16:08:06.653 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Mar 31, 2026 4:08:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 31, 2026 4:08:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-03-31 16:08:07.863 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7823b4ec3808d3863ef67d10d7571fba
+2026-03-31 16:08:07.865 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-03-31 16:08:07.867 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-03-31 16:08:07.868 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-03-31 16:08:07.870 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-03-31 16:08:07.917 DEBUG testcase.Staff-RBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Ambil Foto_7</name>
+   <tag></tag>
+   <elementGuidId>18b45bbf-73b5-4f9e-9d75-1b80ca67f947</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[2]/div/div/div/div/div[1]/div/div/div/div/div[1]/form/div[1]/div[2]/div/div[2]/div/div/div[3]/div/form/div/div/div/div/div[1]/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>85dfa821-34ae-4ccc-baae-7049ca0d75cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>camera1 camera-absolute OSInline</value>
+      <webElementGuid>a00f2bf4-54c0-458d-a25f-de1709e6b61a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Ambil Foto</value>
+      <webElementGuid>cadaf3a6-66c0-4516-8d15-f0b63f282060</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-l2-102_1-l2-110_2-b2-b8-$b1&quot;)/div[@class=&quot;wrap-camera&quot;]/div[@class=&quot;full-width&quot;]/div[@class=&quot;camera1 camera-absolute OSInline&quot;]</value>
+      <webElementGuid>13fdaebd-edfd-433c-aecb-7b31d9eb9f03</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-l2-102_1-l2-110_2-b2-b8-$b1']/div/div/div</value>
+      <webElementGuid>97eba8ed-dbb3-4a5e-92da-77c35e5aca93</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[2]/following::div[10]</value>
+      <webElementGuid>f65d71d7-1b4d-43bb-8146-f73bb9fe6966</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Galeri'])[2]/following::div[11]</value>
+      <webElementGuid>3faf01f5-54f2-47eb-8989-a47780339e1f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kamera'])[3]/preceding::div[2]</value>
+      <webElementGuid>312afd13-7eed-4e24-adff-1490d77723e2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/div/div[3]/div/form/div/div/div/div/div/div/div</value>
+      <webElementGuid>6b6034b2-2581-4f1f-9486-6859a6abe66b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Ambil Foto' or . = 'Ambil Foto')]</value>
+      <webElementGuid>1440c8c5-b06c-43e2-9a28-c563fce9229a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

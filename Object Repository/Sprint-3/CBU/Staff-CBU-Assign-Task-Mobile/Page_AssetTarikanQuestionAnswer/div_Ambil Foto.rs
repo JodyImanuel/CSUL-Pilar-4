@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Ambil Foto</name>
+   <tag></tag>
+   <elementGuidId>657e2258-f6b7-4ba9-bc7b-a07a9658e295</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div[1]/div/div/div/div/div[1]/form/div[1]/div[2]/div/div[2]/div/div/div[1]/div/form/div/div/div/div/div[1]/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.camera1.camera-absolute.OSInline</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>77641662-f12d-4dc8-86eb-f8726c744456</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>camera1 camera-absolute OSInline</value>
+      <webElementGuid>96bd4396-d4d1-4920-aa05-72d732d1da77</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Ambil Foto</value>
+      <webElementGuid>da319c99-2ca2-4d5d-90bc-6c0bdcbd6aa1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-l2-13_1-l2-21_0-b2-b8-$b1&quot;)/div[@class=&quot;wrap-camera&quot;]/div[@class=&quot;full-width&quot;]/div[@class=&quot;camera1 camera-absolute OSInline&quot;]</value>
+      <webElementGuid>11c743d8-d5f3-4090-be05-bbab67a4ff62</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-l2-13_1-l2-21_0-b2-b8-$b1']/div/div/div</value>
+      <webElementGuid>75bc8d85-00ec-45bb-b211-2b99060fe042</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Foto Kunjungan'])[1]/following::div[13]</value>
+      <webElementGuid>3f81c48b-26cc-4a3b-a250-1a95372d1ea0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hasil Pemeriksaan RCU'])[1]/following::div[17]</value>
+      <webElementGuid>eac5dc7f-8a9d-49e0-b504-74320f15f446</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kamera'])[1]/preceding::div[2]</value>
+      <webElementGuid>864dfdf6-d706-4d25-9b17-2f76dd94cdf1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/div/div/div/form/div/div/div/div/div/div/div</value>
+      <webElementGuid>6a8f4f47-4b94-4c9b-bcfa-0259d32d5602</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Ambil Foto' or . = 'Ambil Foto')]</value>
+      <webElementGuid>39201e46-3239-40c3-b6e0-f7b372c60192</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

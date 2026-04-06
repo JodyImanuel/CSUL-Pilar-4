@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Batal</name>
+   <tag></tag>
+   <elementGuidId>20eef712-9179-4dbb-8be0-8576f4d72411</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='b3-l2-72_1-l2-80_0-b2-b8-b1-$b2']/div[3]/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.bold.font-size-h5.test</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>f094fd4a-9d67-4347-abc2-f11d1b0ff9a1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>bold font-size-h5 test</value>
+      <webElementGuid>f514bc49-52da-4d63-b630-de97bfdc7e50</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Batal</value>
+      <webElementGuid>2dae2abe-2529-4605-839b-9deec361cd97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-l2-72_1-l2-80_0-b2-b8-b1-$b2&quot;)/div[@class=&quot;margin-top-s padding-base text-align-center background-neutral-0&quot;]/span[@class=&quot;bold font-size-h5 test&quot;]</value>
+      <webElementGuid>1ad0f762-7943-4f63-98ab-c58cb1a4fdba</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-l2-72_1-l2-80_0-b2-b8-b1-$b2']/div[3]/span</value>
+      <webElementGuid>f4aae870-6d7d-43c9-b526-192c45238cac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Galeri'])[1]/following::span[1]</value>
+      <webElementGuid>c6440df0-d6f8-495f-84b8-a365a0aebabb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kamera'])[1]/following::span[2]</value>
+      <webElementGuid>378ba8ea-3fe2-40f1-9e44-35618ce75758</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ambil Foto'])[2]/preceding::span[4]</value>
+      <webElementGuid>efe047d7-7a62-46d1-9aa3-afc54e288a76</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kamera'])[2]/preceding::span[6]</value>
+      <webElementGuid>08c50a18-513c-4ea5-8ebc-0c5055267554</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Batal']/parent::*</value>
+      <webElementGuid>b5b47fd9-1394-44f1-8038-4faa51ecacbf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div/div[3]/span</value>
+      <webElementGuid>be736c12-bd83-49cb-ab56-0dac9c7fca30</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Batal' or . = 'Batal')]</value>
+      <webElementGuid>a0856aec-0e82-416d-a070-b36984b67bd2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Pemeriksaan Aset TarikanCBUP4.30326445D_6bddee</name>
+   <tag></tag>
+   <elementGuidId>859b7597-1c57-4b71-a92a-cf7b17d930ec</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.card.card--shadow-sm</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div[1]/div/div/div/div/div[2]/div/div/div/div/div[1]/div/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>7ff2b25b-6460-49ca-a376-5ccd1d3ef9d9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card card--shadow-sm</value>
+      <webElementGuid>b824309a-742c-4480-b20c-743baf15743b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pemeriksaan Aset TarikanCBU/P4.3/03/26/445Dalam ProsesTanggal Penugasan :  Lokasi Aset :  Cabang : Tanggal Reposes : No Kontrak : Nama Debitur : Tipe Tugas : 17/03/2026bjmSEMARANG24/05/201006-LS-0005680-001   AG*** REJ***Tugas Harian</value>
+      <webElementGuid>78d23b3f-515f-4017-8839-4151dffede78</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b4-l1-20_0-$b2&quot;)/div[@class=&quot;card card--shadow-sm&quot;]</value>
+      <webElementGuid>6fa352eb-2032-41de-b814-cde75e461d2c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b4-l1-20_0-$b2']/div</value>
+      <webElementGuid>ca195156-7014-405f-9dc3-b2f7a8e17fc5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Set'])[1]/following::div[6]</value>
+      <webElementGuid>95b0b072-29c0-4f80-a342-e3e8314eb64b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[1]/following::div[6]</value>
+      <webElementGuid>7cc89fd6-95ca-4cc0-9ddb-04490c9dc7c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div/div/div/div/div[2]/div/div/div/div</value>
+      <webElementGuid>353329c6-27ca-4f65-b499-0c52b1fbb743</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Pemeriksaan Aset TarikanCBU/P4.3/03/26/445Dalam ProsesTanggal Penugasan :  Lokasi Aset :  Cabang : Tanggal Reposes : No Kontrak : Nama Debitur : Tipe Tugas : 17/03/2026bjmSEMARANG24/05/201006-LS-0005680-001   AG*** REJ***Tugas Harian' or . = 'Pemeriksaan Aset TarikanCBU/P4.3/03/26/445Dalam ProsesTanggal Penugasan :  Lokasi Aset :  Cabang : Tanggal Reposes : No Kontrak : Nama Debitur : Tipe Tugas : 17/03/2026bjmSEMARANG24/05/201006-LS-0005680-001   AG*** REJ***Tugas Harian')]</value>
+      <webElementGuid>19bb8678-3d44-47dc-b6e9-3b74576bae11</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

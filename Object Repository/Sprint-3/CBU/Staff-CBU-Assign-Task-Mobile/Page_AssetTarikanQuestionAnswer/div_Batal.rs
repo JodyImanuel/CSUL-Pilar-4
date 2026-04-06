@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Batal</name>
+   <tag></tag>
+   <elementGuidId>2b448621-68b9-4bd2-93d6-81bf306afc6d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='b3-l2-72_1-l2-80_3-b2-b8-b1-$b2']/div[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4035b74e-388b-4935-99ab-ef2fe55ee50e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>margin-top-s padding-base text-align-center background-neutral-0</value>
+      <webElementGuid>79a7cb01-82a6-4d99-a24a-cf8da2276226</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Batal</value>
+      <webElementGuid>b8f743c9-8064-4461-b171-8e414f0c1f92</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-l2-72_1-l2-80_3-b2-b8-b1-$b2&quot;)/div[@class=&quot;margin-top-s padding-base text-align-center background-neutral-0&quot;]</value>
+      <webElementGuid>eda4f349-8f62-487e-af65-944c02550860</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-l2-72_1-l2-80_3-b2-b8-b1-$b2']/div[3]</value>
+      <webElementGuid>0084c7c7-46f4-40a3-b70c-45f72914d29b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Galeri'])[4]/following::div[1]</value>
+      <webElementGuid>257e5c14-c772-4776-9079-2c5f94790610</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kamera'])[4]/following::div[4]</value>
+      <webElementGuid>c29efd90-e2c3-413b-834e-c412969d5424</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ambil Foto'])[5]/preceding::div[2]</value>
+      <webElementGuid>5f5821de-615e-46cc-85a9-eaa619b612bf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/form/div/div/div/div/div[2]/div/div/div/div[3]</value>
+      <webElementGuid>8f1bccde-eb1e-4617-b02c-c6b698aeaaea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Batal' or . = 'Batal')]</value>
+      <webElementGuid>c6ab4817-73d8-41d9-8ea1-859def769cb8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

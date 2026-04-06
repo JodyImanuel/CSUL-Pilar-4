@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Skip to Content (Press Enter)Pemeriksaa_ca76a6</name>
+   <tag></tag>
+   <elementGuidId>a488987f-a34f-4dd4-9ddf-fa6af79ef038</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.active-screen.screen-container.slide-from-right-enter-done</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div[1]/div/div/div/div/div[1]/form/div[2]/div/button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>ea48da6f-e443-4336-9094-44993b281af2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>active-screen screen-container slide-from-right-enter-done</value>
+      <webElementGuid>37bbbf73-32e0-473d-aa94-63c1969d180c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Skip to Content (Press Enter)Pemeriksaan Aset TarikanHasil KunjunganTanggal Asset DitarikTanggal Masuk PoolKeberadaan UnitAdaTidak AdaLelangLokasi AsetKategori TemuanSelect OptionRENDAHSEDANGTINGGIHasil Pemeriksaan RCUFoto Kunjungan1. Foto tampak depanAmbil FotoKameraGaleriBatal2. Foto tampak belakangAmbil FotoKameraGaleriBatal3. Foto tampak kananAmbil FotoKameraGaleriBatal4. Foto tampak kiriAmbil FotoKameraGaleriBatal5. Foto selfieAmbil FotoKameraGaleriBatal6. Othersmax 4 fotoAmbil FotoKameraGaleriBatalSimpanApakah Anda Yakin Ingin Mengirimkan Hasil Survey IniKetika Sudah Disubmit maka anda tidak dapat mengubah data ini.CancelSubmitApakah Anda yakin akan keluar dari halaman survey?Jika anda keluar maka seluruh data yang anda isi akan terhapus.KeluarDraft</value>
+      <webElementGuid>f23d8582-edd1-4a10-9eb7-c53a24ca377a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;transitionContainer&quot;)/div[@class=&quot;active-screen screen-container slide-from-right-enter-done&quot;]</value>
+      <webElementGuid>87b814bc-ba12-4d3b-91ea-aba65c9ed190</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='transitionContainer']/div</value>
+      <webElementGuid>9b2032c7-975d-4b6f-990c-cddeb70bd387</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div</value>
+      <webElementGuid>bf2e05dd-6391-40b8-ae1a-ece5d386dd2f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Skip to Content (Press Enter)Pemeriksaan Aset TarikanHasil KunjunganTanggal Asset DitarikTanggal Masuk PoolKeberadaan UnitAdaTidak AdaLelangLokasi AsetKategori TemuanSelect OptionRENDAHSEDANGTINGGIHasil Pemeriksaan RCUFoto Kunjungan1. Foto tampak depanAmbil FotoKameraGaleriBatal2. Foto tampak belakangAmbil FotoKameraGaleriBatal3. Foto tampak kananAmbil FotoKameraGaleriBatal4. Foto tampak kiriAmbil FotoKameraGaleriBatal5. Foto selfieAmbil FotoKameraGaleriBatal6. Othersmax 4 fotoAmbil FotoKameraGaleriBatalSimpanApakah Anda Yakin Ingin Mengirimkan Hasil Survey IniKetika Sudah Disubmit maka anda tidak dapat mengubah data ini.CancelSubmitApakah Anda yakin akan keluar dari halaman survey?Jika anda keluar maka seluruh data yang anda isi akan terhapus.KeluarDraft' or . = 'Skip to Content (Press Enter)Pemeriksaan Aset TarikanHasil KunjunganTanggal Asset DitarikTanggal Masuk PoolKeberadaan UnitAdaTidak AdaLelangLokasi AsetKategori TemuanSelect OptionRENDAHSEDANGTINGGIHasil Pemeriksaan RCUFoto Kunjungan1. Foto tampak depanAmbil FotoKameraGaleriBatal2. Foto tampak belakangAmbil FotoKameraGaleriBatal3. Foto tampak kananAmbil FotoKameraGaleriBatal4. Foto tampak kiriAmbil FotoKameraGaleriBatal5. Foto selfieAmbil FotoKameraGaleriBatal6. Othersmax 4 fotoAmbil FotoKameraGaleriBatalSimpanApakah Anda Yakin Ingin Mengirimkan Hasil Survey IniKetika Sudah Disubmit maka anda tidak dapat mengubah data ini.CancelSubmitApakah Anda yakin akan keluar dari halaman survey?Jika anda keluar maka seluruh data yang anda isi akan terhapus.KeluarDraft')]</value>
+      <webElementGuid>af7b2205-6cb2-4d77-88c2-8acff0fe65fb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

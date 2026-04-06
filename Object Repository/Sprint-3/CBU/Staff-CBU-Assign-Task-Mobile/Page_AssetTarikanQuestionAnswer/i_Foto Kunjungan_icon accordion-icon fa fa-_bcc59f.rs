@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Foto Kunjungan_icon accordion-icon fa fa-_bcc59f</name>
+   <tag></tag>
+   <elementGuidId>a3f05d7e-ff22-4867-b4a4-a1fe095d62c1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div[1]/div/div/div/div/div[1]/form/div[1]/div[2]/div/div[1]/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#b3-l2-13_1-b1-Header > div.display-flex.justify-content-center.align-items-center.OSInline > i.icon.accordion-icon.fa.fa-angle-right.fa-4x</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>42073e2e-c1f4-4366-a18e-61559acdd92e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>icon accordion-icon fa fa-angle-right fa-4x</value>
+      <webElementGuid>c4aa4cc0-6774-489d-813e-2a720b7b4a83</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-l2-13_1-b1-Header&quot;)/div[@class=&quot;display-flex justify-content-center align-items-center  OSInline&quot;]/i[@class=&quot;icon accordion-icon fa fa-angle-right fa-4x&quot;]</value>
+      <webElementGuid>ad25e4cd-0c7b-44b6-b1f7-79144dd15c8b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-l2-13_1-b1-Header']/div[2]/i</value>
+      <webElementGuid>ac1877b2-ed3a-447d-a3c2-ad08eb4ed1d8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[2]/i</value>
+      <webElementGuid>42f21277-0606-4470-802f-738ced530dc2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

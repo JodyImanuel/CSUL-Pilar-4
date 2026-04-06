@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Hasil Kunjungan_icon accordion-icon fa fa_609333</name>
+   <tag></tag>
+   <elementGuidId>35e58462-d2d4-488f-a05e-51e2c2308274</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div[1]/div/div/div/div/div[1]/form/div[1]/div[1]/div/div[1]/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.icon.accordion-icon.fa.fa-angle-right.fa-4x</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>51a8d4aa-da11-4d75-bfab-b1db2263285e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>icon accordion-icon fa fa-angle-right fa-4x</value>
+      <webElementGuid>6f8193bc-ac4a-4985-af7a-793681c6abc0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-l2-13_0-b1-Header&quot;)/div[@class=&quot;display-flex justify-content-center align-items-center  OSInline&quot;]/i[@class=&quot;icon accordion-icon fa fa-angle-right fa-4x&quot;]</value>
+      <webElementGuid>cdec11fd-aee0-484a-8bd1-4d0e3d305aa3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-l2-13_0-b1-Header']/div[2]/i</value>
+      <webElementGuid>998d2aa3-d76c-4e0e-959d-d8942f5ebf23</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/i</value>
+      <webElementGuid>89ba0536-5469-444b-9143-ce0c133dff4a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

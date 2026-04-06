@@ -1,0 +1,294 @@
+2026-03-31 15:22:23.380 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KSE-10.3.0\configuration\org.eclipse.osgi\132\0\.cp\resources\logback\logback-execution.xml
+2026-03-31 15:22:23.399 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-03-31 15:22:25.046 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-3/CBU/Aset-Tarikan-CBU-Flow
+2026-03-31 15:22:25.400 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-03-31 15:22:25.405 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-03-31 15:22:25.408 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-03-31 15:22:25.410 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-03-31 15:22:25.410 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-03-31 15:22:25.414 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.2.0
+2026-03-31 15:22:27.005 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:22:27.005 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/CBU/SPV-CBU-Assign-Staff
+2026-03-31 15:22:28.508 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-03-31 15:22:28.940 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:22:28.940 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-03-31 15:22:29.167 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-03-31 15:22:29.800 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-03-31 15:22:30.012 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Mar 31, 2026 3:22:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 31, 2026 3:22:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-03-31 15:22:33.983 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = edbeb9fd25bdbafd79fb8ebda2513ee3
+2026-03-31 15:22:33.988 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-03-31 15:22:33.988 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-03-31 15:22:33.995 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-03-31 15:22:34.044 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-03-31 15:22:34.375 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-03-31 15:22:34.678 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 15:22:34.718 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 15:22:34.738 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-03-31 15:22:35.302 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-03-31 15:22:38.710 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-03-31 15:22:39.570 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-03-31 15:22:39.572 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-03-31 15:22:39.578 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-03-31 15:22:40.401 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-03-31 15:22:44.190 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-03-31 15:22:48.659 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-03-31 15:22:48.659 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:22:48.677 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Monitoring  Review"))
+2026-03-31 15:22:49.223 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Collection  Recovery"))
+2026-03-31 15:22:50.106 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-03-31 15:22:50.988 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "01-05-2010")
+2026-03-31 15:22:54.991 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "01-06-2010")
+2026-03-31 15:22:56.527 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "0", true)
+2026-03-31 15:22:58.230 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-03-31 15:22:59.978 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-03-31 15:23:00.916 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-197_0-Checkbox2"))
+2026-03-31 15:23:01.810 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign"))
+2026-03-31 15:23:02.657 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: waitForElementPresent(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/div_AssignmentPenugasanPilih OpsiIQBAL PUTR_a025ed"), 5)
+2026-03-31 15:23:03.108 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiIQBAL PUTRA TAWAKALGIANDI _5675aa"), "0", true)
+2026-03-31 15:23:04.495 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1"))
+2026-03-31 15:23:05.050 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "1", true)
+2026-03-31 15:23:12.148 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-03-31 15:23:12.902 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/CBU/SPV-CBU-Assign-Staff
+2026-03-31 15:23:12.914 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:23:12.914 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/CBU/Staff-CBU-Assign-Task
+2026-03-31 15:23:13.097 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-03-31 15:23:13.131 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem2 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum2.pdf
+2026-03-31 15:23:13.660 DEBUG testcase.Staff-CBU-Assign-Task           - 1: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-03-31 15:23:13.739 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:23:13.739 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-03-31 15:23:13.921 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-03-31 15:23:13.927 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-03-31 15:23:14.692 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-03-31 15:23:14.694 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Mar 31, 2026 3:23:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 31, 2026 3:23:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-03-31 15:23:15.797 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6dbbb32294041aad30dac24c490789cf
+2026-03-31 15:23:15.798 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-03-31 15:23:15.799 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-03-31 15:23:15.799 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-03-31 15:23:15.802 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-03-31 15:23:15.853 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-03-31 15:23:19.608 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 15:23:19.613 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 15:23:19.613 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-03-31 15:23:19.840 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-03-31 15:23:23.446 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-03-31 15:23:24.261 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-03-31 15:23:24.267 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: delay(15)
+2026-03-31 15:23:24.269 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-03-31 15:23:25.127 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-03-31 15:23:28.319 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-03-31 15:23:31.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-03-31 15:23:31.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:23:31.200 DEBUG testcase.Staff-CBU-Assign-Task           - 2: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/div_Monitoring  Review"))
+2026-03-31 15:23:31.669 DEBUG testcase.Staff-CBU-Assign-Task           - 3: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/div_Collection  Recovery"))
+2026-03-31 15:23:32.394 DEBUG testcase.Staff-CBU-Assign-Task           - 4: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-03-31 15:23:33.514 DEBUG testcase.Staff-CBU-Assign-Task           - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "0", true)
+2026-03-31 15:23:37.419 DEBUG testcase.Staff-CBU-Assign-Task           - 6: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "0", true)
+2026-03-31 15:23:37.421 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "0", true)
+2026-03-31 15:23:37.426 DEBUG testcase.Staff-CBU-Assign-Task           - 7: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Cari"))
+2026-03-31 15:23:38.183 DEBUG testcase.Staff-CBU-Assign-Task           - 8: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-03-31 15:23:39.104 DEBUG testcase.Staff-CBU-Assign-Task           - 9: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Detail Kontrak_osui-accordion-item__ico_c862e2"))
+2026-03-31 15:23:41.382 DEBUG testcase.Staff-CBU-Assign-Task           - 10: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Detail Asset_osui-accordion-item__icon _b037ec"))
+2026-03-31 15:23:41.990 DEBUG testcase.Staff-CBU-Assign-Task           - 11: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail"))
+2026-03-31 15:23:41.996 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail"))
+2026-03-31 15:23:42.000 DEBUG testcase.Staff-CBU-Assign-Task           - 12: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.004 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.008 DEBUG testcase.Staff-CBU-Assign-Task           - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.013 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.015 DEBUG testcase.Staff-CBU-Assign-Task           - 14: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.018 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.022 DEBUG testcase.Staff-CBU-Assign-Task           - 15: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.025 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.030 DEBUG testcase.Staff-CBU-Assign-Task           - 16: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.035 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.038 DEBUG testcase.Staff-CBU-Assign-Task           - 17: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.044 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.047 DEBUG testcase.Staff-CBU-Assign-Task           - 18: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.055 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.065 DEBUG testcase.Staff-CBU-Assign-Task           - 19: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.072 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.078 DEBUG testcase.Staff-CBU-Assign-Task           - 20: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_1"))
+2026-03-31 15:23:42.084 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_1"))
+2026-03-31 15:23:42.088 DEBUG testcase.Staff-CBU-Assign-Task           - 21: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.096 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.100 DEBUG testcase.Staff-CBU-Assign-Task           - 22: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "1", true)
+2026-03-31 15:23:42.103 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "1", true)
+2026-03-31 15:23:42.108 DEBUG testcase.Staff-CBU-Assign-Task           - 23: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.RendahSedangTinggi"), "0", true)
+2026-03-31 15:23:42.110 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.RendahSedangTinggi"), "0", true)
+2026-03-31 15:23:42.113 DEBUG testcase.Staff-CBU-Assign-Task           - 24: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan_1"), "Tidak sesuai")
+2026-03-31 15:23:42.120 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan_1"), "Tidak sesuai")
+2026-03-31 15:23:42.122 DEBUG testcase.Staff-CBU-Assign-Task           - 25: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_2"))
+2026-03-31 15:23:42.128 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_2"))
+2026-03-31 15:23:42.132 DEBUG testcase.Staff-CBU-Assign-Task           - 26: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem1)
+2026-03-31 15:23:42.136 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem1)
+2026-03-31 15:23:42.137 DEBUG testcase.Staff-CBU-Assign-Task           - 27: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem2)
+2026-03-31 15:23:42.142 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem2)
+2026-03-31 15:23:42.144 DEBUG testcase.Staff-CBU-Assign-Task           - 28: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_3"))
+2026-03-31 15:23:42.151 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_3"))
+2026-03-31 15:23:42.153 DEBUG testcase.Staff-CBU-Assign-Task           - 29: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan_1"))
+2026-03-31 15:23:42.161 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan_1"))
+2026-03-31 15:23:42.163 DEBUG testcase.Staff-CBU-Assign-Task           - 30: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_2"))
+2026-03-31 15:23:42.165 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_2"))
+2026-03-31 15:23:42.168 DEBUG testcase.Staff-CBU-Assign-Task           - 31: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.173 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.176 DEBUG testcase.Staff-CBU-Assign-Task           - 32: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.180 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.182 DEBUG testcase.Staff-CBU-Assign-Task           - 33: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.186 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.190 DEBUG testcase.Staff-CBU-Assign-Task           - 34: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.196 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.198 DEBUG testcase.Staff-CBU-Assign-Task           - 35: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.200 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.201 DEBUG testcase.Staff-CBU-Assign-Task           - 36: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.211 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.213 DEBUG testcase.Staff-CBU-Assign-Task           - 37: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.215 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.217 DEBUG testcase.Staff-CBU-Assign-Task           - 38: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.218 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.222 DEBUG testcase.Staff-CBU-Assign-Task           - 39: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_3"))
+2026-03-31 15:23:42.227 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_3"))
+2026-03-31 15:23:42.229 DEBUG testcase.Staff-CBU-Assign-Task           - 40: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.233 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.236 DEBUG testcase.Staff-CBU-Assign-Task           - 41: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "1", true)
+2026-03-31 15:23:42.238 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "1", true)
+2026-03-31 15:23:42.241 DEBUG testcase.Staff-CBU-Assign-Task           - 42: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.RendahSedangTinggi"), "0", true)
+2026-03-31 15:23:42.248 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.RendahSedangTinggi"), "0", true)
+2026-03-31 15:23:42.249 DEBUG testcase.Staff-CBU-Assign-Task           - 43: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan_1"), "Tidak sesuai")
+2026-03-31 15:23:42.253 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan_1"), "Tidak sesuai")
+2026-03-31 15:23:42.257 DEBUG testcase.Staff-CBU-Assign-Task           - 44: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_2"))
+2026-03-31 15:23:42.259 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_2"))
+2026-03-31 15:23:42.262 DEBUG testcase.Staff-CBU-Assign-Task           - 45: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem1)
+2026-03-31 15:23:42.270 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem1)
+2026-03-31 15:23:42.278 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem2)
+2026-03-31 15:23:42.273 DEBUG testcase.Staff-CBU-Assign-Task           - 46: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem2)
+2026-03-31 15:23:42.281 DEBUG testcase.Staff-CBU-Assign-Task           - 47: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_3"))
+2026-03-31 15:23:42.283 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_3"))
+2026-03-31 15:23:42.288 DEBUG testcase.Staff-CBU-Assign-Task           - 48: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan_1"))
+2026-03-31 15:23:42.294 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan_1"))
+2026-03-31 15:23:42.295 DEBUG testcase.Staff-CBU-Assign-Task           - 49: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_4"))
+2026-03-31 15:23:42.298 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_4"))
+2026-03-31 15:23:42.302 DEBUG testcase.Staff-CBU-Assign-Task           - 50: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.308 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.311 DEBUG testcase.Staff-CBU-Assign-Task           - 51: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.313 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.318 DEBUG testcase.Staff-CBU-Assign-Task           - 52: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.320 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.324 DEBUG testcase.Staff-CBU-Assign-Task           - 53: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.330 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.333 DEBUG testcase.Staff-CBU-Assign-Task           - 54: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.335 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.338 DEBUG testcase.Staff-CBU-Assign-Task           - 55: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.341 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.343 DEBUG testcase.Staff-CBU-Assign-Task           - 56: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.348 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.348 DEBUG testcase.Staff-CBU-Assign-Task           - 57: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.352 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.354 DEBUG testcase.Staff-CBU-Assign-Task           - 58: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_5"))
+2026-03-31 15:23:42.357 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_5"))
+2026-03-31 15:23:42.364 DEBUG testcase.Staff-CBU-Assign-Task           - 59: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.369 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.372 DEBUG testcase.Staff-CBU-Assign-Task           - 60: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.378 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.382 DEBUG testcase.Staff-CBU-Assign-Task           - 61: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.388 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.388 DEBUG testcase.Staff-CBU-Assign-Task           - 62: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.396 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.398 DEBUG testcase.Staff-CBU-Assign-Task           - 63: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.402 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.404 DEBUG testcase.Staff-CBU-Assign-Task           - 64: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.409 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.411 DEBUG testcase.Staff-CBU-Assign-Task           - 65: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.414 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.416 DEBUG testcase.Staff-CBU-Assign-Task           - 66: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.418 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.420 DEBUG testcase.Staff-CBU-Assign-Task           - 67: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_6"))
+2026-03-31 15:23:42.420 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_6"))
+2026-03-31 15:23:42.428 DEBUG testcase.Staff-CBU-Assign-Task           - 68: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.430 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.430 DEBUG testcase.Staff-CBU-Assign-Task           - 69: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.434 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.438 DEBUG testcase.Staff-CBU-Assign-Task           - 70: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.442 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.444 DEBUG testcase.Staff-CBU-Assign-Task           - 71: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.445 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.447 DEBUG testcase.Staff-CBU-Assign-Task           - 72: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.453 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.454 DEBUG testcase.Staff-CBU-Assign-Task           - 73: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.456 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.478 DEBUG testcase.Staff-CBU-Assign-Task           - 74: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.488 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.497 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.491 DEBUG testcase.Staff-CBU-Assign-Task           - 75: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.498 DEBUG testcase.Staff-CBU-Assign-Task           - 76: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_7"))
+2026-03-31 15:23:42.502 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_7"))
+2026-03-31 15:23:42.506 DEBUG testcase.Staff-CBU-Assign-Task           - 77: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.514 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-03-31 15:23:42.514 DEBUG testcase.Staff-CBU-Assign-Task           - 78: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.516 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-03-31 15:23:42.518 DEBUG testcase.Staff-CBU-Assign-Task           - 79: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.520 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-03-31 15:23:42.522 DEBUG testcase.Staff-CBU-Assign-Task           - 80: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.530 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-03-31 15:23:42.530 DEBUG testcase.Staff-CBU-Assign-Task           - 81: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.532 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-03-31 15:23:42.535 DEBUG testcase.Staff-CBU-Assign-Task           - 82: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.538 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-03-31 15:23:42.538 DEBUG testcase.Staff-CBU-Assign-Task           - 83: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.544 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-03-31 15:23:42.547 DEBUG testcase.Staff-CBU-Assign-Task           - 84: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.550 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-03-31 15:23:42.550 DEBUG testcase.Staff-CBU-Assign-Task           - 85: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_PEMERIKSAAN ASET TARIKAN"))
+2026-03-31 15:23:43.342 DEBUG testcase.Staff-CBU-Assign-Task           - 86: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Pemeriksaan Aset Tarikan_osui-accordion_8bca7f"))
+2026-03-31 15:23:44.179 DEBUG testcase.Staff-CBU-Assign-Task           - 87: delay(60)
+2026-03-31 15:23:44.185 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: delay(60)
+2026-03-31 15:23:44.186 DEBUG testcase.Staff-CBU-Assign-Task           - 88: refresh()
+2026-03-31 15:23:44.188 WARN  testcase.Staff-CBU-Assign-Task           - SKIPPED NOT_RUN: refresh()
+2026-03-31 15:23:44.190 DEBUG testcase.Staff-CBU-Assign-Task           - 89: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Submit"))
+2026-03-31 15:23:44.844 DEBUG testcase.Staff-CBU-Assign-Task           - 90: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Submit_1"))
+2026-03-31 15:23:45.603 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/CBU/Staff-CBU-Assign-Task
+2026-03-31 15:23:45.611 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:23:45.611 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/CBU/SPV-CBU-Persetujuan
+2026-03-31 15:23:45.852 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-03-31 15:23:45.932 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:23:45.932 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-03-31 15:23:46.001 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-03-31 15:23:46.012 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-03-31 15:23:46.625 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-03-31 15:23:46.627 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Mar 31, 2026 3:23:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 31, 2026 3:23:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-03-31 15:23:48.274 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1d0d646566caf8f830491750a862cf36
+2026-03-31 15:23:48.275 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-03-31 15:23:48.278 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-03-31 15:23:48.278 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-03-31 15:23:48.278 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-03-31 15:23:48.334 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-03-31 15:23:51.472 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 15:23:51.474 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-03-31 15:23:51.478 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-03-31 15:23:51.667 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-03-31 15:23:55.957 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-03-31 15:23:56.701 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-03-31 15:23:56.701 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-03-31 15:23:56.701 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-03-31 15:23:57.603 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-03-31 15:24:00.883 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-03-31 15:24:04.230 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-03-31 15:24:04.230 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-03-31 15:24:04.233 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_Dashboard/div_Persetujuan"))
+2026-03-31 15:24:04.728 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_Dashboard/div_Collection  Recovery"))
+2026-03-31 15:24:05.693 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-03-31 15:24:06.508 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/input_Tanggal Penugasan_b3-b1-b1-StartDate"), "17-03-2026")
+2026-03-31 15:24:09.481 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/input__b3-b1-b1-EndDate"), "18-03-2026")
+2026-03-31 15:24:11.042 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "0", true)
+2026-03-31 15:24:12.572 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/button_Cari"))
+2026-03-31 15:24:13.356 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/button_Persetujuan"))
