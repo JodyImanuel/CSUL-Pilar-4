@@ -53,3 +53,5 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari'))
 
+WebUI.delay(3)
+

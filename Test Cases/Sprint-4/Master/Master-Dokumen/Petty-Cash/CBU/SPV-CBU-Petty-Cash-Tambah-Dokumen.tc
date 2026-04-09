@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-CBU-Petty-Cash-Tambah-Dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>43936a8b-bf8e-48bf-a078-242864dfacb4</testCaseGuid>
+</TestCaseEntity>

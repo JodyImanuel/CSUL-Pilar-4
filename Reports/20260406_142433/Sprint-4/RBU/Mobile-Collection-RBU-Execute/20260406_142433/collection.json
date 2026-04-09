@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/Sprint-4/RBU/Mobile-Collection-RBU-Execute",
+  "name": "Mobile-Collection-RBU-Execute",
+  "reportFolder": "C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260406_142433\\Sprint-4\\RBU\\Mobile-Collection-RBU-Execute\\20260406_142433",
+  "startTime": 1775460278801,
+  "endTime": 1775460541964,
+  "totalPassedTestCases": "5",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "1",
+  "totalTestCases": "6",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

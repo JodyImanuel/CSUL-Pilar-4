@@ -1,0 +1,481 @@
+2026-04-07 14:01:59.413 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KSE-10.3.0\configuration\org.eclipse.osgi\132\0\.cp\resources\logback\logback-execution.xml
+2026-04-07 14:01:59.422 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-07 14:02:00.166 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-3/CBU/Aset-Tarikan-Tambah-Aset-CBU
+2026-04-07 14:02:00.296 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-07 14:02:00.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-07 14:02:00.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-07 14:02:00.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-07 14:02:00.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-04-07 14:02:00.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.2.0
+2026-04-07 14:02:01.006 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:02:01.006 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/CBU/Staff-CBU-Tambah-Asset
+2026-04-07 14:02:01.626 DEBUG testcase.Staff-CBU-Tambah-Asset          - 1: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-07 14:02:01.838 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:02:01.838 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-07 14:02:01.938 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-07 14:02:02.166 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-07 14:02:02.268 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Apr 07, 2026 2:02:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 07, 2026 2:02:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-04-07 14:02:04.392 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3eaf28d13e424bc67f9550567e672538
+2026-04-07 14:02:04.392 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-07 14:02:04.392 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-07 14:02:04.392 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-04-07 14:02:04.409 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-07 14:02:04.472 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:02:04.476 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:02:04.476 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-07 14:02:07.289 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-07 14:02:07.375 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-07 14:02:11.023 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-07 14:02:12.402 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-07 14:02:27.434 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-07 14:02:27.834 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-07 14:02:33.642 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-07 14:02:37.311 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-07 14:02:37.311 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:02:37.322 DEBUG testcase.Staff-CBU-Tambah-Asset          - 2: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/div_Monitoring  Review (1)"))
+2026-04-07 14:02:37.686 DEBUG testcase.Staff-CBU-Tambah-Asset          - 3: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/div_Collection  Recovery (1)"))
+2026-04-07 14:02:38.306 DEBUG testcase.Staff-CBU-Tambah-Asset          - 4: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/a_Pemeriksaan Aset Tarikan (1)"))
+2026-04-07 14:02:39.245 DEBUG testcase.Staff-CBU-Tambah-Asset          - 5: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Pemeriksaan Aset"))
+2026-04-07 14:02:42.909 DEBUG testcase.Staff-CBU-Tambah-Asset          - 6: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_No Kontrak_b3-b2-b6-Input_NoKontrak2_1"))
+2026-04-07 14:02:43.411 DEBUG testcase.Staff-CBU-Tambah-Asset          - 7: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_No. Kontrak_b3-b2-b6-Input_NoKontrak"), "06-LS-0005680-001")
+2026-04-07 14:02:44.386 DEBUG testcase.Staff-CBU-Tambah-Asset          - 8: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Cari_1"))
+2026-04-07 14:02:44.769 DEBUG testcase.Staff-CBU-Tambah-Asset          - 9: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Tambah"))
+2026-04-07 14:02:45.446 DEBUG testcase.Staff-CBU-Tambah-Asset          - 10: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Tanggal Repossess_b3-b2-b6-Input_Tang_4f39bc"), "07-04-2026")
+2026-04-07 14:02:46.151 DEBUG testcase.Staff-CBU-Tambah-Asset          - 11: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Asset_b3-b2-b6-Input_Asset"), "BUMA-TRUCK-6X4 TIPPER TEST")
+2026-04-07 14:02:46.916 DEBUG testcase.Staff-CBU-Tambah-Asset          - 12: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih Opsi.machineriesland and build_ae3337"), "4", true)
+2026-04-07 14:02:47.987 DEBUG testcase.Staff-CBU-Tambah-Asset          - 13: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_serial no_b3-b2-b6-Input_NoSerial1"), "LZK12345123512")
+2026-04-07 14:02:48.948 DEBUG testcase.Staff-CBU-Tambah-Asset          - 14: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_engine no_b3-b2-b6-Input_NoSerial2"), "335241345134")
+2026-04-07 14:02:49.678 DEBUG testcase.Staff-CBU-Tambah-Asset          - 15: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Tahun Aset_b3-b2-b6-Input_TahunAset"), "2010")
+2026-04-07 14:02:50.399 DEBUG testcase.Staff-CBU-Tambah-Asset          - 16: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Lokasi Aset_b3-b2-b6-Input_LokasiAset"), "Semarang")
+2026-04-07 14:02:51.141 DEBUG testcase.Staff-CBU-Tambah-Asset          - 17: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Tambahkan"))
+2026-04-07 14:02:51.499 DEBUG testcase.Staff-CBU-Tambah-Asset          - 18: verifyElementPresent(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/div_Apakah Anda yakin ingin menambahkan ase_76904b"), 5)
+2026-04-07 14:02:52.073 DEBUG testcase.Staff-CBU-Tambah-Asset          - 19: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Tambahkan_1"))
+2026-04-07 14:02:52.450 DEBUG testcase.Staff-CBU-Tambah-Asset          - 20: delay(2)
+2026-04-07 14:02:54.475 DEBUG testcase.Staff-CBU-Tambah-Asset          - 21: closeBrowser()
+2026-04-07 14:02:55.007 DEBUG testcase.Staff-CBU-Tambah-Asset          - 22: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-07 14:02:55.092 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:02:55.092 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-07 14:02:55.171 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-07 14:02:55.176 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-07 14:02:55.176 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Apr 07, 2026 2:02:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 07, 2026 2:02:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-04-07 14:02:56.756 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 72093eeec88b0fb55a77dd3270095f86
+2026-04-07 14:02:56.757 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-07 14:02:56.757 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-07 14:02:56.757 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-04-07 14:02:56.758 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-07 14:02:56.785 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:02:56.787 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:02:56.790 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-07 14:02:59.568 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-07 14:02:59.689 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-07 14:03:04.977 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-07 14:03:06.247 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-07 14:03:21.263 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-07 14:03:24.606 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-07 14:03:31.506 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-07 14:03:40.000 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-07 14:03:40.000 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:03:40.006 DEBUG testcase.Staff-CBU-Tambah-Asset          - 23: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/div_Monitoring  Review"))
+2026-04-07 14:03:44.325 DEBUG testcase.Staff-CBU-Tambah-Asset          - 24: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/div_Collection  Recovery"))
+2026-04-07 14:03:44.896 DEBUG testcase.Staff-CBU-Tambah-Asset          - 25: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-07 14:03:46.079 DEBUG testcase.Staff-CBU-Tambah-Asset          - 26: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "07-04-2026")
+2026-04-07 14:03:52.496 DEBUG testcase.Staff-CBU-Tambah-Asset          - 27: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "07-04-2026")
+2026-04-07 14:03:53.472 DEBUG testcase.Staff-CBU-Tambah-Asset          - 28: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7"), "14", true)
+2026-04-07 14:03:54.881 DEBUG testcase.Staff-CBU-Tambah-Asset          - 29: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-04-07 14:03:56.042 DEBUG testcase.Staff-CBU-Tambah-Asset          - 30: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Cari"))
+2026-04-07 14:03:56.646 DEBUG testcase.Staff-CBU-Tambah-Asset          - 31: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-164_0-Checkbox2"))
+2026-04-07 14:03:57.476 DEBUG testcase.Staff-CBU-Tambah-Asset          - 32: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Assign"))
+2026-04-07 14:03:58.098 DEBUG testcase.Staff-CBU-Tambah-Asset          - 33: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih OpsiIQBAL PUTRA TAWAKALGIANDI _5675aa"), "0", true)
+2026-04-07 14:03:59.206 DEBUG testcase.Staff-CBU-Tambah-Asset          - 34: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Assign_1"))
+2026-04-07 14:03:59.561 DEBUG testcase.Staff-CBU-Tambah-Asset          - 35: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "1", true)
+2026-04-07 14:04:05.893 DEBUG testcase.Staff-CBU-Tambah-Asset          - 36: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Cari"))
+2026-04-07 14:04:06.455 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/CBU/Staff-CBU-Tambah-Asset
+2026-04-07 14:04:06.477 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:04:06.477 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/CBU/Staff-CBU-Assign-Task
+2026-04-07 14:04:06.580 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-07 14:04:06.596 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem2 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum2.pdf
+2026-04-07 14:04:06.816 DEBUG testcase.Staff-CBU-Assign-Task           - 1: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-07 14:04:06.883 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:04:06.886 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-07 14:04:06.900 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-07 14:04:06.900 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-07 14:04:07.302 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-07 14:04:07.303 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Apr 07, 2026 2:04:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 07, 2026 2:04:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-04-07 14:04:08.650 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d082757aa16b5d889a53c0c5e88b1336
+2026-04-07 14:04:08.651 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-07 14:04:08.651 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-07 14:04:08.652 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-04-07 14:04:08.652 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-07 14:04:08.678 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:04:08.677 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:04:08.679 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-07 14:04:11.626 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-07 14:04:11.720 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-07 14:04:16.208 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-07 14:04:17.182 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-07 14:04:32.192 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-07 14:04:32.561 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-07 14:04:49.336 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to double click on object 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to double click on object 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.doubleClick(DoubleClickKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.execute(DoubleClickKeyword.groovy:67)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.doubleClick(WebUiBuiltInKeywords.groovy:828)
+	at Staff-CBU.run(Staff-CBU:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseMain.runTestCase(TestCaseMain.java:151)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:59)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.call(CallTestCaseKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.callTestCase(CallTestCaseKeyword.groovy:81)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.execute(CallTestCaseKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.keyword.BuiltinKeywords.callTestCase(BuiltinKeywords.groovy:310)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at Staff-CBU-Assign-Task.run(Staff-CBU-Assign-Task:20)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1775545311417.run(TempTestSuite1775545311417.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div[3]/div/div/div/a/div[1]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword$_doubleClick_closure1.doCall(DoubleClickKeyword.groovy:81)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.doubleClick(DoubleClickKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.execute(DoubleClickKeyword.groovy:67)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.doubleClick(WebUiBuiltInKeywords.groovy:828)
+	at Script1773720834230.run(Script1773720834230.groovy:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseMain.runTestCase(TestCaseMain.java:151)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:59)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.call(CallTestCaseKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.callTestCase(CallTestCaseKeyword.groovy:81)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.execute(CallTestCaseKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.keyword.BuiltinKeywords.callTestCase(BuiltinKeywords.groovy:310)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at Script1773733683423.run(Script1773733683423.groovy:20)
+	... 15 more
+)
+2026-04-07 14:04:49.346 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Login/Staff-CBU FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to double click on object 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.doubleClick(DoubleClickKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.execute(DoubleClickKeyword.groovy:67)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.doubleClick(WebUiBuiltInKeywords.groovy:828)
+	at Staff-CBU.run(Staff-CBU:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseMain.runTestCase(TestCaseMain.java:151)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:59)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.call(CallTestCaseKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.callTestCase(CallTestCaseKeyword.groovy:81)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.execute(CallTestCaseKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.keyword.BuiltinKeywords.callTestCase(BuiltinKeywords.groovy:310)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at Staff-CBU-Assign-Task.run(Staff-CBU-Assign-Task:20)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1775545311417.run(TempTestSuite1775545311417.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div[3]/div/div/div/a/div[1]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword$_doubleClick_closure1.doCall(DoubleClickKeyword.groovy:81)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 40 more
+
+2026-04-07 14:04:49.346 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-07 14:04:49.346 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:04:49.346 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to call Test Case 'Test Cases/Login/Staff-CBU' (Root cause: com.kms.katalon.core.exception.StepFailedException: Call Test Case 'Test Cases/Login/Staff-CBU' failed
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:63)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.call(CallTestCaseKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.callTestCase(CallTestCaseKeyword.groovy:81)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.execute(CallTestCaseKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.keyword.BuiltinKeywords.callTestCase(BuiltinKeywords.groovy:310)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at Staff-CBU-Assign-Task.run(Staff-CBU-Assign-Task:20)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1775545311417.run(TempTestSuite1775545311417.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Unable to double click on object 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.doubleClick(DoubleClickKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.execute(DoubleClickKeyword.groovy:67)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.doubleClick(WebUiBuiltInKeywords.groovy:828)
+	at Staff-CBU.run(Staff-CBU:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseMain.runTestCase(TestCaseMain.java:151)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:59)
+	... 25 more
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div[3]/div/div/div/a/div[1]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword$_doubleClick_closure1.doCall(DoubleClickKeyword.groovy:81)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 40 more
+)
+2026-04-07 14:04:49.356 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-3/CBU/Staff-CBU-Assign-Task FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Call Test Case 'Test Cases/Login/Staff-CBU' failed
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:63)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.call(CallTestCaseKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.callTestCase(CallTestCaseKeyword.groovy:81)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword.execute(CallTestCaseKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.keyword.BuiltinKeywords.callTestCase(BuiltinKeywords.groovy:310)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at Staff-CBU-Assign-Task.run(Staff-CBU-Assign-Task:20)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1775545311417.run(TempTestSuite1775545311417.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.exception.StepFailedException: Unable to double click on object 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.doubleClick(DoubleClickKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.execute(DoubleClickKeyword.groovy:67)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.doubleClick(WebUiBuiltInKeywords.groovy:828)
+	at Staff-CBU.run(Staff-CBU:37)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseMain.runTestCase(TestCaseMain.java:151)
+	at com.kms.katalon.core.keyword.builtin.CallTestCaseKeyword$_callTestCase_closure1.doCall(CallTestCaseKeyword.groovy:59)
+	... 25 more
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div[3]/div/div/div/a/div[1]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword$_doubleClick_closure1.doCall(DoubleClickKeyword.groovy:81)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 40 more
+
+2026-04-07 14:04:49.361 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/CBU/Staff-CBU-Assign-Task
+2026-04-07 14:04:49.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:04:49.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/CBU/SPV-CBU-Persetujuan
+2026-04-07 14:04:49.493 DEBUG testcase.SPV-CBU-Persetujuan             - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-07 14:04:49.556 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-07 14:04:49.556 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-07 14:04:49.572 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-07 14:04:49.578 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-07 14:04:49.941 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-07 14:04:49.942 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Apr 07, 2026 2:04:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 07, 2026 2:04:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-04-07 14:04:50.884 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7c42f8f6da9911729954648b174a5718
+2026-04-07 14:04:50.887 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-07 14:04:50.888 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-07 14:04:50.888 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-04-07 14:04:50.889 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-07 14:04:50.909 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:04:50.910 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-07 14:04:50.911 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-07 14:04:54.421 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-07 14:04:54.523 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-07 14:04:59.436 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-07 14:05:00.441 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-07 14:05:15.448 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-07 14:05:15.830 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+Apr 07, 2026 2:05:22 PM org.openqa.selenium.remote.http.WebSocket$Listener onError
+WARNING: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:394)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:426)
+	at java.net.http/jdk.internal.net.http.SocketTube.readAvailable(SocketTube.java:1170)
+	at java.net.http/jdk.internal.net.http.SocketTube$InternalReadPublisher$InternalReadSubscription.read(SocketTube.java:833)
+	at java.net.http/jdk.internal.net.http.SocketTube$SocketFlowTask.run(SocketTube.java:181)
+	at java.net.http/jdk.internal.net.http.common.SequentialScheduler$SchedulableTask.run(SequentialScheduler.java:230)
+	at java.net.http/jdk.internal.net.http.common.SequentialScheduler.runOrSchedule(SequentialScheduler.java:303)
+	at java.net.http/jdk.internal.net.http.common.SequentialScheduler.runOrSchedule(SequentialScheduler.java:256)
+	at java.net.http/jdk.internal.net.http.SocketTube$InternalReadPublisher$InternalReadSubscription.signalReadable(SocketTube.java:774)
+	at java.net.http/jdk.internal.net.http.SocketTube$InternalReadPublisher$ReadEvent.signalEvent(SocketTube.java:957)
+	at java.net.http/jdk.internal.net.http.SocketTube$SocketFlowEvent.handle(SocketTube.java:253)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl$SelectorManager.handleEvent(HttpClientImpl.java:984)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl$SelectorManager.lambda$run$3(HttpClientImpl.java:939)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:939)
+

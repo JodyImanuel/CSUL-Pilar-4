@@ -41,10 +41,10 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/a_View Detail'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/input_Tenggat Waktu Penyelesaian_b3-b2-b6-b_dc1c5c'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/textarea_Tindak Lanjut_b3-b2-b6-b6-TextArea_422556'), 
-    'Done yap')
+    'Done yap - PIC')
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/button_Unggah'))
 
@@ -58,10 +58,10 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/a_View Detail_1'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/input_Tenggat Waktu Penyelesaian_b3-b2-b6-b_dc1c5c'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/textarea_Tindak Lanjut_b3-b2-b6-b6-TextArea_422556'), 
-    'Done ya')
+    'Done ya - PIC')
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/button_Unggah'))
 
@@ -71,4 +71,6 @@ WebUI.uploadFile(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-T
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/button_Unggah_1'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/button_Submit'))
+
+WebUI.delay(3)
 

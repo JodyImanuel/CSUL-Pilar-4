@@ -1,0 +1,166 @@
+2026-04-06 14:22:52.856 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KSE-10.3.0\configuration\org.eclipse.osgi\132\0\.cp\resources\logback\logback-execution.xml
+2026-04-06 14:22:52.866 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-06 14:22:53.961 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-4/RBU/Mobile-Collection-RBU-Flow
+2026-04-06 14:22:54.157 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-06 14:22:54.159 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-06 14:22:54.162 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-06 14:22:54.166 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-06 14:22:54.168 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-04-06 14:22:54.169 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.2.0
+2026-04-06 14:22:55.389 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-06 14:22:55.389 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/RBU/SPV-RBU-Assign-PIC
+2026-04-06 14:22:56.806 DEBUG testcase.SPV-RBU-Assign-PIC              - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-06 14:22:57.168 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-06 14:22:57.168 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-06 14:22:57.366 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-06 14:22:57.974 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-06 14:22:58.255 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Apr 06, 2026 2:23:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 06, 2026 2:23:02 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.165. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-04-06 14:23:05.148 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2b182401010fff2cf33dd7114a0aba44
+2026-04-06 14:23:05.154 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.165
+2026-04-06 14:23:05.156 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-06 14:23:05.164 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.34.0
+2026-04-06 14:23:05.196 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-06 14:23:05.393 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-06 14:23:06.349 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-06 14:23:06.358 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-06 14:23:06.365 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-06 14:23:06.608 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-06 14:23:10.475 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-06 14:23:11.317 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-06 14:23:11.324 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-06 14:23:11.331 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-06 14:23:13.352 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-06 14:23:21.281 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-06 14:23:24.702 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-06 14:23:24.702 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-06 14:23:24.721 DEBUG testcase.SPV-RBU-Assign-PIC              - 2: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_Dashboard/div_Tindak Lanjut"))
+2026-04-06 14:23:25.258 DEBUG testcase.SPV-RBU-Assign-PIC              - 3: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_Dashboard/div_Collection  Recovery"))
+2026-04-06 14:23:26.140 DEBUG testcase.SPV-RBU-Assign-PIC              - 4: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_Dashboard/a_Mobile Collection"))
+2026-04-06 14:23:26.912 DEBUG testcase.SPV-RBU-Assign-PIC              - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/select_Pilih OpsiBALI ABU 1BANDUNG ABU 1BAN_e1d45f"), "24", true)
+2026-04-06 14:23:31.712 DEBUG testcase.SPV-RBU-Assign-PIC              - 6: selectOptionByValue(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/select_Pilih OpsiMenunggu PersetujuanDikemb_1812a2"), "4", true)
+2026-04-06 14:23:33.144 DEBUG testcase.SPV-RBU-Assign-PIC              - 7: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/button_Cari"))
+2026-04-06 14:23:34.205 DEBUG testcase.SPV-RBU-Assign-PIC              - 8: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/button_Tindak Lanjut"))
+2026-04-06 14:23:34.878 DEBUG testcase.SPV-RBU-Assign-PIC              - 9: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tindak Lanjut_b3-b1-l1_0-191_0-Checkbox2"))
+2026-04-06 14:23:36.493 DEBUG testcase.SPV-RBU-Assign-PIC              - 10: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/button_Kirim Tindak Lanjut"))
+2026-04-06 14:23:37.423 DEBUG testcase.SPV-RBU-Assign-PIC              - 11: setText(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Nama Karyawan_b3-b1-b6-b2-NamaKaryawan"), "Fatimah AZ")
+2026-04-06 14:23:38.658 DEBUG testcase.SPV-RBU-Assign-PIC              - 12: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/button_Cari"))
+2026-04-06 14:23:39.151 DEBUG testcase.SPV-RBU-Assign-PIC              - 13: click(findTestObject("Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tambah_b3-b1-b6-l1_0-324_0-IsPICUtama"))
+2026-04-06 14:23:49.698 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tambah_b3-b1-b6-l1_0-324_0-IsPICUtama' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tambah_b3-b1-b6-l1_0-324_0-IsPICUtama'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-RBU-Assign-PIC.run(SPV-RBU-Assign-PIC:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1775460163378.run(TempTestSuite1775460163378.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tambah_b3-b1-b6-l1_0-324_0-IsPICUtama' located by 'By.xpath: /html/body/div[2]/div/div/div/div/div/div[1]/div/div[2]/div[2]/div[2]/table/tbody/tr/td[8]/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Script1775452158286.run(Script1775452158286.groovy:47)
+	... 15 more
+)
+2026-04-06 14:23:49.715 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-4/RBU/SPV-RBU-Assign-PIC FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tambah_b3-b1-b6-l1_0-324_0-IsPICUtama'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:90)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-RBU-Assign-PIC.run(SPV-RBU-Assign-PIC:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:490)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:481)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:460)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:452)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1775460163378.run(TempTestSuite1775460163378.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/input_Tambah_b3-b1-b6-l1_0-324_0-IsPICUtama' located by 'By.xpath: /html/body/div[2]/div/div/div/div/div/div[1]/div/div[2]/div[2]/div[2]/table/tbody/tr/td[8]/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:50)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy49.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 21 more
+
+2026-04-06 14:23:49.721 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/RBU/SPV-RBU-Assign-PIC
+2026-04-06 14:23:49.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-06 14:23:49.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut
+2026-04-06 14:23:49.862 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-06 14:23:50.121 DEBUG testcase.PIC-RBU-Submit-Tindak-Lanjut    - 1: callTestCase(findTestCase("Login/PIC"), [:], STOP_ON_FAILURE)
+2026-04-06 14:23:50.194 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-06 14:23:50.194 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/PIC
+2026-04-06 14:23:50.392 DEBUG testcase.PIC                             - 1: openBrowser("")
+2026-04-06 14:23:50.401 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-06 14:23:52.206 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-06 14:23:52.210 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds

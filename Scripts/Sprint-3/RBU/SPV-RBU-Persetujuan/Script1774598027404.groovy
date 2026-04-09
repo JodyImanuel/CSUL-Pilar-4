@@ -26,10 +26,10 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan/P
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan/Page_Dashboard/a_Pemeriksaan Aset Tarikan'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan/Page_PersetujuanAT/input_Tanggal Penugasan_b3-b1-b1-StartDate'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan/Page_PersetujuanAT/input__b3-b1-b1-EndDate'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan/Page_PersetujuanAT/select_Pilih OpsiBALI ABU 1BANDUNG ABU 1BAN_e1d45f'), 
     '24', true)
@@ -47,4 +47,6 @@ WebUI.setText(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan
     'Data Approve')
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/SPV-RBU-Persetujuan/Page_PersetujuanDetailAT/button_Submit'))
+
+WebUI.delay(3)
 

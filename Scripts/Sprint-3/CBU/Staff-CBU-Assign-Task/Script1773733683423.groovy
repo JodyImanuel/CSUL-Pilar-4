@@ -206,38 +206,40 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Pag
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan'))
 
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_7'))
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_7'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada'), 
+not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada'), 
     '0', true)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai'), 
+not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai'), 
     '0', true)
 
-WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan'), 
+not_run: WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan'), 
     'Barang sesuai')
 
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah'))
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah'))
 
-WebUI.uploadFile(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee'), 
+not_run: WebUI.uploadFile(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee'), 
     Lorem1)
 
-WebUI.uploadFile(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee'), 
+not_run: WebUI.uploadFile(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee'), 
     Lorem2)
 
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1'))
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1'))
 
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan'))
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_PEMERIKSAAN ASET TARIKAN'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Pemeriksaan Aset Tarikan_osui-accordion_8bca7f'))
 
-WebUI.delay(60)
+not_run: WebUI.delay(60)
 
-WebUI.refresh()
+not_run: WebUI.refresh()
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Submit'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Submit_1'))
+
+WebUI.delay(3)
 

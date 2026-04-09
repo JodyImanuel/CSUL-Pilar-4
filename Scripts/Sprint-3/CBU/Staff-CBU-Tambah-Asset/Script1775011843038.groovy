@@ -37,10 +37,10 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asse
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Tambah'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Tanggal Repossess_b3-b2-b6-Input_Tang_4f39bc'), 
-    '01-04-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Asset_b3-b2-b6-Input_Asset'), 
-    'BUMA-TRUCK-6X4 TIPPER')
+    'BUMA-TRUCK-6X4 TIPPER TEST')
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih Opsi.machineriesland and build_ae3337'), 
     '4', true)
@@ -64,7 +64,7 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-3/CBU/Staff-
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Tambahkan_1'))
 
-WebUI.delay(2)
+WebUI.delay(3)
 
 WebUI.closeBrowser()
 
@@ -77,10 +77,10 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asse
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_Dashboard/a_Pemeriksaan Aset Tarikan'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate'), 
-    '01-04-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate'), 
-    '01-04-2026')
+    '07-04-2026')
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7'), 
     '14', true)
@@ -103,4 +103,6 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/Staff-C
     '1', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Tambah-Asset/Page_MonitoringReviewAT/button_Cari'))
+
+WebUI.delay(3)
 

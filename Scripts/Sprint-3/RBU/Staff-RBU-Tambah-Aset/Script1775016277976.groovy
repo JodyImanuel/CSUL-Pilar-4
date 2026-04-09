@@ -107,3 +107,5 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/RBU/Staff-R
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Tambah-Aset/Page_MonitoringReviewAT/button_Cari_1'))
 
+WebUI.delay(3)
+

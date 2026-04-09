@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Master Dokumen</name>
+   <tag></tag>
+   <elementGuidId>51407733-7f59-4a2e-86d5-866863ca572d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/aside/div/div/nav/div[2]/div/div/div/div[5]/div/div/div[2]/div/div/div[1]/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.sub-menu-link.OSFillParent</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>571e53d7-fc1d-4155-9e6e-6d3fcb22c3a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>sub-menu-link OSFillParent</value>
+      <webElementGuid>c96e8511-ed2b-49b6-ae12-2a20b12c9235</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/RCU_MASTER/MasterDocument</value>
+      <webElementGuid>8490a563-caee-4ef5-aa44-038319d05e06</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Master Dokumen</value>
+      <webElementGuid>8fc30022-b0a0-4c3b-b1f5-d88fdcfb8094</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b2-l1-17_11-$b4&quot;)/div[@class=&quot;list list-group OSFillParent&quot;]/div[1]/a[@class=&quot;sub-menu-link OSFillParent&quot;]</value>
+      <webElementGuid>65224276-bb71-4623-b983-b9fa34d2b6d3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b2-l1-17_11-$b4']/div/div/a</value>
+      <webElementGuid>d7d72aa7-58ee-4f56-96da-2ffaf8fd6c52</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Master'])[1]/following::a[1]</value>
+      <webElementGuid>733aef5f-479f-4eee-a867-3caf7d825218</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mobile Collection'])[3]/following::a[1]</value>
+      <webElementGuid>30d194a7-1ebf-4599-949e-bad069bf8b8c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Master Limit Cabang'])[1]/preceding::a[1]</value>
+      <webElementGuid>d8f24852-e3c4-4ae6-b01c-d1fb484350e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/RCU_MASTER/MasterDocument')]</value>
+      <webElementGuid>84e1962f-11b6-40ee-9d09-1fcc1643e308</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div/a</value>
+      <webElementGuid>9ff55f00-902a-4e9a-b080-9b87f08053b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/RCU_MASTER/MasterDocument' and (text() = 'Master Dokumen' or . = 'Master Dokumen')]</value>
+      <webElementGuid>ff09cf79-8d68-4cfb-8ab9-2725f968ac78</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

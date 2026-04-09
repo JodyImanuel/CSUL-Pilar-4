@@ -26,10 +26,10 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Pa
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Pemeriksaan Aset Tarikan'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/input_Tanggal Penugasan_b3-b2-b1-StartDate'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/input__b3-b2-b1-EndDate'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9'), 
     '14', true)
@@ -64,4 +64,6 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-3/CBU/SPV-CB
     10)
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/button_Kirim Tindak Lanjut_2'))
+
+WebUI.delay(3)
 

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_DOKUMEN PENARIKANPEMERIKSAAN ASET TARIK_c17a56</name>
+   <tag></tag>
+   <elementGuidId>d2c2a759-c97d-4c9a-91c3-577cc895dc2d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.card-base.margin-y-l</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>a5209654-f556-474f-a93c-e4666142107d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card-base margin-y-l</value>
+      <webElementGuid>c8e6f57a-c0e6-4055-b353-0cb81fd88930</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>DOKUMEN PENARIKANPEMERIKSAAN ASET TARIKANDokumenKeberadaanKesesuaianKategori TemuanCatatanDokumenActionTEST_DOKUMEN_PENARIKANLihat DokumenView DetailTanggal Reposes vs Tanggal ReleaseLihat DokumenView DetailFoto KondisiLihat DokumenView DetailBASTK PollLihat DokumenView DetailBAST - PenarikanLihat DokumenView DetailBAST - PenyerahanLihat DokumenView DetailProposal Repo/MAKadasesuaiSesuaiLihat DokumenView DetailST/SK PenarikanLihat DokumenView DetailDetail DokumenKeberadaanPilih Opsi...AdaTidak AdaKesesuaianPilih Opsi...SesuaiTidak SesuaiKategori TemuanPilih Opsi...RendahSedangTinggiCatatanDokumenUnggahBatalSimpanPemeriksaan Aset TarikanHasil KunjunganPertanyaanJawabanKesesuaianTanggal Asset Ditarik01/04/2026Tanggal Masuk Pool-Keberadaan UnitAdaTidak AdaLokasi AsetKategori TemuanPilih ValueRENDAHSEDANGTINGGIHasil Pemeriksaan RCUFoto KunjunganPertanyaanJawabanKesesuaian1. Foto tampak depanLihat FotoSesuaiTidak Sesuai2. Foto tampak belakangLihat FotoSesuaiTidak Sesuai3. Foto tampak kananLihat FotoSesuaiTidak Sesuai4. Foto tampak kiriLihat FotoSesuaiTidak Sesuai5. Foto selfieLihat FotoSesuaiTidak Sesuai</value>
+      <webElementGuid>3f9f9901-9e64-4f32-950f-40637d66f491</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-$b1&quot;)/div[@class=&quot;card-base margin-y-l&quot;]</value>
+      <webElementGuid>889d8e8e-ea19-4026-a35d-9940a7d5e03d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-$b1']/div[2]</value>
+      <webElementGuid>07fcd1db-f258-4d31-b14b-f5f175fca10f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jenis Asset'])[1]/following::div[1]</value>
+      <webElementGuid>b9dac79a-f196-4a9d-a377-99b2fe749cf8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tahun Asset'])[1]/following::div[2]</value>
+      <webElementGuid>0db5067a-a732-4263-a071-23f4c08bb098</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div/div/div[2]</value>
+      <webElementGuid>faf2dc2e-178d-4bc0-bb6c-def56af98b75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'DOKUMEN PENARIKANPEMERIKSAAN ASET TARIKANDokumenKeberadaanKesesuaianKategori TemuanCatatanDokumenActionTEST_DOKUMEN_PENARIKANLihat DokumenView DetailTanggal Reposes vs Tanggal ReleaseLihat DokumenView DetailFoto KondisiLihat DokumenView DetailBASTK PollLihat DokumenView DetailBAST - PenarikanLihat DokumenView DetailBAST - PenyerahanLihat DokumenView DetailProposal Repo/MAKadasesuaiSesuaiLihat DokumenView DetailST/SK PenarikanLihat DokumenView DetailDetail DokumenKeberadaanPilih Opsi...AdaTidak AdaKesesuaianPilih Opsi...SesuaiTidak SesuaiKategori TemuanPilih Opsi...RendahSedangTinggiCatatanDokumenUnggahBatalSimpanPemeriksaan Aset TarikanHasil KunjunganPertanyaanJawabanKesesuaianTanggal Asset Ditarik01/04/2026Tanggal Masuk Pool-Keberadaan UnitAdaTidak AdaLokasi AsetKategori TemuanPilih ValueRENDAHSEDANGTINGGIHasil Pemeriksaan RCUFoto KunjunganPertanyaanJawabanKesesuaian1. Foto tampak depanLihat FotoSesuaiTidak Sesuai2. Foto tampak belakangLihat FotoSesuaiTidak Sesuai3. Foto tampak kananLihat FotoSesuaiTidak Sesuai4. Foto tampak kiriLihat FotoSesuaiTidak Sesuai5. Foto selfieLihat FotoSesuaiTidak Sesuai' or . = 'DOKUMEN PENARIKANPEMERIKSAAN ASET TARIKANDokumenKeberadaanKesesuaianKategori TemuanCatatanDokumenActionTEST_DOKUMEN_PENARIKANLihat DokumenView DetailTanggal Reposes vs Tanggal ReleaseLihat DokumenView DetailFoto KondisiLihat DokumenView DetailBASTK PollLihat DokumenView DetailBAST - PenarikanLihat DokumenView DetailBAST - PenyerahanLihat DokumenView DetailProposal Repo/MAKadasesuaiSesuaiLihat DokumenView DetailST/SK PenarikanLihat DokumenView DetailDetail DokumenKeberadaanPilih Opsi...AdaTidak AdaKesesuaianPilih Opsi...SesuaiTidak SesuaiKategori TemuanPilih Opsi...RendahSedangTinggiCatatanDokumenUnggahBatalSimpanPemeriksaan Aset TarikanHasil KunjunganPertanyaanJawabanKesesuaianTanggal Asset Ditarik01/04/2026Tanggal Masuk Pool-Keberadaan UnitAdaTidak AdaLokasi AsetKategori TemuanPilih ValueRENDAHSEDANGTINGGIHasil Pemeriksaan RCUFoto KunjunganPertanyaanJawabanKesesuaian1. Foto tampak depanLihat FotoSesuaiTidak Sesuai2. Foto tampak belakangLihat FotoSesuaiTidak Sesuai3. Foto tampak kananLihat FotoSesuaiTidak Sesuai4. Foto tampak kiriLihat FotoSesuaiTidak Sesuai5. Foto selfieLihat FotoSesuaiTidak Sesuai')]</value>
+      <webElementGuid>c73ada72-5031-4404-98ab-5e6394969604</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

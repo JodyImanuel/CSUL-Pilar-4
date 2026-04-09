@@ -37,6 +37,9 @@ WebUI.click(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/but
 WebUI.verifyElementVisible(findTestObject('Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application'), 
     FailureHandling.STOP_ON_FAILURE)
 
+WebUI.waitForElementPresent(findTestObject('Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application'), 
+    10)
+
 WebUI.doubleClick(findTestObject('Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application'))
 
 WebUI.verifyElementVisible(findTestObject('Object Repository/Login/Staff-RBU-Login/Page_Dashboard/span_Dashboard_1'))

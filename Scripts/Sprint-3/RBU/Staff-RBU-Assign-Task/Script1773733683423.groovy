@@ -25,7 +25,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task/Page_Dashboard/a_Pemeriksaan Aset Tarikan'))
 
-not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'), 
+WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'), 
     '0', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task/Page_MonitoringReviewAT/button_Cari'))
@@ -183,4 +183,6 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task
 WebUI.verifyElementVisible(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task/Page_MonitoringReviewDetailAT/div_Apakah anda yakin ingin melanjutkan ke _a92938'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/RBU/Staff-RBU-Assing-Task/Page_MonitoringReviewDetailAT/button_Submit_1'))
+
+WebUI.delay(3)
 

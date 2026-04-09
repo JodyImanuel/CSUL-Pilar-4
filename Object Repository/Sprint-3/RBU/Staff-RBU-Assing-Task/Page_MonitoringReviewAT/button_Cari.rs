@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[6]/div[2]/div[2]/button</value>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[2]/div[2]/div[2]/button</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>d1f71586-e110-4569-9dd6-daf5f26466f4</webElementGuid>
+      <webElementGuid>806915cc-1dfd-4f2d-bfa9-637877ecf4af</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-rounded btn-limegreen</value>
-      <webElementGuid>bfa1da49-d156-46e7-9da0-3a0f359d4065</webElementGuid>
+      <webElementGuid>3397fae9-915e-44c0-a61c-ec7e3b99dbe8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>9afabc28-86e3-4147-a582-c2d7ac1d94e8</webElementGuid>
+      <webElementGuid>c6c0657b-f093-4719-a0ab-ab304c728e4e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Cari</value>
-      <webElementGuid>3be65346-b6fb-41f8-b0bf-29227eceda76</webElementGuid>
+      <webElementGuid>53d5467f-bd7d-44a3-bcc0-aa21f170cb1e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-$b1&quot;)/div[@class=&quot;card-filter&quot;]/div[@class=&quot;display-flex align-items-center&quot;]/div[@class=&quot;display-flex justify-content-space-between align-items-center OSInline&quot;]/div[2]/button[@class=&quot;btn btn-rounded btn-limegreen&quot;]</value>
-      <webElementGuid>742083da-2fb6-460a-8cbc-a34e8899fdf0</webElementGuid>
+      <webElementGuid>d35d9354-a42b-4d56-852c-29c2980662f1</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//button[@type='button']</value>
-      <webElementGuid>ef6aa87e-dfdc-4755-a65b-9fe6b7590ae8</webElementGuid>
+      <webElementGuid>fd1720a8-0194-4924-aa38-ec80ece882b9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-$b1']/div/div[6]/div[2]/div[2]/button</value>
-      <webElementGuid>cb42fb73-417d-40ff-8a2c-841052122009</webElementGuid>
+      <webElementGuid>0ae741b5-0cd3-4351-863f-48e992be704f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pencarian :'])[1]/following::button[1]</value>
-      <webElementGuid>e9f02feb-96d9-4959-8343-6812eeeb3682</webElementGuid>
+      <webElementGuid>9a524fe7-e85d-487a-8337-0752c0d24e4c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Status Asset :'])[1]/following::button[1]</value>
-      <webElementGuid>f117c024-87c9-4f16-9f72-a6fe1d788c48</webElementGuid>
+      <webElementGuid>2075deda-7bd7-4523-8b0d-8e918a1723be</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Copyright © Designed &amp; Developed by'])[1]/preceding::button[1]</value>
-      <webElementGuid>d660db3f-d26f-492b-8941-543095b7e704</webElementGuid>
+      <webElementGuid>e15bdb0b-e1b2-457b-b8fc-fbc54ce55667</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='IT Development CSULFinance'])[1]/preceding::button[1]</value>
-      <webElementGuid>c5884f92-d334-4f62-bd1e-e04491237003</webElementGuid>
+      <webElementGuid>04b693a8-9e50-419c-81b9-95ff46f09b4e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Cari']/parent::*</value>
-      <webElementGuid>5a6f6556-1d01-479c-80bc-b522d7212951</webElementGuid>
+      <webElementGuid>3736029b-643a-4991-80b5-176ce50de604</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//button</value>
-      <webElementGuid>16353df2-53e0-48f7-b68a-d2f7ab8c9bdd</webElementGuid>
+      <webElementGuid>4b2624e7-e86c-4279-a380-d6c810ec5ecf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +127,7 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Cari' or . = 'Cari')]</value>
-      <webElementGuid>a07eef5e-b520-47e8-92ca-5675f87226cb</webElementGuid>
+      <webElementGuid>9393b9b2-1b20-4d92-b8bb-c00739cfc0ea</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,7 +135,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b2-$b1']/div/div[2]/div[2]/div[2]/button</value>
-      <webElementGuid>0e768fcd-3974-43f3-808c-241cdbc77831</webElementGuid>
+      <webElementGuid>0765c8b3-c30c-4675-a782-fc1fc3fca8b7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -143,7 +143,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Status :'])[1]/following::button[1]</value>
-      <webElementGuid>7bfee484-ccf7-4799-9933-767eddfec7fb</webElementGuid>
+      <webElementGuid>951dd0e0-f1c2-459b-977e-601206eaf1a1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -151,7 +151,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cabang :'])[1]/following::button[1]</value>
-      <webElementGuid>5327bcb4-cbea-4e45-abd2-9abe54688942</webElementGuid>
+      <webElementGuid>40bda371-5c44-4eb1-a46d-01e6ebcafe73</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -159,7 +159,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pemeriksaan Aset'])[1]/preceding::button[1]</value>
-      <webElementGuid>20683d2e-e562-462b-b810-5623050c975a</webElementGuid>
+      <webElementGuid>a3070181-524e-4937-89b1-d9d67a390e4c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -167,6 +167,6 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Penambahan Aset'])[1]/preceding::button[2]</value>
-      <webElementGuid>323d8c79-f138-47db-94b1-efe61459a5ae</webElementGuid>
+      <webElementGuid>5f4c6158-83ff-48ef-996e-9a0065102fef</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

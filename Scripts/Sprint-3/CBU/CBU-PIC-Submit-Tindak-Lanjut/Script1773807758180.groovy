@@ -19,8 +19,6 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.callTestCase(findTestCase('Login/PIC'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.navigateToUrl('https://sakti-sandbox.csulfinance.com/CSUL_RCU/')
-
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_Dashboard/div_Tindak Lanjut'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_Dashboard/div_Collection  Recovery'))
@@ -40,7 +38,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/P
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/a_View Detail'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/input_Tenggat Waktu Penyelesaian_b3-b2-b6-b_dc1c5c'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/textarea_Tindak Lanjut_b3-b2-b6-b6-TextArea_422556'), 
     'Done')
@@ -57,7 +55,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/P
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/a_View Detail_1'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/input_Tenggat Waktu Penyelesaian_b3-b2-b6-b_dc1c5c'), 
-    '31-03-2026')
+    '07-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/textarea_Tindak Lanjut_b3-b2-b6-b6-TextArea_422556'), 
     'Done')
@@ -71,4 +69,6 @@ WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/P
     FailureHandling.STOP_ON_FAILURE)
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Submit'))
+
+WebUI.delay(3)
 
