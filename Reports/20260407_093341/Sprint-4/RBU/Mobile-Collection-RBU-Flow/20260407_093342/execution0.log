@@ -3137,9 +3137,6 @@ Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web
   <property name="startLine">28</property>
   <property name="stepIndex">5</property>
 </record>
-</log><?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE log SYSTEM "logger.dtd">
-<log>
 <record>
   <date>2026-04-08T03:27:23.733250300Z</date>
   <millis>1775618843733</millis>
@@ -3504,4 +3501,45 @@ Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web
   <nestedLevel>0</nestedLevel>
   <escapedJava>false</escapedJava>
 </record>
-</log>
+</log><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-04-10T07:29:53.222584400Z</date>
+  <millis>1775806193222</millis>
+  <nanos>584400</nanos>
+  <sequence>1753</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>11234</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-04-10T07:30:25.454921300Z</date>
+  <millis>1775806225454</millis>
+  <nanos>921300</nanos>
+  <sequence>1835</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>12452</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-04-10T07:32:57.065301700Z</date>
+  <millis>1775806377065</millis>
+  <nanos>301700</nanos>
+  <sequence>1839</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>12611</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>

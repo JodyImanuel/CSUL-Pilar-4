@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_(1)</name>
+   <tag></tag>
+   <elementGuidId>a1e2e160-3e65-4ee3-a1bd-b02b54af5e86</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div[1]/section/header/div[1]/div[1]/button/div/div/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.gdxlgvno6o&quot;] [data-expression=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>31b22282-e07d-493d-abd2-4f6af85282c2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>(0)</value>
+      <webElementGuid>07040440-b2f6-4c11-aadc-f176d46eb2ab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-087b2627586d327a638e82639a530e3b</value>
+      <webElementGuid>665f97a9-2caf-46a6-9cd9-361502585b0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.gdxlgvno6o']//*[@data-expression = '']</value>
+      <webElementGuid>4d0f0bbf-e594-4681-b025-3d8fb46bc6d1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.gdxlgvno6o']//*[@data-expression = '']</value>
+      <webElementGuid>ffddb0c8-bfb1-412f-9d28-1e58f5fc0990</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '(0)' or . = '(0)')]</value>
+      <webElementGuid>d9352657-d5cb-4276-b40e-4642508da29e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

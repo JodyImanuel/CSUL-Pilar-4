@@ -1,0 +1,118 @@
+2026-04-21 11:57:36.889 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KS-11.1.1\configuration\org.eclipse.osgi\150\0\.cp\resources\logback\logback-execution.xml
+2026-04-21 11:57:36.892 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-21 11:57:37.788 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-1/UAT/CBU/Surat-Peringatan-CBU-Flow
+2026-04-21 11:57:37.914 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-21 11:57:37.917 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-21 11:57:37.918 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-21 11:57:37.920 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-21 11:57:37.924 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-04-21 11:57:37.925 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-21 11:57:38.147 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-21 11:57:38.147 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff
+2026-04-21 11:57:38.777 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-21 11:57:39.032 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-21 11:57:39.032 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-21 11:57:39.143 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-21 11:57:39.495 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-21 11:57:39.566 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-21 11:57:42.461 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a1fe2b8d5317e6b6a87e90a068595c26
+2026-04-21 11:57:42.464 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-21 11:57:42.466 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-21 11:57:42.467 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-21 11:57:42.478 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-21 11:57:42.545 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-21 11:57:44.607 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-21 11:57:44.726 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-21 11:57:49.134 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-21 11:57:49.774 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-21 11:58:04.801 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-21 11:58:05.228 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-21 11:58:09.424 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-21 11:58:12.597 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-21 11:58:12.597 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-21 11:58:12.612 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/MonitoringReview"))
+2026-04-21 11:58:12.984 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/colelctionRecovery"))
+2026-04-21 11:58:13.480 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Surat Peringatan"))
+2026-04-21 11:58:14.210 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: verifyElementVisible(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate"))
+2026-04-21 11:58:17.886 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate"), "01-12-2021")
+2026-04-21 11:58:18.588 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-EndDate"), "28-02-2022")
+2026-04-21 11:58:19.652 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownCabang"), "4", false)
+2026-04-21 11:58:20.639 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus"), "0", false)
+2026-04-21 11:58:21.585 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari"))
+2026-04-21 11:58:22.226 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-l1_0-161_0-Checkbox2"))
+2026-04-21 11:58:23.217 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign"))
+2026-04-21 11:58:23.588 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: waitForElementPresent(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/div_AssignmentPenugasanPilih OpsiIQBAL PUTRA TAW"), 10)
+2026-04-21 11:58:24.148 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b6-DropdownPenugasan"), "0", false)
+2026-04-21 11:58:24.791 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign_Penugasan"))
+2026-04-21 11:58:25.171 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: delay(5)
+2026-04-21 11:58:30.183 DEBUG testcase.SPV-CBU-Assign-Staff            - 17: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus"), "1", false)
+2026-04-21 11:58:31.531 DEBUG testcase.SPV-CBU-Assign-Staff            - 18: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari"))
+2026-04-21 11:58:32.127 DEBUG testcase.SPV-CBU-Assign-Staff            - 19: delay(5)
+2026-04-21 11:58:37.137 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff
+2026-04-21 11:58:37.169 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-21 11:58:37.169 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task
+2026-04-21 11:58:37.266 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-21 11:58:37.474 DEBUG testcase.Staff-CBU-Assign-Task           - 1: callTestCase(findTestCase("Login/UAT/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-21 11:58:37.532 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-21 11:58:37.532 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-21 11:58:37.609 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-21 11:58:37.609 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-21 11:58:38.167 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-21 11:58:38.173 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-21 11:58:39.295 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 714b82496d3b37edd089f06f8de3e8f9
+2026-04-21 11:58:39.296 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-21 11:58:39.296 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-21 11:58:39.297 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-21 11:58:39.298 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-21 11:58:39.322 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-21 11:58:42.113 DEBUG testcase.Staff-CBU                       - 3: maximizeWindow()
+2026-04-21 11:58:42.163 DEBUG testcase.Staff-CBU                       - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-21 11:58:46.216 DEBUG testcase.Staff-CBU                       - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-21 11:58:50.516 DEBUG testcase.Staff-CBU                       - 6: delay(15)
+2026-04-21 11:59:05.531 DEBUG testcase.Staff-CBU                       - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-21 11:59:05.945 DEBUG testcase.Staff-CBU                       - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-21 11:59:10.024 DEBUG testcase.Staff-CBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-21 11:59:13.643 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-21 11:59:13.643 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-21 11:59:13.643 DEBUG testcase.Staff-CBU-Assign-Task           - 2: waitForElementVisible(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview"), 10)
+2026-04-21 11:59:14.033 DEBUG testcase.Staff-CBU-Assign-Task           - 3: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview"))
+2026-04-21 11:59:14.410 DEBUG testcase.Staff-CBU-Assign-Task           - 4: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/colectionrecovery"))
+2026-04-21 11:59:15.007 DEBUG testcase.Staff-CBU-Assign-Task           - 5: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/a_Surat Peringatan"))
+2026-04-21 11:59:17.109 DEBUG testcase.Staff-CBU-Assign-Task           - 6: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownCabang"), "4", false)
+2026-04-21 11:59:21.299 DEBUG testcase.Staff-CBU-Assign-Task           - 7: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus"), "0", false)
+2026-04-21 11:59:22.150 DEBUG testcase.Staff-CBU-Assign-Task           - 8: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari"))
+2026-04-21 11:59:22.732 DEBUG testcase.Staff-CBU-Assign-Task           - 9: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Pemeriksaan"))
+2026-04-21 11:59:23.317 DEBUG testcase.Staff-CBU-Assign-Task           - 10: suratPeringatanRun()
+2026-04-21 11:59:23.317 DEBUG testcase.Staff-CBU-Assign-Task           - 1: sp1 = getText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_1"))
+2026-04-21 11:59:25.742 DEBUG testcase.Staff-CBU-Assign-Task           - 2: sp2 = getText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_2"))
+2026-04-21 11:59:26.029 DEBUG testcase.Staff-CBU-Assign-Task           - 3: sp3 = getText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_3"))
+2026-04-21 11:59:26.321 DEBUG testcase.Staff-CBU-Assign-Task           - 4: if (sp1.trim() == "(0)")
+2026-04-21 11:59:26.321 DEBUG testcase.Staff-CBU-Assign-Task           - 1: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 2"))
+2026-04-21 11:59:26.700 DEBUG testcase.Staff-CBU-Assign-Task           - 5: if (sp1.trim() == "(1)")
+2026-04-21 11:59:26.700 DEBUG testcase.Staff-CBU-Assign-Task           - 6: if (sp2.trim() == "(0)")
+2026-04-21 11:59:26.700 DEBUG testcase.Staff-CBU-Assign-Task           - 1: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3"))
+2026-04-21 11:59:27.391 DEBUG testcase.Staff-CBU-Assign-Task           - 7: if (sp2.trim() == "(1)")
+2026-04-21 11:59:27.392 DEBUG testcase.Staff-CBU-Assign-Task           - 8: if (sp3.trim() == "(0)")
+2026-04-21 11:59:27.393 DEBUG testcase.Staff-CBU-Assign-Task           - 9: if (sp3.trim() == "(1)")
+2026-04-21 11:59:27.396 DEBUG testcase.Staff-CBU-Assign-Task           - 1: scrollToElement(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail"), 10)
+2026-04-21 11:59:28.061 DEBUG testcase.Staff-CBU-Assign-Task           - 2: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail"))
+2026-04-21 11:59:28.518 DEBUG testcase.Staff-CBU-Assign-Task           - 3: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_PIC Pengiriman_b3-b1-b3-b8-b2-PICPengiriman"))
+2026-04-21 11:59:28.893 DEBUG testcase.Staff-CBU-Assign-Task           - 4: setText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_Lainnya_b3-b1-b3-b8-b2-b5-b2-NamaKaryawan4"), "J & T Express")
+2026-04-21 11:59:29.834 DEBUG testcase.Staff-CBU-Assign-Task           - 5: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Gunakan Lainnya"))
+2026-04-21 11:59:30.192 DEBUG testcase.Staff-CBU-Assign-Task           - 6: waitForElementVisible(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan"), 10, STOP_ON_FAILURE)
+2026-04-21 11:59:40.821 WARN  k.k.c.w.k.b.WaitForElementVisibleKeyword - Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan' is not visible after 10 second(s)
+2026-04-21 11:59:40.821 DEBUG testcase.Staff-CBU-Assign-Task           - 7: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan"), "1", false)
+2026-04-21 11:59:41.496 DEBUG testcase.Staff-CBU-Assign-Task           - 8: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih status airway bill"), "1", false)
+2026-04-21 11:59:42.059 DEBUG testcase.Staff-CBU-Assign-Task           - 9: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Kategori_temuan"), "0", false)
+2026-04-21 11:59:42.689 DEBUG testcase.Staff-CBU-Assign-Task           - 10: setText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/textarea_Catatan"), "Berkas ilang ni")
+2026-04-21 11:59:43.467 DEBUG testcase.Staff-CBU-Assign-Task           - 11: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah"))
+2026-04-21 11:59:44.097 DEBUG testcase.Staff-CBU-Assign-Task           - 12: uploadFile(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-21 11:59:44.584 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-21 11:59:44.606 DEBUG testcase.Staff-CBU-Assign-Task           - 13: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah_1"))
+2026-04-21 11:59:45.212 DEBUG testcase.Staff-CBU-Assign-Task           - 14: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Simpan"))
+2026-04-21 11:59:50.564 DEBUG testcase.Staff-CBU-Assign-Task           - 15: delay(5)
+2026-04-21 11:59:55.581 DEBUG testcase.Staff-CBU-Assign-Task           - 11: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3"))
+2026-04-21 11:59:55.968 DEBUG testcase.Staff-CBU-Assign-Task           - 12: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_SP_Final"))
+2026-04-21 11:59:56.756 DEBUG testcase.Staff-CBU-Assign-Task           - 13: waitForElementPresent(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Apakah anda yakin ingin melanjutkan_pop_up_submit"), 10)
+2026-04-21 11:59:57.284 DEBUG testcase.Staff-CBU-Assign-Task           - 14: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_pop_up"))
+2026-04-21 11:59:57.739 DEBUG testcase.Staff-CBU-Assign-Task           - 15: selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus"), "2", false)

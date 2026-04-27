@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_table_exist</name>
+   <tag></tag>
+   <elementGuidId>abcfbe9d-4b9d-4d4a-9347-fcda245d6e0a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div[2]/div/section/section/div/div[1]/article/div/div/div/div[1]/div/div/table</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.margin-top-m.overflow-x-scroll</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>33d781a5-0648-400e-b4e1-355e8ead1cbc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>margin-top-m overflow-x-scroll</value>
+      <webElementGuid>db199999-a8c1-486f-9067-673e5b6dc539</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>TanggalCetak SuratMasa BerlakuSuratNo. SuratPIC Cetak SuratNama DebiturNo. KontrakTanggal Go LivePIC LapanganNama PerusahaanStatus STSKStatus Peringatan 123SPBM-PenyerahanSPBM-PenarikanProposal Reposition/Memo Analisa KasusTanggal KembaliDokumen SKKeteranganKategori TemuanCatatan DokumenAction07/12/202421/12/2024015/ST/421/XII/2024NADYA DEARIFAA PRATIWIRIS*** KUR***21102406845         07/08/2024MARINUS JP PARERA-ReleaseLihat DokumenView Detail</value>
+      <webElementGuid>583f593f-f8f7-41c4-9b82-211339219bb5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;b3-b1-b2-b6-b1-Content&quot;)/div[@class=&quot;margin-top-m overflow-x-scroll&quot;]</value>
+      <webElementGuid>91eee8b2-3fac-4675-9ca6-3ef005f4eaff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='b3-b1-b2-b6-b1-Content']/div</value>
+      <webElementGuid>9cc99197-2cca-4136-8b69-d7b19eee5ff0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(0)'])[1]/following::div[9]</value>
+      <webElementGuid>8ddcab44-3477-4f68-b475-6068fc237127</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SURAT KUASA'])[1]/following::div[9]</value>
+      <webElementGuid>9f43e3ec-e373-4f97-bed7-8ec20fb34a71</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//article/div/div/div/div/div/div</value>
+      <webElementGuid>f285428b-7d58-48cb-a011-9cb550e0635a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'TanggalCetak SuratMasa BerlakuSuratNo. SuratPIC Cetak SuratNama DebiturNo. KontrakTanggal Go LivePIC LapanganNama PerusahaanStatus STSKStatus Peringatan 123SPBM-PenyerahanSPBM-PenarikanProposal Reposition/Memo Analisa KasusTanggal KembaliDokumen SKKeteranganKategori TemuanCatatan DokumenAction07/12/202421/12/2024015/ST/421/XII/2024NADYA DEARIFAA PRATIWIRIS*** KUR***21102406845         07/08/2024MARINUS JP PARERA-ReleaseLihat DokumenView Detail' or . = 'TanggalCetak SuratMasa BerlakuSuratNo. SuratPIC Cetak SuratNama DebiturNo. KontrakTanggal Go LivePIC LapanganNama PerusahaanStatus STSKStatus Peringatan 123SPBM-PenyerahanSPBM-PenarikanProposal Reposition/Memo Analisa KasusTanggal KembaliDokumen SKKeteranganKategori TemuanCatatan DokumenAction07/12/202421/12/2024015/ST/421/XII/2024NADYA DEARIFAA PRATIWIRIS*** KUR***21102406845         07/08/2024MARINUS JP PARERA-ReleaseLihat DokumenView Detail')]</value>
+      <webElementGuid>2b77a2ff-e870-4cfd-a202-0c6a774a19de</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

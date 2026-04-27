@@ -1,0 +1,27 @@
+2026-04-23 13:48:15.101 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KS-11.1.1\configuration\org.eclipse.osgi\150\0\.cp\resources\logback\logback-execution.xml
+2026-04-23 13:48:15.105 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-23 13:48:16.076 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-3/UAT/CBU/Aset-Tarikan-CBU-Flow-UAT
+2026-04-23 13:48:16.192 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-23 13:48:16.194 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-23 13:48:16.196 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-23 13:48:16.197 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-23 13:48:16.198 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.113
+2026-04-23 13:48:16.199 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-23 13:48:16.374 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:48:16.374 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Assign-Staff
+2026-04-23 13:48:16.856 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-23 13:48:17.057 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:48:17.057 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 13:48:17.164 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-23 13:48:17.441 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 13:48:17.491 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 13:48:21.047 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5dcdadf495a5f05f30427c9247ff119a
+2026-04-23 13:48:21.051 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 13:48:21.054 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 13:48:21.055 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 13:48:21.062 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 13:48:21.132 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 13:48:23.534 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-23 13:48:23.715 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-23 13:48:26.914 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 13:48:27.519 DEBUG testcase.SPV-CBU                         - 6: delay(15)

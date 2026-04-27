@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-RBU-Petty-Cash-Tambah-Dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>97b4e034-1bc2-4742-94f7-8edd90fc0cb5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cb2c4403-0a13-44a1-9259-8d813677ebfe</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Petty Cash RBU Testing'</defaultValue>
+      <description></description>
+      <id>cb2c4403-0a13-44a1-9259-8d813677ebfe</id>
+      <masked>false</masked>
+      <name>Test</name>
+   </variable>
+</TestCaseEntity>

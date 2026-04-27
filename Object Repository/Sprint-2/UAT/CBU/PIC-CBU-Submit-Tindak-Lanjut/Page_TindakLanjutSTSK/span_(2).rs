@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_(2)</name>
+   <tag></tag>
+   <elementGuidId>9a564791-564b-49fe-91a8-3d1bd2915dec</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div/section/header/div[1]/div[2]/button/div/div/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.o85glznsgpt&quot;] [data-expression=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>89797d50-e711-48df-99dc-437e38f3b3a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>(2)</value>
+      <webElementGuid>11782a77-6b5a-4fa9-b9c0-216de9c3b361</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-71fdedf4cdabebe018a2ce715febbfcd</value>
+      <webElementGuid>2b23263b-4a3e-440a-aa90-a1c5bd959566</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.o85glznsgpt']//*[@data-expression = '']</value>
+      <webElementGuid>0e8eed49-0b5f-417f-8b20-b64e8f73e439</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.o85glznsgpt']//*[@data-expression = '']</value>
+      <webElementGuid>9efb3a57-ac72-4f5a-81e0-609424a8afa9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '(2)' or . = '(2)')]</value>
+      <webElementGuid>39231274-79a7-40ee-8ed4-1416797c6844</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

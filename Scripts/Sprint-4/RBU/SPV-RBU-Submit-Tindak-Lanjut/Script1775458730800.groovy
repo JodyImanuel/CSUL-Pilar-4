@@ -49,3 +49,5 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/button_Lihat Tanggapan'))
 
+WebUI.delay(3)
+

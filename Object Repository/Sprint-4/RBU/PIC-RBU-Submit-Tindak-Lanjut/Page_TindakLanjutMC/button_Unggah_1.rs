@@ -6,12 +6,12 @@
    <elementGuidId>87247f66-2fe6-4aba-a70a-e2c6d482e9ff</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div[2]/div/div/div/div/div/div[4]/div/div/div/button</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>button.btn.btn-primary.shadow-m.upload-file-button.background-green-dark.max-button-width</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[2]/div/div/div/div/div/div[4]/div/div/div/button</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>2de19771-479b-4fd0-9649-3a2d03ca8cb8</webElementGuid>
+      <webElementGuid>1fc4258f-ad9c-4a92-ba82-dc3e56f9a450</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-primary shadow-m upload-file-button background-green-dark max-button-width</value>
-      <webElementGuid>676830b6-09d6-4e49-a602-b686408505c2</webElementGuid>
+      <webElementGuid>c1162c96-901f-42ad-abab-4ddd26ebb6c9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>3e9b54b8-8d24-4770-8c31-84fbb1e4fd75</webElementGuid>
+      <webElementGuid>19ac88af-a964-4f3b-954b-84d76b921fd5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Unggah</value>
-      <webElementGuid>42745cc7-e523-471d-9aff-e6a85a07f8ac</webElementGuid>
+      <webElementGuid>3563d72c-0fed-4cf7-ba12-d9b3160e8310</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b2-b2-b7-b3-b1-Button&quot;)/button[@class=&quot;btn btn-primary shadow-m upload-file-button background-green-dark max-button-width&quot;]</value>
-      <webElementGuid>37aeca0c-d3c2-4d70-ade9-edb8ba720a4c</webElementGuid>
+      <webElementGuid>8b08bb1b-d470-40e1-8544-779226274d2f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[11]</value>
-      <webElementGuid>28eca134-fc6a-4480-b082-b629ad1b2b74</webElementGuid>
+      <webElementGuid>07d19336-c0c0-4766-a545-cb8d77858098</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b2-b2-b7-b3-b1-Button']/button</value>
-      <webElementGuid>5347f878-b66a-4fc2-b342-be902aac48cb</webElementGuid>
+      <webElementGuid>7366178e-30de-4cf4-b3a4-e77eb86b9c2b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='loremipsum1.pdf'])[2]/following::button[1]</value>
-      <webElementGuid>249183de-78fd-4029-ae42-fed88722eaa3</webElementGuid>
+      <webElementGuid>f23571eb-7500-4f06-befc-297d5c5d1c44</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Upload Date'])[1]/following::button[1]</value>
-      <webElementGuid>f434293d-50a0-4c45-b1e0-0290210edef2</webElementGuid>
+      <webElementGuid>e49a8b93-7f34-4006-a213-5b552b33a033</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[4]/div/div/div/button</value>
-      <webElementGuid>850526c3-f898-442c-9539-c959a1945f32</webElementGuid>
+      <webElementGuid>65a9de45-4181-4403-9c26-4af23e0cd47c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +103,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Unggah' or . = 'Unggah')]</value>
-      <webElementGuid>cc37a245-f22a-4257-afd1-17626092625f</webElementGuid>
+      <webElementGuid>58687654-cb1d-4b18-8eaa-f88d4e5bd762</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

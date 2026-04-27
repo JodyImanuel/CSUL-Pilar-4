@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_(1)</name>
+   <tag></tag>
+   <elementGuidId>a3aad5f0-88b3-4dcd-9f2c-92bb1045340f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div[1]/section/header/div[1]/div[1]/button/div/div/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.nt4cz7mritp&quot;] [data-expression=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>d50fddeb-40f3-4b34-8176-4293c73ebcce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>(0)</value>
+      <webElementGuid>ecce7e5b-de6a-493b-b85b-4d10dfc5a03a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bdbe0003048d75bdd643db95e794795a</value>
+      <webElementGuid>a5a716b6-0c5f-4930-91b4-c506e4399249</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.nt4cz7mritp']//*[@data-expression = '']</value>
+      <webElementGuid>862f1239-7d18-4337-b1cd-a376ea4d8c0f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.nt4cz7mritp']//*[@data-expression = '']</value>
+      <webElementGuid>b11d0b83-9b3a-47cf-bc6c-bd6611bc8658</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '(0)' or . = '(0)')]</value>
+      <webElementGuid>cb29b480-a904-4cdf-aaed-99a4cbefab19</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

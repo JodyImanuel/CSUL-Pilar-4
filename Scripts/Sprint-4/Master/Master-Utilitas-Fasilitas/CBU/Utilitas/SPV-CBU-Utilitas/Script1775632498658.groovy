@@ -40,7 +40,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fa
     FailureHandling.STOP_ON_FAILURE)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Utilitas/CBU/Page_MasterUtilityFacility/input_Utility_b3-b5-NamaUtility'), 
-    'Auto Test Here')
+    'For Testing')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Utilitas/CBU/Page_MasterUtilityFacility/button_Simpan_1'))
 
@@ -59,7 +59,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '0', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Utilitas/CBU/Page_MasterUtilityFacility/input_Pencarian_b3-b1-SearchValue'), 
-    'Auto Test Here')
+    'For Testing')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Utilitas/CBU/Page_MasterUtilityFacility/button_Cari'))
 

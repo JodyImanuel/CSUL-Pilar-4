@@ -1,0 +1,383 @@
+2026-04-23 13:57:44.152 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KS-11.1.1\configuration\org.eclipse.osgi\150\0\.cp\resources\logback\logback-execution.xml
+2026-04-23 13:57:44.156 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-23 13:57:45.128 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-3/UAT/CBU/Aset-Tarikan-CBU-Flow-UAT
+2026-04-23 13:57:45.239 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-23 13:57:45.240 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-23 13:57:45.241 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-23 13:57:45.242 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-23 13:57:45.243 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.113
+2026-04-23 13:57:45.245 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-23 13:57:45.413 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:57:45.414 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/Staff-CBU-Assign-Task
+2026-04-23 13:57:45.547 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-23 13:57:45.567 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem2 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum2.pdf
+2026-04-23 13:57:46.095 DEBUG testcase.Staff-CBU-Assign-Task           - 1: callTestCase(findTestCase("Login/UAT/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-23 13:57:46.322 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:57:46.322 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-23 13:57:46.477 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-23 13:57:47.053 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 13:57:47.210 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 13:57:50.498 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e9ab51a122a6373e54fa82c4efee14fc
+2026-04-23 13:57:50.500 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 13:57:50.501 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 13:57:50.502 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 13:57:50.520 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 13:57:50.574 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 13:57:51.798 DEBUG testcase.Staff-CBU                       - 3: maximizeWindow()
+2026-04-23 13:57:52.056 DEBUG testcase.Staff-CBU                       - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-23 13:57:55.659 DEBUG testcase.Staff-CBU                       - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 13:57:56.247 DEBUG testcase.Staff-CBU                       - 6: delay(15)
+2026-04-23 13:58:11.267 DEBUG testcase.Staff-CBU                       - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 13:58:11.643 DEBUG testcase.Staff-CBU                       - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 13:58:14.379 DEBUG testcase.Staff-CBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 13:58:16.829 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-23 13:58:16.829 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:58:16.836 DEBUG testcase.Staff-CBU-Assign-Task           - 2: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/div_Monitoring  Review"))
+2026-04-23 13:58:17.253 DEBUG testcase.Staff-CBU-Assign-Task           - 3: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/div_Collection  Recovery"))
+2026-04-23 13:58:17.894 DEBUG testcase.Staff-CBU-Assign-Task           - 4: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-23 13:58:18.518 DEBUG testcase.Staff-CBU-Assign-Task           - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-23 13:58:22.994 DEBUG testcase.Staff-CBU-Assign-Task           - 6: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-23 13:58:24.114 DEBUG testcase.Staff-CBU-Assign-Task           - 7: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Cari"))
+2026-04-23 13:58:24.683 DEBUG testcase.Staff-CBU-Assign-Task           - 8: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-04-23 13:58:25.383 DEBUG testcase.Staff-CBU-Assign-Task           - 9: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Detail Kontrak_osui-accordion-item__ico_c862e2"))
+2026-04-23 13:58:27.091 DEBUG testcase.Staff-CBU-Assign-Task           - 10: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Detail Asset_osui-accordion-item__icon _b037ec"))
+2026-04-23 13:58:27.502 DEBUG testcase.Staff-CBU-Assign-Task           - 11: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail"))
+2026-04-23 13:58:27.926 DEBUG testcase.Staff-CBU-Assign-Task           - 12: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:58:28.981 DEBUG testcase.Staff-CBU-Assign-Task           - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 13:58:30.012 DEBUG testcase.Staff-CBU-Assign-Task           - 14: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 13:58:30.795 DEBUG testcase.Staff-CBU-Assign-Task           - 15: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 13:58:31.385 DEBUG testcase.Staff-CBU-Assign-Task           - 16: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 13:58:31.875 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:31.901 DEBUG testcase.Staff-CBU-Assign-Task           - 17: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 13:58:32.383 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:32.405 DEBUG testcase.Staff-CBU-Assign-Task           - 18: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 13:58:32.753 DEBUG testcase.Staff-CBU-Assign-Task           - 19: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 13:58:33.350 DEBUG testcase.Staff-CBU-Assign-Task           - 20: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_1"))
+2026-04-23 13:58:34.122 DEBUG testcase.Staff-CBU-Assign-Task           - 21: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:58:35.070 DEBUG testcase.Staff-CBU-Assign-Task           - 22: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "1", true)
+2026-04-23 13:58:35.977 DEBUG testcase.Staff-CBU-Assign-Task           - 23: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.RendahSedangTinggi"), "0", true)
+2026-04-23 13:58:37.027 DEBUG testcase.Staff-CBU-Assign-Task           - 24: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan_1"), "Tidak sesuai")
+2026-04-23 13:58:37.865 DEBUG testcase.Staff-CBU-Assign-Task           - 25: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_2"))
+2026-04-23 13:58:38.450 DEBUG testcase.Staff-CBU-Assign-Task           - 26: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem1)
+2026-04-23 13:58:38.989 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:39.018 DEBUG testcase.Staff-CBU-Assign-Task           - 27: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem2)
+2026-04-23 13:58:39.533 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:39.553 DEBUG testcase.Staff-CBU-Assign-Task           - 28: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_3"))
+2026-04-23 13:58:39.885 DEBUG testcase.Staff-CBU-Assign-Task           - 29: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan_1"))
+2026-04-23 13:58:40.439 DEBUG testcase.Staff-CBU-Assign-Task           - 30: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_2"))
+2026-04-23 13:58:41.307 DEBUG testcase.Staff-CBU-Assign-Task           - 31: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:58:42.298 DEBUG testcase.Staff-CBU-Assign-Task           - 32: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 13:58:43.401 DEBUG testcase.Staff-CBU-Assign-Task           - 33: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 13:58:44.087 DEBUG testcase.Staff-CBU-Assign-Task           - 34: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 13:58:44.621 DEBUG testcase.Staff-CBU-Assign-Task           - 35: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 13:58:45.101 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:45.121 DEBUG testcase.Staff-CBU-Assign-Task           - 36: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 13:58:45.604 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:45.631 DEBUG testcase.Staff-CBU-Assign-Task           - 37: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 13:58:46.016 DEBUG testcase.Staff-CBU-Assign-Task           - 38: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 13:58:46.642 DEBUG testcase.Staff-CBU-Assign-Task           - 39: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_3"))
+2026-04-23 13:58:47.404 DEBUG testcase.Staff-CBU-Assign-Task           - 40: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:58:48.301 DEBUG testcase.Staff-CBU-Assign-Task           - 41: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "1", true)
+2026-04-23 13:58:49.265 DEBUG testcase.Staff-CBU-Assign-Task           - 42: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.RendahSedangTinggi"), "0", true)
+2026-04-23 13:58:50.262 DEBUG testcase.Staff-CBU-Assign-Task           - 43: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan_1"), "Tidak sesuai")
+2026-04-23 13:58:51.026 DEBUG testcase.Staff-CBU-Assign-Task           - 44: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_2"))
+2026-04-23 13:58:51.555 DEBUG testcase.Staff-CBU-Assign-Task           - 45: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem1)
+2026-04-23 13:58:52.047 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:52.112 DEBUG testcase.Staff-CBU-Assign-Task           - 46: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee_1"), Lorem2)
+2026-04-23 13:58:52.603 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:52.624 DEBUG testcase.Staff-CBU-Assign-Task           - 47: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_3"))
+2026-04-23 13:58:53.091 DEBUG testcase.Staff-CBU-Assign-Task           - 48: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan_1"))
+2026-04-23 13:58:53.664 DEBUG testcase.Staff-CBU-Assign-Task           - 49: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_4"))
+2026-04-23 13:58:54.371 DEBUG testcase.Staff-CBU-Assign-Task           - 50: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:58:55.382 DEBUG testcase.Staff-CBU-Assign-Task           - 51: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 13:58:56.225 DEBUG testcase.Staff-CBU-Assign-Task           - 52: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 13:58:56.931 DEBUG testcase.Staff-CBU-Assign-Task           - 53: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 13:58:57.484 DEBUG testcase.Staff-CBU-Assign-Task           - 54: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 13:58:58.198 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:58.218 DEBUG testcase.Staff-CBU-Assign-Task           - 55: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 13:58:58.667 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:58:58.693 DEBUG testcase.Staff-CBU-Assign-Task           - 56: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 13:58:59.020 DEBUG testcase.Staff-CBU-Assign-Task           - 57: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 13:58:59.578 DEBUG testcase.Staff-CBU-Assign-Task           - 58: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_5"))
+2026-04-23 13:59:00.269 DEBUG testcase.Staff-CBU-Assign-Task           - 59: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:59:01.129 DEBUG testcase.Staff-CBU-Assign-Task           - 60: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 13:59:02.046 DEBUG testcase.Staff-CBU-Assign-Task           - 61: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 13:59:02.762 DEBUG testcase.Staff-CBU-Assign-Task           - 62: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 13:59:03.366 DEBUG testcase.Staff-CBU-Assign-Task           - 63: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 13:59:04.138 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:59:04.163 DEBUG testcase.Staff-CBU-Assign-Task           - 64: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 13:59:04.731 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:59:04.755 DEBUG testcase.Staff-CBU-Assign-Task           - 65: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 13:59:05.111 DEBUG testcase.Staff-CBU-Assign-Task           - 66: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 13:59:05.713 DEBUG testcase.Staff-CBU-Assign-Task           - 67: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_6"))
+2026-04-23 13:59:06.517 DEBUG testcase.Staff-CBU-Assign-Task           - 68: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:59:07.498 DEBUG testcase.Staff-CBU-Assign-Task           - 69: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 13:59:08.522 DEBUG testcase.Staff-CBU-Assign-Task           - 70: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 13:59:09.230 DEBUG testcase.Staff-CBU-Assign-Task           - 71: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 13:59:09.782 DEBUG testcase.Staff-CBU-Assign-Task           - 72: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 13:59:10.256 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:59:10.278 DEBUG testcase.Staff-CBU-Assign-Task           - 73: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 13:59:10.801 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:59:10.822 DEBUG testcase.Staff-CBU-Assign-Task           - 74: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 13:59:11.239 DEBUG testcase.Staff-CBU-Assign-Task           - 75: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 13:59:11.792 DEBUG testcase.Staff-CBU-Assign-Task           - 76: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_7"))
+2026-04-23 13:59:12.569 DEBUG testcase.Staff-CBU-Assign-Task           - 77: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 13:59:13.476 DEBUG testcase.Staff-CBU-Assign-Task           - 78: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 13:59:14.386 DEBUG testcase.Staff-CBU-Assign-Task           - 79: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 13:59:15.113 DEBUG testcase.Staff-CBU-Assign-Task           - 80: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 13:59:15.738 DEBUG testcase.Staff-CBU-Assign-Task           - 81: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 13:59:16.466 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:59:16.493 DEBUG testcase.Staff-CBU-Assign-Task           - 82: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 13:59:16.997 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 13:59:17.015 DEBUG testcase.Staff-CBU-Assign-Task           - 83: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 13:59:17.418 DEBUG testcase.Staff-CBU-Assign-Task           - 84: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 13:59:17.976 DEBUG testcase.Staff-CBU-Assign-Task           - 85: delay(3)
+2026-04-23 13:59:20.995 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/UAT/CBU/Staff-CBU-Assign-Task
+2026-04-23 13:59:21.011 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:59:21.011 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/Staff-CBU-Assign-Task-2
+2026-04-23 13:59:21.050 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-23 13:59:21.051 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem2 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum2.pdf
+2026-04-23 13:59:21.225 DEBUG testcase.Staff-CBU-Assign-Task-2         - 1: callTestCase(findTestCase("Login/UAT/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-23 13:59:21.298 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:59:21.298 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-23 13:59:21.309 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-23 13:59:21.310 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-23 13:59:21.859 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 13:59:21.862 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 13:59:23.247 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c220e7f09f1b40f64e34680422e032e3
+2026-04-23 13:59:23.248 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 13:59:23.249 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 13:59:23.249 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 13:59:23.250 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 13:59:23.277 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 13:59:25.742 DEBUG testcase.Staff-CBU                       - 3: maximizeWindow()
+2026-04-23 13:59:25.911 DEBUG testcase.Staff-CBU                       - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-23 13:59:29.060 DEBUG testcase.Staff-CBU                       - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 13:59:30.176 DEBUG testcase.Staff-CBU                       - 6: delay(15)
+2026-04-23 13:59:45.183 DEBUG testcase.Staff-CBU                       - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 13:59:45.564 DEBUG testcase.Staff-CBU                       - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 13:59:53.812 DEBUG testcase.Staff-CBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 13:59:56.461 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-23 13:59:56.461 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 13:59:56.462 DEBUG testcase.Staff-CBU-Assign-Task-2         - 2: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/div_Monitoring  Review"))
+2026-04-23 13:59:56.830 DEBUG testcase.Staff-CBU-Assign-Task-2         - 3: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/div_Collection  Recovery"))
+2026-04-23 13:59:57.556 DEBUG testcase.Staff-CBU-Assign-Task-2         - 4: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-23 13:59:58.173 DEBUG testcase.Staff-CBU-Assign-Task-2         - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-23 14:00:01.315 DEBUG testcase.Staff-CBU-Assign-Task-2         - 6: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-23 14:00:02.528 DEBUG testcase.Staff-CBU-Assign-Task-2         - 7: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Cari"))
+2026-04-23 14:00:03.138 DEBUG testcase.Staff-CBU-Assign-Task-2         - 8: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-04-23 14:00:03.812 DEBUG testcase.Staff-CBU-Assign-Task-2         - 9: click(findTestObject("Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_8"))
+2026-04-23 14:00:05.578 DEBUG testcase.Staff-CBU-Assign-Task-2         - 10: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 14:00:06.635 DEBUG testcase.Staff-CBU-Assign-Task-2         - 11: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 14:00:07.459 DEBUG testcase.Staff-CBU-Assign-Task-2         - 12: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 14:00:08.130 DEBUG testcase.Staff-CBU-Assign-Task-2         - 13: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 14:00:08.723 DEBUG testcase.Staff-CBU-Assign-Task-2         - 14: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 14:00:09.229 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 14:00:09.254 DEBUG testcase.Staff-CBU-Assign-Task-2         - 15: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 14:00:09.787 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 14:00:09.807 DEBUG testcase.Staff-CBU-Assign-Task-2         - 16: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 14:00:10.156 DEBUG testcase.Staff-CBU-Assign-Task-2         - 17: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 14:00:10.719 DEBUG testcase.Staff-CBU-Assign-Task-2         - 18: click(findTestObject("Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_View Detail_9"))
+2026-04-23 14:00:11.544 DEBUG testcase.Staff-CBU-Assign-Task-2         - 19: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.AdaTidak Ada"), "0", true)
+2026-04-23 14:00:12.405 DEBUG testcase.Staff-CBU-Assign-Task-2         - 20: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/select_Pilih Opsi.SesuaiTidak Sesuai"), "0", true)
+2026-04-23 14:00:13.276 DEBUG testcase.Staff-CBU-Assign-Task-2         - 21: setText(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/textarea_Catatan_b3-b1-b7-TextArea_Catatan"), "Barang sesuai")
+2026-04-23 14:00:14.058 DEBUG testcase.Staff-CBU-Assign-Task-2         - 22: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah"))
+2026-04-23 14:00:14.626 DEBUG testcase.Staff-CBU-Assign-Task-2         - 23: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 14:00:15.329 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 14:00:15.351 DEBUG testcase.Staff-CBU-Assign-Task-2         - 24: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 14:00:15.853 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 14:00:15.874 DEBUG testcase.Staff-CBU-Assign-Task-2         - 25: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Unggah_1"))
+2026-04-23 14:00:16.205 DEBUG testcase.Staff-CBU-Assign-Task-2         - 26: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Simpan"))
+2026-04-23 14:00:16.783 DEBUG testcase.Staff-CBU-Assign-Task-2         - 27: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/span_PEMERIKSAAN ASET TARIKAN"))
+2026-04-23 14:00:17.560 DEBUG testcase.Staff-CBU-Assign-Task-2         - 28: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/div_Pemeriksaan Aset Tarikan_osui-accordion_8bca7f"))
+2026-04-23 14:00:18.164 DEBUG testcase.Staff-CBU-Assign-Task-2         - 29: delay(60)
+2026-04-23 14:01:18.206 DEBUG testcase.Staff-CBU-Assign-Task-2         - 30: refresh()
+2026-04-23 14:01:18.379 DEBUG testcase.Staff-CBU-Assign-Task-2         - 31: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Submit"))
+2026-04-23 14:01:24.196 DEBUG testcase.Staff-CBU-Assign-Task-2         - 32: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewDetailAT/button_Submit_1"))
+2026-04-23 14:01:24.802 DEBUG testcase.Staff-CBU-Assign-Task-2         - 33: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "2", true)
+2026-04-23 14:01:31.460 DEBUG testcase.Staff-CBU-Assign-Task-2         - 34: click(findTestObject("Object Repository/Sprint-3/CBU/Staff-Assign-Task/Page_MonitoringReviewAT/button_Cari"))
+2026-04-23 14:01:32.025 DEBUG testcase.Staff-CBU-Assign-Task-2         - 35: delay(3)
+2026-04-23 14:01:35.073 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/UAT/CBU/Staff-CBU-Assign-Task-2
+2026-04-23 14:01:35.085 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:01:35.085 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Persetujuan
+2026-04-23 14:01:35.217 DEBUG testcase.SPV-CBU-Persetujuan             - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-23 14:01:35.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:01:35.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 14:01:35.364 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-23 14:01:35.365 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-23 14:01:36.178 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 14:01:36.179 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 14:01:37.617 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 074e633f9b5233b121921a6f285e89b3
+2026-04-23 14:01:37.617 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 14:01:37.618 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 14:01:37.618 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 14:01:37.619 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 14:01:37.652 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 14:01:40.164 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-23 14:01:40.249 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-23 14:01:45.517 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 14:01:46.164 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-23 14:02:01.172 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 14:02:01.546 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 14:02:04.625 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 14:02:07.205 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 14:02:07.205 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:02:07.208 DEBUG testcase.SPV-CBU-Persetujuan             - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_Dashboard/div_Persetujuan"))
+2026-04-23 14:02:07.617 DEBUG testcase.SPV-CBU-Persetujuan             - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_Dashboard/div_Collection  Recovery"))
+2026-04-23 14:02:08.246 DEBUG testcase.SPV-CBU-Persetujuan             - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-23 14:02:08.812 DEBUG testcase.SPV-CBU-Persetujuan             - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/input_Tanggal Penugasan_b3-b1-b1-StartDate"), "23-04-2026")
+2026-04-23 14:02:14.388 DEBUG testcase.SPV-CBU-Persetujuan             - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/input__b3-b1-b1-EndDate"), "23-04-2026")
+2026-04-23 14:02:15.271 DEBUG testcase.SPV-CBU-Persetujuan             - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-23 14:02:16.635 DEBUG testcase.SPV-CBU-Persetujuan             - 8: selectOptionByValue(findTestObject("Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/select_b3-b1-b1-DropdownStatus"), "0", false)
+2026-04-23 14:02:17.442 DEBUG testcase.SPV-CBU-Persetujuan             - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/button_Cari"))
+2026-04-23 14:02:18.040 DEBUG testcase.SPV-CBU-Persetujuan             - 10: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/button_Persetujuan"))
+2026-04-23 14:02:18.816 DEBUG testcase.SPV-CBU-Persetujuan             - 11: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailAT/span_PEMERIKSAAN ASET TARIKAN"))
+2026-04-23 14:02:21.258 DEBUG testcase.SPV-CBU-Persetujuan             - 12: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailAT/select_Pilih OpsiDisetujuiDikembalikan"), "0", true)
+2026-04-23 14:02:22.344 DEBUG testcase.SPV-CBU-Persetujuan             - 13: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailAT/textarea_Catatan_b3-b10-ApprovalRemarks"), "Done, bisa dilanjut")
+2026-04-23 14:02:23.176 DEBUG testcase.SPV-CBU-Persetujuan             - 14: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailAT/button_Submit"))
+2026-04-23 14:02:23.816 DEBUG testcase.SPV-CBU-Persetujuan             - 15: selectOptionByValue(findTestObject("Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/select_b3-b1-b1-DropdownStatus"), "1", false)
+2026-04-23 14:02:30.563 DEBUG testcase.SPV-CBU-Persetujuan             - 16: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Persetujuan/Page_PersetujuanAT/button_Cari"))
+2026-04-23 14:02:31.114 DEBUG testcase.SPV-CBU-Persetujuan             - 17: delay(3)
+2026-04-23 14:02:34.136 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Persetujuan
+2026-04-23 14:02:34.143 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:02:34.143 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Assign-PIC
+2026-04-23 14:02:34.255 DEBUG testcase.SPV-CBU-Assign-PIC              - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-23 14:02:34.332 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:02:34.333 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 14:02:34.371 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-23 14:02:34.374 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-23 14:02:35.056 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 14:02:35.058 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 14:02:36.457 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8c7a979f93c86fbe9e5cfed4d7a0cf2e
+2026-04-23 14:02:36.460 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 14:02:36.461 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 14:02:36.461 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 14:02:36.462 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 14:02:36.483 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 14:02:39.013 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-23 14:02:39.123 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-23 14:02:44.157 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 14:02:44.812 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-23 14:02:59.830 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 14:03:00.208 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 14:03:02.687 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 14:03:05.090 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 14:03:05.092 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:03:05.093 DEBUG testcase.SPV-CBU-Assign-PIC              - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/div_Tindak Lanjut"))
+2026-04-23 14:03:05.534 DEBUG testcase.SPV-CBU-Assign-PIC              - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/div_Collection  Recovery"))
+2026-04-23 14:03:06.107 DEBUG testcase.SPV-CBU-Assign-PIC              - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-23 14:03:06.717 DEBUG testcase.SPV-CBU-Assign-PIC              - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/input_Tanggal Penugasan_b3-b2-b1-StartDate"), "23-04-2026")
+2026-04-23 14:03:10.922 DEBUG testcase.SPV-CBU-Assign-PIC              - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/input__b3-b2-b1-EndDate"), "23-04-2026")
+2026-04-23 14:03:11.882 DEBUG testcase.SPV-CBU-Assign-PIC              - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-23 14:03:13.207 DEBUG testcase.SPV-CBU-Assign-PIC              - 8: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/button_Cari"))
+2026-04-23 14:03:13.835 DEBUG testcase.SPV-CBU-Assign-PIC              - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutAT/button_Tindak Lanjut"))
+2026-04-23 14:03:14.643 DEBUG testcase.SPV-CBU-Assign-PIC              - 10: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/input_Tindak Lanjut_b3-b1-b6-l1_0-199_0-Checkbox2"))
+2026-04-23 14:03:16.862 DEBUG testcase.SPV-CBU-Assign-PIC              - 11: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/input_Tindak Lanjut_b3-b1-b6-l1_0-313_1-Checkbox2"))
+2026-04-23 14:03:17.431 DEBUG testcase.SPV-CBU-Assign-PIC              - 12: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/button_Kirim Tindak Lanjut"))
+2026-04-23 14:03:18.143 DEBUG testcase.SPV-CBU-Assign-PIC              - 13: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/input_Nama Karyawan_b3-b1-b9-b2-NamaKaryawan"), "Fatimah AZ")
+2026-04-23 14:03:19.085 DEBUG testcase.SPV-CBU-Assign-PIC              - 14: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/input_Jabatan Karyawan_b3-b1-b9-b2-NamaKaryawan2"), "IT Business Partner")
+2026-04-23 14:03:19.793 DEBUG testcase.SPV-CBU-Assign-PIC              - 15: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/button_Cari"))
+2026-04-23 14:03:20.144 DEBUG testcase.SPV-CBU-Assign-PIC              - 16: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/input_Tambah_b3-b1-b9-l1_0-342_0-IsPICUtama"))
+2026-04-23 14:03:20.829 DEBUG testcase.SPV-CBU-Assign-PIC              - 17: executeJavaScript("document.body.style.transform='scale(0.9)'; document.body.style.transformOrigin='0 0';", null)
+2026-04-23 14:03:20.857 DEBUG testcase.SPV-CBU-Assign-PIC              - 18: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/button_Kirim Tindak Lanjut_1"))
+2026-04-23 14:03:21.394 DEBUG testcase.SPV-CBU-Assign-PIC              - 19: executeJavaScript("document.body.style.transform='none'; document.body.style.transformOrigin='initial';", null)
+2026-04-23 14:03:21.406 DEBUG testcase.SPV-CBU-Assign-PIC              - 20: verifyElementPresent(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/div_Apakah Anda yakin ingin mengirimkan tin_b488dd"), 10)
+2026-04-23 14:03:21.886 DEBUG testcase.SPV-CBU-Assign-PIC              - 21: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailAT/button_Kirim Tindak Lanjut_2"))
+2026-04-23 14:03:22.218 DEBUG testcase.SPV-CBU-Assign-PIC              - 22: delay(3)
+2026-04-23 14:03:25.227 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Assign-PIC
+2026-04-23 14:03:25.229 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:03:25.229 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/CBU-PIC-Submit-Tindak-Lanjut
+2026-04-23 14:03:25.240 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-23 14:03:25.240 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem2 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum2.pdf
+2026-04-23 14:03:25.365 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 1: callTestCase(findTestCase("Login/UAT/PIC"), [:], STOP_ON_FAILURE)
+2026-04-23 14:03:25.429 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:03:25.429 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/PIC
+2026-04-23 14:03:25.513 DEBUG testcase.PIC                             - 1: openBrowser("")
+2026-04-23 14:03:25.514 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-23 14:03:26.371 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 14:03:26.375 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 14:03:27.662 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2eb630cb1f3481e0d70e8ba52d184700
+2026-04-23 14:03:27.662 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 14:03:27.663 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 14:03:27.663 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 14:03:27.663 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 14:03:27.684 DEBUG testcase.PIC                             - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 14:03:30.079 DEBUG testcase.PIC                             - 3: maximizeWindow()
+2026-04-23 14:03:30.217 DEBUG testcase.PIC                             - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "fatimah.zahra")
+2026-04-23 14:03:33.781 DEBUG testcase.PIC                             - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 14:03:34.735 DEBUG testcase.PIC                             - 6: delay(15)
+2026-04-23 14:03:49.762 DEBUG testcase.PIC                             - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 14:03:50.163 DEBUG testcase.PIC                             - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 14:03:53.076 DEBUG testcase.PIC                             - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 14:03:55.596 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/PIC
+2026-04-23 14:03:55.597 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:03:55.597 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 2: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_Dashboard/div_Tindak Lanjut"))
+2026-04-23 14:03:55.923 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 3: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_Dashboard/div_Collection  Recovery"))
+2026-04-23 14:03:56.500 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 4: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-23 14:03:57.105 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutAT/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-23 14:03:59.751 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 6: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutAT/select_Pilih OpsiMenunggu PersetujuanDikemb_1812a2"), "4", true)
+2026-04-23 14:04:00.989 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 7: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutAT/button_Cari"))
+2026-04-23 14:04:01.409 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 8: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutAT/button_Tindak Lanjut"))
+2026-04-23 14:04:03.813 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 9: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/a_View Detail"))
+2026-04-23 14:04:05.567 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 10: setText(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/input_Tenggat Waktu Penyelesaian_b3-b2-b6-b_dc1c5c"), "23-04-2026")
+2026-04-23 14:04:06.276 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 11: setText(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/textarea_Tindak Lanjut_b3-b2-b6-b6-TextArea_422556"), "Done")
+2026-04-23 14:04:06.953 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 12: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Unggah"))
+2026-04-23 14:04:07.499 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 13: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1)
+2026-04-23 14:04:08.013 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 14:04:08.033 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 14: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Unggah_1"))
+2026-04-23 14:04:08.696 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 15: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Submit"))
+2026-04-23 14:04:09.260 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 16: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/a_View Detail_1"))
+2026-04-23 14:04:15.180 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 17: setText(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/input_Tenggat Waktu Penyelesaian_b3-b2-b6-b_dc1c5c"), "23-04-2026")
+2026-04-23 14:04:15.855 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 18: setText(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/textarea_Tindak Lanjut_b3-b2-b6-b6-TextArea_422556"), "Done")
+2026-04-23 14:04:16.579 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 19: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Unggah"))
+2026-04-23 14:04:17.179 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 20: uploadFile(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem2)
+2026-04-23 14:04:17.673 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-23 14:04:17.690 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 21: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Unggah_1"), STOP_ON_FAILURE)
+2026-04-23 14:04:18.277 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 22: click(findTestObject("Object Repository/Sprint-3/CBU/CBU-PIC-Assign-Task/Page_TindakLanjutDetailAT/button_Submit"))
+2026-04-23 14:04:18.836 DEBUG testcase.CBU-PIC-Submit-Tindak-Lanjut    - 23: delay(3)
+2026-04-23 14:04:21.846 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/UAT/CBU/CBU-PIC-Submit-Tindak-Lanjut
+2026-04-23 14:04:21.859 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:04:21.860 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut
+2026-04-23 14:04:21.944 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-23 14:04:22.012 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:04:22.013 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 14:04:22.036 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-23 14:04:22.037 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-23 14:04:22.556 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 14:04:22.559 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 14:04:23.975 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9188a953c02dd8c82e67b0c2aafa73dc
+2026-04-23 14:04:23.975 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 14:04:23.975 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 14:04:23.976 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 14:04:23.976 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 14:04:23.995 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 14:04:27.077 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-23 14:04:27.205 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-23 14:04:30.645 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 14:04:31.308 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-23 14:04:46.318 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 14:04:46.726 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 14:04:49.622 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 14:04:51.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-23 14:04:51.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 14:04:51.356 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/div_Tindak Lanjut"))
+2026-04-23 14:04:52.121 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/div_Collection  Recovery"))
+2026-04-23 14:04:52.824 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-23 14:04:53.421 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutAT/input_Tanggal Penugasan_b3-b2-b1-StartDate"), "23-04-2026")
+2026-04-23 14:04:57.824 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutAT/input__b3-b2-b1-EndDate"), "23-04-2026")
+2026-04-23 14:04:58.699 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-23 14:04:59.933 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 8: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutAT/button_Cari"))
+2026-04-23 14:05:00.454 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutAT/button_Tindak Lanjut"))
+2026-04-23 14:05:01.271 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 10: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/button_Tindak Lanjut"))
+2026-04-23 14:05:03.414 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 11: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanAT/select_Select a categorySelesaiSedang Berja_127797"), "0", true)
+2026-04-23 14:05:05.373 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 12: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanAT/textarea_Catatan_b3-b1-l1-333_0-b2-TextArea_804acb"), "Done ya")
+2026-04-23 14:05:06.176 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 13: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanAT/button_Submit"))
+2026-04-23 14:05:06.787 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 14: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailAT/button_Tindak Lanjut_1"))
+2026-04-23 14:05:08.229 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanAT/select_Select a categorySelesaiSedang Berja_127797_1"), "0", true)
+2026-04-23 14:05:09.919 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 16: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanAT/textarea_Catatan_b3-b1-l1-585_0-b2-TextArea_0bb6b0"), "Done ya")
+2026-04-23 14:05:10.600 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 17: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanAT/button_Submit"))
+2026-04-23 14:05:11.215 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 18: delay(3)
+2026-04-23 14:05:14.226 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-3/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut
+2026-04-23 14:05:14.795 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-04-23 14:05:14.795 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Sprint-3/UAT/CBU/Aset-Tarikan-CBU-Flow-UAT
+2026-04-23 14:05:14.795 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

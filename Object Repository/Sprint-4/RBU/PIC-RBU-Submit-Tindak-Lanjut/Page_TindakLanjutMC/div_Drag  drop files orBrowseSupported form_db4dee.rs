@@ -6,12 +6,12 @@
    <elementGuidId>cddeb8ed-71e3-4a35-9934-08f17f07786f</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div[2]/div/div/div/div/div/div[2]/div/span/label/input</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b2-b2-b7-b3-dropzone</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[2]/div/div/div/div/div/div[2]/div/span/label/input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>7bbef0fb-acd4-4bb9-894f-26e01211e761</webElementGuid>
+      <webElementGuid>6a78073e-6e2a-4a1c-b622-602e8248f71b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>upload-box-file drop-zone </value>
-      <webElementGuid>556fce2f-9b35-4310-9647-83d6afb8b32d</webElementGuid>
+      <webElementGuid>143242af-d52a-4d0a-96ab-c6eb20e7780c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b2-b2-b7-b3-dropzone</value>
-      <webElementGuid>f74d79ad-c5f6-4812-8264-dac083bffc25</webElementGuid>
+      <webElementGuid>edc1b15d-991d-401a-ae3f-4ad1c8b20a2e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file</value>
-      <webElementGuid>a993507c-971f-4cfc-853a-5c7e840fd34d</webElementGuid>
+      <webElementGuid>c6cc5502-38fa-4f4d-920e-c72f56f08fe8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b2-b2-b7-b3-dropzone&quot;)</value>
-      <webElementGuid>ca4a86cb-2069-433f-8956-5e024ba54824</webElementGuid>
+      <webElementGuid>40efbd10-87b5-4838-8529-853933fd35b7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//div[@id='b3-b2-b2-b7-b3-dropzone']</value>
-      <webElementGuid>d5d60071-f6ef-4385-884c-0bfab1ecb51f</webElementGuid>
+      <webElementGuid>a74ae65b-658a-4468-9550-4fe8cfb49558</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b2-b2-b7-$b3']/div[2]/div</value>
-      <webElementGuid>b417180b-0663-444b-a09c-a0e53cc8e65a</webElementGuid>
+      <webElementGuid>a5004a39-c283-4118-bacf-7a90e6c58e51</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Unggah Dokumen'])[1]/following::div[2]</value>
-      <webElementGuid>5daacd8f-a57a-470c-b784-cb79e853e689</webElementGuid>
+      <webElementGuid>ffb8734c-811c-4681-9964-ac6b3c1f5ab9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/div/div/div/div[2]/div</value>
-      <webElementGuid>f89a16da-caeb-4ef3-8361-5ebe3d49f079</webElementGuid>
+      <webElementGuid>b482dfbc-d3f8-41ea-a396-59fdbdb58318</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,6 +95,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[@id = 'b3-b2-b2-b7-b3-dropzone' and (text() = 'Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file' or . = 'Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file')]</value>
-      <webElementGuid>dcc6c6a9-b699-44e4-8346-a733a1aaa953</webElementGuid>
+      <webElementGuid>9eff96d4-8c30-4fbd-bda7-dd21b2d7af7a</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

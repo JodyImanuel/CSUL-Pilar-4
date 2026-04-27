@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>jumlah_surat_peringatan_2</name>
+   <tag></tag>
+   <elementGuidId>33489949-8709-4b39-88bd-e1c1edbdf4c7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.l6e9i4gve5s&quot;] .ThemeGrid_MarginGutter[data-expression=&quot;&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[3]/div/div[1]/div[1]/section/header/div[1]/div[2]/button/div/div/span[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>b16303f9-e911-44b4-b1a0-96d87d818328</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ThemeGrid_MarginGutter</value>
+      <webElementGuid>4d32f84e-6c77-4bbd-87c3-c559704c282e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> (1)</value>
+      <webElementGuid>18e58db7-0957-455c-94b7-1dd662e7f777</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ead3eebc2fbd7bddc491e534aa3e6c5e</value>
+      <webElementGuid>7eea36b3-2965-4261-b152-e2a5569d5e97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.l6e9i4gve5s']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ThemeGrid_MarginGutter ') and (@data-expression = '')]</value>
+      <webElementGuid>c76b793a-fd37-457a-ab89-a1b328350622</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.l6e9i4gve5s']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ThemeGrid_MarginGutter ') and (@data-expression = '')]</value>
+      <webElementGuid>4b383301-535a-4097-92b9-e87e147e114e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' (1)' or . = ' (1)')]</value>
+      <webElementGuid>89e79bb0-e0b8-46f9-9c9e-b73b09505d85</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-CBU-Utilitas</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8aed31ee-afbb-4058-99f5-c69f66088a70</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>738a6bfe-000f-4a50-abf2-6482292a8665</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'CBU Utility test v1'</defaultValue>
+      <description></description>
+      <id>738a6bfe-000f-4a50-abf2-6482292a8665</id>
+      <masked>false</masked>
+      <name>Test</name>
+   </variable>
+</TestCaseEntity>

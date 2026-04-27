@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>jumlah_surat_peringatan_3</name>
+   <tag></tag>
+   <elementGuidId>d82b475f-026b-41e1-b626-a6e981af0aaf</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.28no8oq10eq&quot;] [data-expression=&quot;&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[3]/div/div[1]/div[1]/section/header/div[1]/div[3]/button/div/div/span[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>01c57ffe-295a-4623-8014-e9a7662485a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>(1)</value>
+      <webElementGuid>d5458cee-108a-4414-b29e-1648c1238100</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8e3304e5c987c92a6d4df4dcdc894c02</value>
+      <webElementGuid>3ef85fec-42ff-4a81-8b36-cf7d33eb881b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.28no8oq10eq']//*[@data-expression = '']</value>
+      <webElementGuid>3b646ca4-9d74-4f41-972e-bac706df8d71</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.28no8oq10eq']//*[@data-expression = '']</value>
+      <webElementGuid>a1436e83-58cb-4cd9-94c7-a6310543e172</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '(1)' or . = '(1)')]</value>
+      <webElementGuid>186b1b97-d84b-4b3f-bb3c-316bec6ba597</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

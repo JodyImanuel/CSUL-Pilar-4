@@ -34,6 +34,9 @@ WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staf
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e'), 
     '0', true)
 
+WebUI.selectOptionByValue(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_cabang'), '24', 
+    true)
+
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/button_Cari'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/input_Status_b3-b1-l1_0-169_0-Checkbox2'))
@@ -44,4 +47,6 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-4/RBU/SPV-RB
     0)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/button_Assign_1'))
+
+WebUI.delay(3)
 

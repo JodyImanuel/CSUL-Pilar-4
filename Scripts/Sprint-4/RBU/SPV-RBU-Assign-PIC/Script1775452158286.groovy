@@ -53,3 +53,5 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-4/RBU/SPV-RB
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutDetailMC/button_Kirim Tindak Lanjut_2'))
 
+WebUI.delay(3)
+

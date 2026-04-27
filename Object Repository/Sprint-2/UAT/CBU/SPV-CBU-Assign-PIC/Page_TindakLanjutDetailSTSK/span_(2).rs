@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_(2)</name>
+   <tag></tag>
+   <elementGuidId>e6841a4c-497c-4779-8010-93e5ccb62324</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div[1]/section/header/div[1]/div[2]/button/div/div/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.hyd7gk57vke&quot;] [data-expression=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>88fce340-5622-4d27-9207-20ef499727ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>(1)</value>
+      <webElementGuid>28a7f2c3-72a6-487a-bcc4-424456b8f0a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2866d5383a5d547fee767a8557048083</value>
+      <webElementGuid>aae1e597-b21f-41d4-af03-7128a0f49388</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.hyd7gk57vke']//*[@data-expression = '']</value>
+      <webElementGuid>91dfa392-593f-4f79-8486-f336e297d322</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.hyd7gk57vke']//*[@data-expression = '']</value>
+      <webElementGuid>d0c47158-4531-4256-afc0-6f6b6334c9ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '(1)' or . = '(1)')]</value>
+      <webElementGuid>291cd1f7-4568-4a4e-9964-9de097423d3c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

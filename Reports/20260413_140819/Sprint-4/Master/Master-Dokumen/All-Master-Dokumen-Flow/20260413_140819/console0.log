@@ -1,0 +1,1243 @@
+2026-04-13 14:09:48.758 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KS-11.1.1\configuration\org.eclipse.osgi\150\0\.cp\resources\logback\logback-execution.xml
+2026-04-13 14:09:48.766 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-13 14:09:50.195 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-4/Master/Master-Dokumen/All-Master-Dokumen-Flow
+2026-04-13 14:09:50.387 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-13 14:09:50.389 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-13 14:09:50.391 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-13 14:09:50.392 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-13 14:09:50.393 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-04-13 14:09:50.394 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-13 14:09:50.640 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:09:50.642 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/Master/Master-Dokumen/Petty-Cash/RBU/SPV-RBU-Petty-Cash-Tambah-Dokumen
+2026-04-13 14:09:51.511 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:09:51.774 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:09:51.775 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:09:51.862 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:09:52.164 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:09:52.240 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:10:00.029 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = cb717d62af7bafc75edd4e1581c4af65
+2026-04-13 14:10:00.032 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:10:00.035 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:10:00.042 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:10:00.065 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:10:00.171 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:10:00.858 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:10:00.863 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:10:00.865 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:10:01.033 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:10:05.098 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:10:06.357 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:10:06.363 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:10:06.370 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:10:07.963 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:10:14.853 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:10:20.547 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:10:20.547 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:10:20.625 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 2: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:10:21.155 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 3: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:10:22.653 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 4: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Tambah Dokumen"))
+2026-04-13 14:10:26.182 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422"), "1", true)
+2026-04-13 14:10:28.080 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 6: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:10:28.764 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d"), "0", true)
+2026-04-13 14:10:30.403 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4"), "1", true)
+2026-04-13 14:10:32.116 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 9: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen"), "For Testing")
+2026-04-13 14:10:33.363 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 10: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:10:34.049 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 11: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5)
+2026-04-13 14:10:34.533 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 12: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:10:35.167 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "1", true)
+2026-04-13 14:10:42.464 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "1", true)
+2026-04-13 14:10:43.875 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:10:45.076 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 16: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:10:46.695 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 17: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:10:47.558 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 18: delay(3)
+2026-04-13 14:10:50.638 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 19: closeBrowser()
+2026-04-13 14:10:51.665 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 20: callTestCase(findTestCase("Login/Staff-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:10:51.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:10:51.754 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:10:51.914 DEBUG testcase.Staff-RBU                       - 1: openBrowser("")
+2026-04-13 14:10:51.916 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:10:51.922 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:10:53.423 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a67112717507b5313f4988b5361ff35e
+2026-04-13 14:10:53.424 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:10:53.426 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:10:53.427 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:10:53.428 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:10:53.473 DEBUG testcase.Staff-RBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:10:56.378 DEBUG testcase.Staff-RBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:10:56.380 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:10:56.382 DEBUG testcase.Staff-RBU                       - 4: maximizeWindow()
+2026-04-13 14:10:56.499 DEBUG testcase.Staff-RBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "dede.ariyanto")
+2026-04-13 14:11:00.836 DEBUG testcase.Staff-RBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:11:01.781 DEBUG testcase.Staff-RBU                       - 7: delay(15)
+2026-04-13 14:11:01.786 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:11:01.787 DEBUG testcase.Staff-RBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:11:02.591 DEBUG testcase.Staff-RBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), STOP_ON_FAILURE)
+2026-04-13 14:11:07.365 DEBUG testcase.Staff-RBU                       - 10: waitForElementPresent(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), 10)
+2026-04-13 14:11:07.757 DEBUG testcase.Staff-RBU                       - 11: doubleClick(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"))
+2026-04-13 14:11:08.323 DEBUG testcase.Staff-RBU                       - 12: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_Dashboard/span_Dashboard_1"))
+2026-04-13 14:11:12.016 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:11:12.019 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:11:12.028 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 21: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:11:12.618 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 22: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Operasional Cabang"))
+2026-04-13 14:11:13.623 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 23: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/a_Petty Cash"))
+2026-04-13 14:11:15.907 DEBUG t.SPV-RBU-Petty-Cash-Tambah-Dokumen      - 24: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-13 14:11:28.133 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'  using regular expression (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-RBU-Petty-Cash-Tambah-Dokumen.run(SPV-RBU-Petty-Cash-Tambah-Dokumen:75)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0_0.run(S0_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div/div[1]/div/div[2]/div[2]/div[1]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at Script1775638529091.run(Script1775638529091.groovy:75)
+	... 13 more
+)
+2026-04-13 14:11:28.161 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-4/Master/Master-Dokumen/Petty-Cash/RBU/SPV-RBU-Petty-Cash-Tambah-Dokumen FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-RBU-Petty-Cash-Tambah-Dokumen.run(SPV-RBU-Petty-Cash-Tambah-Dokumen:75)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0_0.run(S0_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div/div[1]/div/div[2]/div[2]/div[1]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+2026-04-13 14:11:28.173 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/Master/Master-Dokumen/Petty-Cash/RBU/SPV-RBU-Petty-Cash-Tambah-Dokumen
+2026-04-13 14:11:28.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:11:28.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/SPV-CBU-Petty-Cash-Tambah-Dokumen
+2026-04-13 14:11:28.569 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:11:29.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:11:29.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:11:29.678 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:11:29.685 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:11:52.341 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:11:52.344 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:11:57.943 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0e2eef0a7266939ecfed16ef26620296
+2026-04-13 14:11:57.944 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:11:57.949 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:11:57.951 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:11:57.952 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:11:57.993 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:11:58.654 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:11:58.656 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:11:58.659 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:11:58.804 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:12:01.542 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:12:02.398 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:12:02.401 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:12:02.403 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:12:03.920 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:12:07.165 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:12:10.818 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:12:10.818 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:12:10.822 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 2: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:12:11.367 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 3: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:12:12.355 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 4: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Tambah Dokumen"))
+2026-04-13 14:12:15.645 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422"), "1", true)
+2026-04-13 14:12:17.214 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 6: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:12:17.783 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d"), "0", true)
+2026-04-13 14:12:19.269 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4"), "0", true)
+2026-04-13 14:12:20.441 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 9: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen"), "For Testing")
+2026-04-13 14:12:21.365 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 10: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:12:21.802 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 11: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5)
+2026-04-13 14:12:22.347 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 12: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:12:22.953 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "1", true)
+2026-04-13 14:12:27.568 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-13 14:12:28.915 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:12:30.379 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 16: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:12:31.797 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 17: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:12:32.329 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 18: delay(3)
+2026-04-13 14:12:35.344 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 19: closeBrowser()
+2026-04-13 14:12:35.959 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 20: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:12:36.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:12:36.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:12:36.115 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-13 14:12:36.118 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:12:36.120 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:12:37.275 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0aea5af7d1b9db63610b38ed45bf1611
+2026-04-13 14:12:37.275 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:12:37.277 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:12:37.278 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:12:37.279 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:12:37.311 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:12:40.188 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:12:40.190 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:12:40.193 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-13 14:12:40.288 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-13 14:12:44.600 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:12:45.644 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-13 14:12:45.653 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:12:45.657 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:12:46.393 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:12:50.023 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:12:54.453 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:12:54.453 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:12:54.467 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 21: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:12:55.223 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 22: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Operasional Cabang"))
+2026-04-13 14:12:55.908 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 23: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/a_Petty Cash"))
+2026-04-13 14:12:57.362 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 24: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7"), "0", true)
+2026-04-13 14:13:03.776 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 25: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-13 14:13:04.753 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 26: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/button_Cari"))
+2026-04-13 14:13:05.145 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 27: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/button_Pemeriksaan"))
+2026-04-13 14:13:05.848 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 28: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCashDetail/button_Draft"), 5)
+2026-04-13 14:13:09.503 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 29: delay(3)
+2026-04-13 14:13:12.508 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 30: closeBrowser()
+2026-04-13 14:13:13.033 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 31: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:13:13.101 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:13:13.101 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:13:13.116 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:13:13.117 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:13:13.119 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:13:14.466 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = be021256fef8b7d459595f50193b05ff
+2026-04-13 14:13:14.467 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:13:14.468 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:13:14.469 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:13:14.469 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:13:14.490 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:13:18.529 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:13:18.531 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:13:18.532 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:13:18.615 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:13:23.087 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:13:24.190 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:13:24.190 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:13:24.191 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:13:25.305 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:13:30.813 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:13:37.401 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:13:37.403 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:13:37.409 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 32: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:13:38.177 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 33: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:13:39.640 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 34: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "1", true)
+2026-04-13 14:13:45.399 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 35: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-13 14:13:46.533 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 36: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:13:47.954 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 37: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:13:49.363 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 38: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:13:50.030 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 39: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Edit"))
+2026-04-13 14:13:50.803 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 40: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Is Mandatory_b3-b6-Switch1"))
+2026-04-13 14:13:51.653 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 41: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:13:52.263 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 42: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin menyimpan perubahan t_d2e6f4"), 5)
+2026-04-13 14:13:52.834 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 43: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:13:53.449 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 44: delay(3)
+2026-04-13 14:13:56.467 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 45: closeBrowser()
+2026-04-13 14:13:57.081 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 46: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:13:57.155 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:13:57.157 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:13:57.183 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-13 14:13:57.184 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:13:57.187 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:13:58.372 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 12947f2c5acff0df2924f3f1466fe08c
+2026-04-13 14:13:58.373 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:13:58.379 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:13:58.380 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:13:58.381 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:13:58.420 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:14:01.128 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:14:01.131 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-13 14:14:01.130 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:14:01.225 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-13 14:14:05.392 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:14:06.276 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-13 14:14:06.279 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:14:06.279 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:14:07.013 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:14:12.070 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:14:19.114 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:14:19.114 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:14:19.122 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 47: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:14:19.566 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 48: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/div_Operasional Cabang"))
+2026-04-13 14:14:20.251 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 49: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_Dashboard/a_Petty Cash"))
+2026-04-13 14:14:21.142 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 50: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7"), "0", true)
+2026-04-13 14:14:26.179 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 51: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-13 14:14:27.413 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 52: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/button_Cari"))
+2026-04-13 14:14:27.956 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 53: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCash/button_Pemeriksaan"))
+2026-04-13 14:14:28.807 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 54: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_PettyCashDetail/button_Draft"), 5)
+2026-04-13 14:14:33.306 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/SPV-CBU-Petty-Cash-Tambah-Dokumen
+2026-04-13 14:14:33.310 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:14:33.310 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen
+2026-04-13 14:14:33.477 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:14:33.553 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:14:33.557 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:14:33.610 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:14:33.615 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:14:34.514 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:14:34.517 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:14:35.894 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b1b753c4198e83caddc3665f925758f4
+2026-04-13 14:14:35.901 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:14:35.903 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:14:35.905 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:14:35.906 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:14:35.931 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:14:38.714 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:14:38.717 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:14:38.717 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:14:38.809 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:14:43.203 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:14:44.123 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:14:44.123 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:14:44.123 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:14:44.823 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:14:49.549 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:14:54.693 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:14:54.693 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:14:54.700 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 2: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:14:55.235 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 3: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:14:57.089 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 4: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Tambah Dokumen"))
+2026-04-13 14:15:01.519 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422"), "2", true)
+2026-04-13 14:15:03.323 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 6: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:15:03.845 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d"), "0", true)
+2026-04-13 14:15:05.195 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4"), "0", true)
+2026-04-13 14:15:06.373 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 9: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen"), "For Testing")
+2026-04-13 14:15:07.243 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 10: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:15:07.733 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 11: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5)
+2026-04-13 14:15:08.157 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 12: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:15:08.744 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "2", true)
+2026-04-13 14:15:14.821 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-13 14:15:15.911 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:15:16.981 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 16: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:15:18.029 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 17: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:15:18.721 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 18: delay(3)
+2026-04-13 14:15:21.735 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 19: closeBrowser()
+2026-04-13 14:15:22.356 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 20: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:15:22.421 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:15:22.421 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:15:22.442 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-13 14:15:22.443 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:15:22.446 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:15:23.563 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e662b7fc01f914494a58647440f0151a
+2026-04-13 14:15:23.564 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:15:23.565 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:15:23.566 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:15:23.568 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:15:23.593 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:15:26.641 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:15:26.642 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:15:26.643 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-13 14:15:26.725 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-13 14:15:31.908 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:15:32.720 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-13 14:15:32.720 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:15:32.720 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:15:33.379 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:15:36.774 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:15:40.437 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:15:40.437 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:15:40.442 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 21: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:15:50.844 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2026-04-13 14:15:50.983 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 22: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Operasional Cabang"))
+2026-04-13 14:15:51.725 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 23: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/a_Utilitas  Fasilitas Kantor"))
+2026-04-13 14:15:52.530 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 24: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_PettyCash/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7"), "14", true)
+2026-04-13 14:15:56.313 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 25: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-13 14:15:57.800 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 26: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_PettyCash/button_Cari"))
+2026-04-13 14:15:58.331 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 27: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MonitoringReviewUtilityFacility/button_Pemeriksaan"))
+2026-04-13 14:15:59.397 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 28: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MonitoringReviewUtilityFacilityDetail/button_Submit"), 5)
+2026-04-13 14:16:01.023 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 29: delay(3)
+2026-04-13 14:16:04.039 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 30: closeBrowser()
+2026-04-13 14:16:04.677 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 31: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:16:04.742 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:16:04.742 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:16:04.767 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:16:04.773 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:16:04.775 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:16:05.889 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1ce89e902ff01b71e95670d3bbb4ce34
+2026-04-13 14:16:05.889 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:16:05.890 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:16:05.891 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:16:05.891 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:16:05.909 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:16:08.625 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:16:08.626 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:16:08.628 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:16:08.717 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:16:14.149 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:16:15.040 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:16:15.040 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:16:15.040 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:16:15.726 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:16:19.260 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:16:22.243 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:16:22.243 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:16:22.245 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 32: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:16:22.739 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 33: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:16:23.883 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 34: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "2", true)
+2026-04-13 14:16:28.490 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 35: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-13 14:16:29.537 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 36: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:16:30.583 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 37: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:16:31.942 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 38: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:16:32.641 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 39: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Edit"))
+2026-04-13 14:16:33.655 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 40: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2"))
+2026-04-13 14:16:44.053 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen.run(SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen:114)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0_0.run(S0_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2' located by 'By.xpath: /html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[1]/form/div[3]/div/div/div[2]/div[2]/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Script1775637069626.run(Script1775637069626.groovy:114)
+	... 13 more
+)
+2026-04-13 14:16:44.058 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen.run(SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen:114)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0_0.run(S0_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2' located by 'By.xpath: /html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[1]/form/div[3]/div/div/div[2]/div[2]/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+2026-04-13 14:16:44.065 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen
+2026-04-13 14:16:44.069 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:16:44.069 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/RBU/SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen
+2026-04-13 14:16:44.328 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:16:44.395 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:16:44.395 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:16:44.415 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:16:44.415 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:16:44.928 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:16:44.930 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:16:46.370 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1bb76e7fd53629da1c856b8d13468ec9
+2026-04-13 14:16:46.370 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:16:46.370 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:16:46.370 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:16:46.375 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:16:46.413 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:16:48.997 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:16:48.998 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:16:48.999 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:16:49.115 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:16:52.633 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:16:53.929 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:16:53.930 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:16:53.931 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:16:54.860 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:16:58.361 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:17:01.976 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:17:01.976 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:17:01.977 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 2: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:17:03.336 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 3: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:17:04.641 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 4: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Tambah Dokumen"))
+2026-04-13 14:17:08.590 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422"), "2", true)
+2026-04-13 14:17:10.073 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 6: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:17:10.647 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d"), "0", true)
+2026-04-13 14:17:12.778 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4"), "1", true)
+2026-04-13 14:17:13.966 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 9: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen"), "For Testing")
+2026-04-13 14:17:15.007 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 10: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:17:15.566 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 11: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5)
+2026-04-13 14:17:16.053 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 12: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:17:16.776 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "2", true)
+2026-04-13 14:17:23.191 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "1", true)
+2026-04-13 14:17:24.635 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:17:25.643 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 16: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:17:26.747 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 17: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:17:27.275 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 18: delay(3)
+2026-04-13 14:17:30.283 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 19: closeBrowser()
+2026-04-13 14:17:30.899 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 20: callTestCase(findTestCase("Login/Staff-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:17:30.963 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:17:30.963 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:17:30.982 DEBUG testcase.Staff-RBU                       - 1: openBrowser("")
+2026-04-13 14:17:30.982 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:17:30.983 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:17:32.114 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 64a56f9745d39eb0e6916e0880ceb017
+2026-04-13 14:17:32.114 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:17:32.114 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:17:32.119 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:17:32.119 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:17:32.150 DEBUG testcase.Staff-RBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:17:34.886 DEBUG testcase.Staff-RBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:17:34.889 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:17:34.889 DEBUG testcase.Staff-RBU                       - 4: maximizeWindow()
+2026-04-13 14:17:34.998 DEBUG testcase.Staff-RBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "dede.ariyanto")
+2026-04-13 14:17:39.049 DEBUG testcase.Staff-RBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:17:40.313 DEBUG testcase.Staff-RBU                       - 7: delay(15)
+2026-04-13 14:17:40.317 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:17:40.319 DEBUG testcase.Staff-RBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:17:41.187 DEBUG testcase.Staff-RBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), STOP_ON_FAILURE)
+2026-04-13 14:17:44.014 DEBUG testcase.Staff-RBU                       - 10: waitForElementPresent(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), 10)
+2026-04-13 14:17:44.340 DEBUG testcase.Staff-RBU                       - 11: doubleClick(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"))
+2026-04-13 14:17:44.946 DEBUG testcase.Staff-RBU                       - 12: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_Dashboard/span_Dashboard_1"))
+2026-04-13 14:17:48.029 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:17:48.029 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:17:48.033 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 21: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:17:48.510 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 22: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Operasional Cabang"))
+2026-04-13 14:17:49.416 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 23: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/a_Utilitas  Fasilitas Kantor"))
+2026-04-13 14:17:50.460 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 24: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_PettyCash/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "1", true)
+2026-04-13 14:17:54.555 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 25: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_PettyCash/button_Cari"))
+2026-04-13 14:17:55.165 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 26: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MonitoringReviewUtilityFacility/button_Pemeriksaan"))
+2026-04-13 14:17:56.213 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 27: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MonitoringReviewUtilityFacilityDetail/button_Submit"), 5)
+2026-04-13 14:17:57.998 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 28: delay(3)
+2026-04-13 14:18:01.017 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 29: closeBrowser()
+2026-04-13 14:18:01.693 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 30: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:18:01.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:18:01.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:18:01.766 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:18:01.768 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:18:01.770 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:18:03.587 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e9d71b5d061236dadc6eec04791d681a
+2026-04-13 14:18:03.587 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:18:03.591 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:18:03.593 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:18:03.593 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:18:03.620 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:18:06.397 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:18:06.401 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:18:06.400 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:18:06.579 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:18:12.384 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:18:13.557 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:18:13.559 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:18:13.559 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:18:14.461 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:18:18.743 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:18:24.015 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:18:24.015 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:18:24.018 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 31: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:18:24.573 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 32: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:18:25.935 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 33: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "2", true)
+2026-04-13 14:18:31.049 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 34: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "1", true)
+2026-04-13 14:18:32.353 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 35: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:18:33.459 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 36: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:18:34.461 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 37: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:18:34.911 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 38: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/button_Edit"))
+2026-04-13 14:18:35.845 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 39: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2"))
+2026-04-13 14:18:46.255 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen.run(SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen:111)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0_0.run(S0_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2' located by 'By.xpath: /html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[1]/form/div[3]/div/div/div[2]/div[2]/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Script1775637069626.run(Script1775637069626.groovy:111)
+	... 13 more
+)
+2026-04-13 14:18:46.263 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/RBU/SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen.run(SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen:111)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0_0.run(S0_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/CBU/Page_MasterDocument/input_Is Active_b3-b7-Switch2' located by 'By.xpath: /html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[1]/form/div[3]/div/div/div[2]/div[2]/span/input' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+2026-04-13 14:18:46.267 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/Master/Master-Dokumen/Utilitas-Fasilitas/RBU/SPV-RBU-Utilitas-Fasilitas-Tambah-Dokumen
+2026-04-13 14:18:46.271 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:18:46.271 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/SPV-CBU-Aset-Tarikan-Tambah-Dokumen
+2026-04-13 14:18:46.557 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:18:46.633 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:18:46.633 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:18:46.653 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:18:46.655 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:18:47.564 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:18:47.568 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:18:48.926 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b9e113cd729804e1bf79b035b12abf44
+2026-04-13 14:18:48.933 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:18:48.934 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:18:48.934 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:18:48.936 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:18:48.961 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:18:51.595 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:18:51.595 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:18:51.598 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:18:51.738 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:18:56.591 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:18:57.484 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:18:57.486 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:18:57.486 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:18:58.331 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:19:02.813 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:19:06.303 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:19:06.303 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:19:06.313 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 2: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:19:06.821 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 3: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:19:07.657 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 4: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Tambah Dokumen"))
+2026-04-13 14:19:11.305 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422"), "3", true)
+2026-04-13 14:19:13.199 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 6: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:19:13.973 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d"), "0", true)
+2026-04-13 14:19:15.533 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4"), "0", true)
+2026-04-13 14:19:16.823 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 9: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen"), "For Testing")
+2026-04-13 14:19:18.020 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 10: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:19:18.743 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 11: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5)
+2026-04-13 14:19:19.243 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 12: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:19:19.697 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "3", true)
+2026-04-13 14:19:26.170 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-13 14:19:27.399 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:19:28.601 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 16: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:19:29.827 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 17: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:19:30.429 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 18: delay(3)
+2026-04-13 14:19:33.434 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 19: closeBrowser()
+2026-04-13 14:19:34.043 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 20: callTestCase(findTestCase("Sprint-3/CBU/SPV-CBU-Assign-Staff"), [:], STOP_ON_FAILURE)
+2026-04-13 14:19:34.133 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:19:34.133 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Sprint-3/CBU/SPV-CBU-Assign-Staff
+2026-04-13 14:19:34.498 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:19:34.564 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:19:34.564 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:19:34.607 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:19:34.612 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:19:34.615 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:19:36.236 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 58d2ccac11a155fc8ff49a1d92d3ff8e
+2026-04-13 14:19:36.240 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:19:36.240 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:19:36.243 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:19:36.243 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:19:36.269 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:19:38.953 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:19:38.955 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:19:38.956 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:19:39.027 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:19:42.531 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:19:43.308 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:19:43.310 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:19:43.310 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:19:44.281 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:19:47.842 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:19:52.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:19:52.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:19:52.293 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:19:52.908 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:19:53.625 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:19:54.533 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "01-05-2010")
+2026-04-13 14:20:00.215 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "01-06-2010")
+2026-04-13 14:20:01.556 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-13 14:20:03.235 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-04-13 14:20:04.800 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:20:05.523 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-197_0-Checkbox2"))
+2026-04-13 14:20:07.720 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign"))
+2026-04-13 14:20:08.731 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: waitForElementPresent(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/div_AssignmentPenugasanPilih OpsiIQBAL PUTR_a025ed"), 5)
+2026-04-13 14:20:09.201 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiIQBAL PUTRA TAWAKALGIANDI _5675aa"), "0", true)
+2026-04-13 14:20:10.425 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1"))
+2026-04-13 14:20:11.223 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "1", true)
+2026-04-13 14:20:21.713 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:20:22.705 DEBUG testcase.SPV-CBU-Assign-Staff            - 17: delay(3)
+2026-04-13 14:20:25.719 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Sprint-3/CBU/SPV-CBU-Assign-Staff
+2026-04-13 14:20:25.719 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:20:25.728 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 21: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:20:25.807 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:20:25.807 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:20:25.864 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-13 14:20:25.875 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:20:26.593 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:20:26.595 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:20:27.653 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0d4807b617cd13c348045fd110d51637
+2026-04-13 14:20:27.655 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:20:27.658 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:20:27.658 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:20:27.658 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:20:27.685 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:20:27.825 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:20:27.827 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:20:27.829 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-13 14:20:28.285 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-13 14:20:31.247 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:20:32.040 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-13 14:20:32.041 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:20:32.041 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:20:33.277 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:20:36.694 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:20:39.659 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:20:39.659 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:20:39.661 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 22: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:20:40.182 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 23: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:20:40.961 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 24: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:20:41.833 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 25: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7"), "14", true)
+2026-04-13 14:20:47.254 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 26: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "0", true)
+2026-04-13 14:20:48.850 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 27: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:20:49.751 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 28: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-04-13 14:20:50.809 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 29: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewDetailAT/div_DOKUMEN PENARIKANPEMERIKSAAN ASET TARIK_c17a56"), 0)
+2026-04-13 14:20:50.840 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-13 14:20:53.037 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 30: delay(3)
+2026-04-13 14:20:56.067 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 31: closeBrowser()
+2026-04-13 14:20:56.569 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 32: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:20:56.636 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:20:56.636 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:20:56.673 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:20:56.677 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:20:56.682 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:20:59.342 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7c95ca25423c88d22b28733acf8d0535
+2026-04-13 14:20:59.343 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:20:59.343 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:20:59.345 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:20:59.348 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:20:59.377 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:21:01.590 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:21:01.591 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:21:01.592 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:21:02.207 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:21:05.923 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:21:06.786 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:21:06.788 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:21:06.788 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:21:07.678 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:21:11.014 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:21:15.193 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:21:15.193 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:21:15.193 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 33: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:21:15.676 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 34: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:21:16.646 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 35: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "3", true)
+2026-04-13 14:21:21.046 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 36: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "0", true)
+2026-04-13 14:21:22.129 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 37: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:21:23.266 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 38: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:21:24.613 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 39: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:21:25.192 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 40: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Edit"))
+2026-04-13 14:21:26.183 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 41: click(findTestObject("Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/Page_MasterDocument/input_Is Active_b3-b8-Switch2"))
+2026-04-13 14:21:27.025 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 42: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:21:27.528 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 43: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin menyimpan perubahan t_d2e6f4"), 5)
+2026-04-13 14:21:28.043 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 44: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:21:28.713 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 45: delay(3)
+2026-04-13 14:21:31.723 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 46: closeBrowser()
+2026-04-13 14:21:32.171 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 47: callTestCase(findTestCase("Sprint-3/CBU/SPV-CBU-Assign-Staff"), [:], STOP_ON_FAILURE)
+2026-04-13 14:21:32.241 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:21:32.241 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Sprint-3/CBU/SPV-CBU-Assign-Staff
+2026-04-13 14:21:32.259 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:21:32.321 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:21:32.321 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:21:32.336 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-13 14:21:32.338 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:21:32.340 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:21:33.508 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 618d6e6cbfb531031ca5e714105627a0
+2026-04-13 14:21:33.509 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:21:33.510 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:21:33.510 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:21:33.511 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:21:33.545 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:21:35.735 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:21:35.732 DEBUG testcase.SPV-CBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:21:35.736 DEBUG testcase.SPV-CBU                         - 4: maximizeWindow()
+2026-04-13 14:21:36.340 DEBUG testcase.SPV-CBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-13 14:21:40.269 DEBUG testcase.SPV-CBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:21:41.116 DEBUG testcase.SPV-CBU                         - 7: delay(15)
+2026-04-13 14:21:41.117 WARN  testcase.SPV-CBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:21:41.119 DEBUG testcase.SPV-CBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:21:42.088 DEBUG testcase.SPV-CBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:21:45.231 DEBUG testcase.SPV-CBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:21:48.570 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-CBU
+2026-04-13 14:21:48.570 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:21:48.573 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:21:49.321 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:21:50.111 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:21:51.216 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "01-05-2010")
+2026-04-13 14:21:54.986 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "01-06-2010")
+2026-04-13 14:21:56.573 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "14", true)
+2026-04-13 14:21:58.837 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-04-13 14:22:00.290 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:22:00.940 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-197_0-Checkbox2"))
+2026-04-13 14:22:01.970 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign"))
+2026-04-13 14:22:02.854 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: waitForElementPresent(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/div_AssignmentPenugasanPilih OpsiIQBAL PUTR_a025ed"), 5)
+2026-04-13 14:22:03.403 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiIQBAL PUTRA TAWAKALGIANDI _5675aa"), "0", true)
+2026-04-13 14:22:04.651 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1"))
+2026-04-13 14:22:05.145 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "1", true)
+2026-04-13 14:22:12.514 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:22:13.144 DEBUG testcase.SPV-CBU-Assign-Staff            - 17: delay(3)
+2026-04-13 14:22:16.154 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Sprint-3/CBU/SPV-CBU-Assign-Staff
+2026-04-13 14:22:16.154 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:22:16.161 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 48: callTestCase(findTestCase("Login/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:22:16.239 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:22:16.241 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:22:16.280 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-13 14:22:16.282 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:22:16.864 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:22:16.868 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:22:18.124 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6a101ecd61a198e13148b423beb7086b
+2026-04-13 14:22:18.124 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:22:18.125 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:22:18.125 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:22:18.126 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:22:18.154 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:22:20.932 DEBUG testcase.Staff-CBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:22:20.933 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:22:20.933 DEBUG testcase.Staff-CBU                       - 4: maximizeWindow()
+2026-04-13 14:22:21.050 DEBUG testcase.Staff-CBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-13 14:22:24.357 DEBUG testcase.Staff-CBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:22:24.995 DEBUG testcase.Staff-CBU                       - 7: delay(15)
+2026-04-13 14:22:24.995 WARN  testcase.Staff-CBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:22:24.995 DEBUG testcase.Staff-CBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:22:26.220 DEBUG testcase.Staff-CBU                       - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:22:30.725 DEBUG testcase.Staff-CBU                       - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:22:35.163 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-CBU
+2026-04-13 14:22:35.163 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:22:35.169 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 49: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:22:35.707 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 50: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:22:36.513 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 51: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:22:37.389 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 52: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7"), "14", true)
+2026-04-13 14:22:42.144 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 53: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "0", true)
+2026-04-13 14:22:43.630 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 54: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:22:44.473 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 55: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-04-13 14:22:45.239 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 56: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewDetailAT/div_DOKUMEN PENARIKANPEMERIKSAAN ASET TARIK_c17a56"), 0)
+2026-04-13 14:22:45.243 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-13 14:22:47.004 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 57: delay(3)
+2026-04-13 14:22:50.016 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/SPV-CBU-Aset-Tarikan-Tambah-Dokumen
+2026-04-13 14:22:50.018 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:22:50.018 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/RBU/SPV-RBU-Aset-Tarikan-Tambah-Dokumen
+2026-04-13 14:22:50.263 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:22:50.331 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:22:50.331 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:22:50.353 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:22:50.353 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:22:50.859 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:22:50.866 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:22:52.159 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f34d7716c884ff5ffe9e252b103a0523
+2026-04-13 14:22:52.159 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:22:52.160 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:22:52.163 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:22:52.165 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:22:52.190 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:22:55.229 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:22:55.231 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:22:55.231 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:22:55.339 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:22:58.490 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:22:59.269 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:22:59.272 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:22:59.272 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:23:00.220 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:23:03.938 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:23:07.393 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:23:07.396 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:23:07.396 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 2: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:23:07.859 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 3: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:23:08.951 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 4: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Tambah Dokumen"))
+2026-04-13 14:23:12.245 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 5: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422"), "3", true)
+2026-04-13 14:23:13.808 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 6: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:23:14.314 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d"), "0", true)
+2026-04-13 14:23:15.635 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4"), "1", true)
+2026-04-13 14:23:16.786 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 9: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen"), "For Testing")
+2026-04-13 14:23:17.871 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 10: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:23:18.595 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 11: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5)
+2026-04-13 14:23:19.145 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 12: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:23:19.877 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 13: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "3", true)
+2026-04-13 14:23:26.300 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "1", true)
+2026-04-13 14:23:27.593 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 15: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:23:28.923 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 16: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:23:30.027 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 17: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:23:30.709 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 18: delay(3)
+2026-04-13 14:23:33.734 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 19: closeBrowser()
+2026-04-13 14:23:34.371 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 20: callTestCase(findTestCase("Sprint-3/RBU/SPV-RBU-Assign-Staff"), [:], STOP_ON_FAILURE)
+2026-04-13 14:23:34.478 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:23:34.478 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff
+2026-04-13 14:23:34.744 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:23:34.819 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:23:34.820 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:23:34.838 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:23:34.839 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:23:34.842 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:23:36.145 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a2f52dd03acca2b39c6b00f59f649a24
+2026-04-13 14:23:36.146 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:23:36.146 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:23:36.146 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:23:36.149 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:23:36.169 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:23:38.759 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:23:38.760 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:23:38.760 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:23:38.886 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:23:45.074 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:23:45.880 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:23:45.880 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:23:45.883 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:23:46.733 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:23:51.202 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:23:55.899 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:23:55.899 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:23:55.902 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:23:56.451 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:23:57.121 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:23:58.163 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "01-01-2026")
+2026-04-13 14:24:04.059 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "01-03-2026")
+2026-04-13 14:24:05.377 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "24", true)
+2026-04-13 14:24:07.591 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-04-13 14:24:08.793 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:24:09.728 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2"))
+2026-04-13 14:24:11.328 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign"))
+2026-04-13 14:24:11.991 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: verifyElementPresent(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/div_AssignmentPenugasanTipe TugasTugas Hari_2fee17"), 5)
+2026-04-13 14:24:12.478 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1"))
+2026-04-13 14:24:13.048 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "1", true)
+2026-04-13 14:24:17.245 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:24:17.977 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: delay(3)
+2026-04-13 14:24:20.985 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff
+2026-04-13 14:24:20.985 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:24:20.985 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 21: callTestCase(findTestCase("Login/Staff-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:24:21.072 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:24:21.072 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:24:21.137 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:24:21.133 DEBUG testcase.Staff-RBU                       - 1: openBrowser("")
+2026-04-13 14:24:21.906 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:24:21.909 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:24:24.288 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0b03116688f64838462069ee636e345a
+2026-04-13 14:24:24.290 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:24:24.290 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:24:24.290 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:24:24.291 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:24:24.311 DEBUG testcase.Staff-RBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:24:27.067 DEBUG testcase.Staff-RBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:24:27.068 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:24:27.068 DEBUG testcase.Staff-RBU                       - 4: maximizeWindow()
+2026-04-13 14:24:27.125 DEBUG testcase.Staff-RBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "dede.ariyanto")
+2026-04-13 14:24:31.340 DEBUG testcase.Staff-RBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:24:32.142 DEBUG testcase.Staff-RBU                       - 7: delay(15)
+2026-04-13 14:24:32.143 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:24:32.143 DEBUG testcase.Staff-RBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:24:33.154 DEBUG testcase.Staff-RBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), STOP_ON_FAILURE)
+2026-04-13 14:24:35.405 DEBUG testcase.Staff-RBU                       - 10: waitForElementPresent(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), 10)
+2026-04-13 14:24:36.083 DEBUG testcase.Staff-RBU                       - 11: doubleClick(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"))
+2026-04-13 14:24:36.568 DEBUG testcase.Staff-RBU                       - 12: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_Dashboard/span_Dashboard_1"))
+2026-04-13 14:24:39.660 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:24:39.660 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:24:39.670 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 22: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:24:40.399 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 23: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:24:41.133 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 24: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:24:41.916 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 25: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "0", true)
+2026-04-13 14:24:46.001 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 26: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:24:46.652 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 27: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-04-13 14:24:47.636 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 28: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewDetailAT/div_DOKUMEN PENARIKANPEMERIKSAAN ASET TARIK_c17a56"), 0)
+2026-04-13 14:24:47.646 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-13 14:24:49.529 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 29: delay(3)
+2026-04-13 14:24:52.549 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 30: closeBrowser()
+2026-04-13 14:24:53.337 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 31: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:24:53.398 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:24:53.398 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:24:53.416 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:24:53.419 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:24:53.421 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:24:55.951 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c352311d898748d6fe209124969a121a
+2026-04-13 14:24:55.952 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:24:55.952 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:24:55.953 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:24:55.953 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:24:55.984 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:24:58.282 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:24:58.282 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:24:58.283 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:24:59.115 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:25:04.508 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:25:05.834 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:25:05.840 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:25:05.843 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:25:06.743 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:25:11.490 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:25:16.230 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:25:16.232 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:25:16.238 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 32: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Master"))
+2026-04-13 14:25:17.061 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 33: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Master Dokumen"))
+2026-04-13 14:25:18.208 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 34: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1"), "3", true)
+2026-04-13 14:25:22.770 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 35: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca"), "1", true)
+2026-04-13 14:25:24.280 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 36: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e"), "0", true)
+2026-04-13 14:25:25.608 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 37: setText(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue"), "For Testing")
+2026-04-13 14:25:26.819 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 38: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari"))
+2026-04-13 14:25:27.578 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 39: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Edit"))
+2026-04-13 14:25:28.657 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 40: click(findTestObject("Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/Page_MasterDocument/input_Is Active_b3-b8-Switch2"))
+2026-04-13 14:25:29.803 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 41: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan"))
+2026-04-13 14:25:30.516 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 42: verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin menyimpan perubahan t_d2e6f4"), 5)
+2026-04-13 14:25:30.964 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 43: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya"))
+2026-04-13 14:25:31.726 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 44: delay(3)
+2026-04-13 14:25:34.753 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 45: closeBrowser()
+2026-04-13 14:25:35.377 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 46: callTestCase(findTestCase("Sprint-3/RBU/SPV-RBU-Assign-Staff"), [:], STOP_ON_FAILURE)
+2026-04-13 14:25:35.458 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:25:35.458 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff
+2026-04-13 14:25:35.501 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:25:35.569 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:25:35.569 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:25:35.606 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-13 14:25:35.608 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:25:35.614 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:25:37.459 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a36f0794cd2fa147a32c2bdef1f2e950
+2026-04-13 14:25:37.460 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:25:37.461 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:25:37.461 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:25:37.462 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:25:37.486 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:25:40.533 DEBUG testcase.SPV-RBU                         - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:25:40.535 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:25:40.536 DEBUG testcase.SPV-RBU                         - 4: maximizeWindow()
+2026-04-13 14:25:40.757 DEBUG testcase.SPV-RBU                         - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-13 14:25:44.382 DEBUG testcase.SPV-RBU                         - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:25:45.146 DEBUG testcase.SPV-RBU                         - 7: delay(15)
+2026-04-13 14:25:45.146 WARN  testcase.SPV-RBU                         - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:25:45.146 DEBUG testcase.SPV-RBU                         - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:25:46.027 DEBUG testcase.SPV-RBU                         - 9: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-13 14:25:50.035 DEBUG testcase.SPV-RBU                         - 10: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-13 14:25:54.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/SPV-RBU
+2026-04-13 14:25:54.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:25:54.557 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:25:55.349 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:25:56.278 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:25:57.349 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Tanggal Reposses_b3-b1-b1-StartDate"), "01-01-2026")
+2026-04-13 14:26:02.468 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input__b3-b1-b1-EndDate"), "01-03-2026")
+2026-04-13 14:26:03.659 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiSEMARANGSURABAYAJAKARTA GR_05f5b9"), "24", true)
+2026-04-13 14:26:05.907 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "0", true)
+2026-04-13 14:26:07.556 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:26:08.366 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-163_0-Checkbox2"))
+2026-04-13 14:26:09.740 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign"))
+2026-04-13 14:26:10.871 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: verifyElementPresent(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/div_AssignmentPenugasanTipe TugasTugas Hari_2fee17"), 5)
+2026-04-13 14:26:11.314 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1"))
+2026-04-13 14:26:12.110 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: selectOptionByValue(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e"), "1", true)
+2026-04-13 14:26:19.438 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: click(findTestObject("Object Repository/Sprint-3/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:26:20.321 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: delay(3)
+2026-04-13 14:26:23.333 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Sprint-3/RBU/SPV-RBU-Assign-Staff
+2026-04-13 14:26:23.333 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:26:23.341 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 47: callTestCase(findTestCase("Login/Staff-RBU"), [:], STOP_ON_FAILURE)
+2026-04-13 14:26:23.422 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:26:23.422 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:26:23.473 DEBUG testcase.Staff-RBU                       - 1: openBrowser("")
+2026-04-13 14:26:23.483 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-13 14:26:24.451 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-13 14:26:24.456 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-13 14:26:27.099 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ecaeff3e8ae3580ccad233aa07d90068
+2026-04-13 14:26:27.100 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 146.0.7680.178
+2026-04-13 14:26:27.100 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-13 14:26:27.101 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-13 14:26:27.102 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-13 14:26:27.125 DEBUG testcase.Staff-RBU                       - 2: navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login")
+2026-04-13 14:26:29.935 DEBUG testcase.Staff-RBU                       - 3: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:26:29.937 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-13 14:26:29.938 DEBUG testcase.Staff-RBU                       - 4: maximizeWindow()
+2026-04-13 14:26:30.051 DEBUG testcase.Staff-RBU                       - 5: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "dede.ariyanto")
+2026-04-13 14:26:34.635 DEBUG testcase.Staff-RBU                       - 6: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-13 14:26:35.738 DEBUG testcase.Staff-RBU                       - 7: delay(15)
+2026-04-13 14:26:35.738 WARN  testcase.Staff-RBU                       - SKIPPED NOT_RUN: delay(15)
+2026-04-13 14:26:35.740 DEBUG testcase.Staff-RBU                       - 8: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-13 14:26:36.810 DEBUG testcase.Staff-RBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), STOP_ON_FAILURE)
+2026-04-13 14:26:41.925 DEBUG testcase.Staff-RBU                       - 10: waitForElementPresent(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"), 10)
+2026-04-13 14:26:42.245 DEBUG testcase.Staff-RBU                       - 11: doubleClick(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_ApplicationsCatalog/span_Risk Control Unit Application"))
+2026-04-13 14:26:42.780 DEBUG testcase.Staff-RBU                       - 12: verifyElementVisible(findTestObject("Object Repository/Login/Staff-RBU-Login/Page_Dashboard/span_Dashboard_1"))
+2026-04-13 14:26:47.513 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/Staff-RBU
+2026-04-13 14:26:47.513 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-13 14:26:47.526 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 48: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Monitoring  Review"))
+2026-04-13 14:26:48.327 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 49: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/div_Collection  Recovery"))
+2026-04-13 14:26:49.149 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 50: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Pemeriksaan Aset Tarikan"))
+2026-04-13 14:26:50.241 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 51: selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57"), "0", true)
+2026-04-13 14:26:55.206 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 52: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Cari"))
+2026-04-13 14:26:56.091 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 53: click(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Pemeriksaan"))
+2026-04-13 14:26:57.007 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 54: scrollToElement(findTestObject("Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewDetailAT/div_DOKUMEN PENARIKANPEMERIKSAAN ASET TARIK_c17a56"), 0)
+2026-04-13 14:26:57.013 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - Timeout '0' is invalid. Using default page load timeout: '10'
+2026-04-13 14:26:59.525 DEBUG t.SPV-CBU-Petty-Cash-Tambah-Dokumen      - 55: delay(3)
+2026-04-13 14:27:02.543 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/RBU/SPV-RBU-Aset-Tarikan-Tambah-Dokumen
+2026-04-13 14:27:03.533 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-04-13 14:27:03.533 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Sprint-4/Master/Master-Dokumen/All-Master-Dokumen-Flow
+2026-04-13 14:27:03.535 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

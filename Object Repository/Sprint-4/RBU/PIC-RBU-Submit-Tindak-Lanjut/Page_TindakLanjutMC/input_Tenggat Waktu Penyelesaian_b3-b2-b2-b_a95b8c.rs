@@ -6,12 +6,12 @@
    <elementGuidId>ae4afdb6-b462-43f3-846b-a9b9f5b00fd9</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div[3]/div/aside/div[2]/div/form/div[1]/span/input</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b2-b2-b7-TenggatWaktuPenyelesaian</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[4]/div/aside/div[2]/div/form/div[1]/span/input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>2ff72d95-882e-4e54-90bb-9488dafc543a</webElementGuid>
+      <webElementGuid>3cbee7a4-6c98-4de4-8ab5-77fda6e8e532</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control OSFillParent</value>
-      <webElementGuid>87c1d0cc-67cc-4a0c-b696-86b5ed9354f5</webElementGuid>
+      <webElementGuid>fa91cc84-fe8f-4af2-a953-9745b963393d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>date</value>
-      <webElementGuid>4ebcca76-4d7b-4975-af55-f379b2031bea</webElementGuid>
+      <webElementGuid>5d25e7c3-ea08-44ec-87e0-eb7202e34e79</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>aria-required</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>28ff0f8a-6cb2-4dfc-9a6e-8f1c838aec20</webElementGuid>
+      <webElementGuid>05f64b70-6dd9-4ee1-9d20-1a755be207fc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>min</name>
       <type>Main</type>
       <value>2026-04-06</value>
-      <webElementGuid>96dc2290-4a8f-4bf1-bf60-6838b7ab5784</webElementGuid>
+      <webElementGuid>abab6c0f-f7ec-46cf-b6cb-6abdaa7291c4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b2-b2-b7-TenggatWaktuPenyelesaian</value>
-      <webElementGuid>61ea509d-ac7f-42e4-a625-9cfb45fee287</webElementGuid>
+      <webElementGuid>3c83875c-8509-4906-bf4f-c00353360f4e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,15 +71,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b2-b2-b7-TenggatWaktuPenyelesaian&quot;)</value>
-      <webElementGuid>ecbca0af-be44-4b0d-8866-7bf9ac1b4994</webElementGuid>
+      <webElementGuid>0c0d731d-3237-434f-a55b-7afed29fb9a5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='b3-b2-b2-b7-TenggatWaktuPenyelesaian']</value>
-      <webElementGuid>cbb8f8b4-0b0b-40d7-8675-c1b41748011e</webElementGuid>
+      <webElementGuid>67ab483a-2fd4-4c52-acd7-3adc1d7f2fd1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='b3-b2-b2-b7-Form1']/div/span/input</value>
-      <webElementGuid>1cef2d4d-4c4b-436f-9fc7-4b4858f5ec12</webElementGuid>
+      <webElementGuid>f9269f90-0013-415f-b25a-6b09aa391039</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form/div/span/input</value>
-      <webElementGuid>c2c00d8a-f59f-420f-a61a-ece29107ae01</webElementGuid>
+      <webElementGuid>38493a8d-f705-40d6-982f-c3824c0c6807</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +103,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'date' and @id = 'b3-b2-b2-b7-TenggatWaktuPenyelesaian']</value>
-      <webElementGuid>2d73dab9-2f7e-42d9-8f6b-35860abc8815</webElementGuid>
+      <webElementGuid>7cd67f2c-352d-474b-8a77-400c8c3cbddb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -37,7 +37,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '1', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen'), 
-    'Auto Test 3')
+    'For Testing')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan'))
 
@@ -56,7 +56,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '0', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue'), 
-    'Auto Test 3')
+    'For Testing')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari'))
 
@@ -104,7 +104,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '0', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue'), 
-    'Auto Test 3')
+    'For Testing')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari'))
 

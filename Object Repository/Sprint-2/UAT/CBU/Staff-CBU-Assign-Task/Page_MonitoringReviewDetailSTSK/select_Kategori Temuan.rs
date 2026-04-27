@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Kategori Temuan</name>
+   <tag></tag>
+   <elementGuidId>4a451bf5-2e25-45a4-853a-e20ce169e152</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.hh13ir081pn&quot;] [data-container=&quot;&quot;]:nth-child(8) .dropdown[required=&quot;&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div[2]/div[1]/section/section/div/div[2]/article/div/div/div/div[3]/div/aside/div[2]/div/form/div[8]/div/select</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>300fb5b1-264a-4aaa-a49f-ac153bff96bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-display dropdown</value>
+      <webElementGuid>07cf2da4-240b-4a3e-9859-37959476effa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-disabled</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>72b2ca6e-a330-47ae-8e92-08cb6fa38265</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>b3-b1-b2-b8-b4-KategoriTemuan</value>
+      <webElementGuid>61dbd0e2-9b9b-42c2-94f7-00b5c4b27e03</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>d5300feb-a50b-41e9-affa-0da212fd622c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pilih Opsi...RendahSedangTinggi</value>
+      <webElementGuid>649e426c-a150-4422-90ba-f377b6fcb32f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-26268964244a2930595abed09e7d452b</value>
+      <webElementGuid>25ad4ef2-7cce-4a58-94ec-89e4f1eb8bcc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.hh13ir081pn']//*[(@data-container = '') and (position() = 8)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown ') and (@required = '')]</value>
+      <webElementGuid>6c81cd24-759d-46e3-a950-85461314b6a8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.hh13ir081pn']//*[(@data-container = '') and (position() = 8)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown ') and (@required = '')]</value>
+      <webElementGuid>92c48b54-be7a-4762-bce7-ab8502ff85cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'b3-b1-b2-b8-b4-KategoriTemuan' and (text() = 'Pilih Opsi...RendahSedangTinggi' or . = 'Pilih Opsi...RendahSedangTinggi')]</value>
+      <webElementGuid>1ee78742-9a27-43da-bb9f-a3d8b9c7a496</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,57 @@
+2026-04-23 09:24:09.445 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KS-11.1.1\configuration\org.eclipse.osgi\150\0\.cp\resources\logback\logback-execution.xml
+2026-04-23 09:24:09.450 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-23 09:24:10.601 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-2/UAT/RBU/Surat-Tugas-Surat-Kuasa-RBU-Flow
+2026-04-23 09:24:10.733 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-23 09:24:10.734 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-23 09:24:10.734 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-23 09:24:10.736 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-23 09:24:10.737 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.113
+2026-04-23 09:24:10.738 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-23 09:24:10.955 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 09:24:10.956 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut
+2026-04-23 09:24:11.549 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 1: callTestCase(findTestCase("Login/UAT/SPV-RBU"), [:], STOP_ON_FAILURE)
+2026-04-23 09:24:11.770 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 09:24:11.770 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-RBU
+2026-04-23 09:24:11.873 DEBUG testcase.SPV-RBU                         - 1: openBrowser("")
+2026-04-23 09:24:12.224 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-23 09:24:12.291 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-23 09:24:15.503 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = bb2b737478e98b4deb24b260397199da
+2026-04-23 09:24:15.507 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-23 09:24:15.508 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-23 09:24:15.510 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-23 09:24:15.529 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-23 09:24:15.636 DEBUG testcase.SPV-RBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-23 09:24:20.678 DEBUG testcase.SPV-RBU                         - 3: maximizeWindow()
+2026-04-23 09:24:20.848 DEBUG testcase.SPV-RBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga")
+2026-04-23 09:24:25.586 DEBUG testcase.SPV-RBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-23 09:24:26.670 DEBUG testcase.SPV-RBU                         - 6: delay(15)
+2026-04-23 09:24:41.722 DEBUG testcase.SPV-RBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-23 09:24:42.368 DEBUG testcase.SPV-RBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-23 09:24:49.714 DEBUG testcase.SPV-RBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-23 09:24:54.256 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-RBU
+2026-04-23 09:24:54.256 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-23 09:24:54.267 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 2: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut"))
+2026-04-23 09:24:54.787 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 3: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery"))
+2026-04-23 09:24:55.693 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 4: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-23 09:24:56.870 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 5: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang"), "24", false)
+2026-04-23 09:25:03.477 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 6: selectOptionByValue(findTestObject("Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_Pilih Opsi_status"), "0", false)
+2026-04-23 09:25:04.802 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 7: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari"))
+2026-04-23 09:25:05.721 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 8: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut"))
+2026-04-23 09:25:07.023 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 9: STSKRUN()
+2026-04-23 09:25:07.027 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 1: sp1 = getText(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(1)"))
+2026-04-23 09:25:09.845 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 2: sp2 = getText(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(2)"))
+2026-04-23 09:25:10.173 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 3: if (sp1 == "(0)")
+2026-04-23 09:25:10.177 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 4: if (sp1 == "(1)")
+2026-04-23 09:25:10.180 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 1: click(findTestObject("Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/button_Tindak Lanjut_surat-kuasa"))
+2026-04-23 09:25:10.619 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 2: selectOptionByValue(findTestObject("Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSTSK/select_Select a category-surat-kuasa"), "0", false)
+2026-04-23 09:25:12.783 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 3: setText(findTestObject("Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSTSK/textarea_Catatan_surat-kuasa"), "Data Approved ya")
+2026-04-23 09:25:14.092 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 4: click(findTestObject("Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSTSK/button_Submit-surat-kuasa"))
+2026-04-23 09:25:15.084 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 5: click(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_surat_kuasa"))
+2026-04-23 09:25:21.524 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 5: if (sp2 == "(0)")
+2026-04-23 09:25:21.539 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 1: click(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_surat_kuasa"))
+2026-04-23 09:25:22.476 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 6: if (sp2 == "(1)")
+2026-04-23 09:25:22.487 DEBUG testcase.SPV-RBU-Submit-Tindak-Lanjut    - 10: delay(3)
+2026-04-23 09:25:25.506 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut
+2026-04-23 09:25:26.197 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-04-23 09:25:26.198 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Sprint-2/UAT/RBU/Surat-Tugas-Surat-Kuasa-RBU-Flow
+2026-04-23 09:25:26.198 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

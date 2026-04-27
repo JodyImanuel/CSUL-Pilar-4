@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>collection_recovery</name>
+   <tag></tag>
+   <elementGuidId>6f2064e3-5667-43be-8746-53362ae55e89</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.9z2nazmjsg&quot;] .osui-submenu__header__item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/aside/div/div/nav/div[2]/div/div/div/div[4]/div/div/div[2]/div/div/div[4]/div/div/div[1]/div[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>1da26277-62c9-4d8a-b3a4-6f4a6174caf6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>osui-submenu__header__item</value>
+      <webElementGuid>b51e07f0-bcef-4a9a-a35e-f0afdd93510d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>b2-l1-16_9-b4-l1-55_7-b1-Menu</value>
+      <webElementGuid>70c27ea7-2d0a-4708-8a10-196a49c2837d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Collection &amp; Recovery</value>
+      <webElementGuid>c649b4d2-5aef-46ad-8e7d-d3cd81c9f438</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-336852a469a85f59bfd955808edf00bd</value>
+      <webElementGuid>49568764-22a0-4491-9bb7-78e8bd5a776b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.9z2nazmjsg']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' osui-submenu__header__item ')]</value>
+      <webElementGuid>f22acf00-b4ef-4412-b042-a594a578ba1f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.9z2nazmjsg']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' osui-submenu__header__item ')]</value>
+      <webElementGuid>a5985fc4-2890-4a2f-924e-c35cf93985c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'b2-l1-16_9-b4-l1-55_7-b1-Menu' and (text() = 'Collection &amp; Recovery' or . = 'Collection &amp; Recovery')]</value>
+      <webElementGuid>4b9558fe-a1f6-42bd-8b84-6e20bd4c740d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

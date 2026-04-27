@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-RBU-Utilitas</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e33c40e0-ff1e-4bad-ada0-050dc2d7a2ad</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>06f6bc3f-6792-4f25-8aed-6a02da687f66</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RBU Testing v1'</defaultValue>
+      <description></description>
+      <id>06f6bc3f-6792-4f25-8aed-6a02da687f66</id>
+      <masked>false</masked>
+      <name>Test</name>
+   </variable>
+</TestCaseEntity>

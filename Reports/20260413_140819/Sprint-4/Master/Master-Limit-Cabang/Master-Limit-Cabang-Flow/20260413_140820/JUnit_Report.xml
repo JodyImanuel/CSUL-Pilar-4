@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Master-Limit-Cabang-Flow" time="99.503" tests="2" failures="2" errors="0">
+   <testsuite name="Master-Limit-Cabang-Flow" tests="2" failures="2" errors="0" time="99.503" skipped="0" timestamp="2026-04-13T07:27:20.703Z" hostname="Lenovo T490 - LITTLESNOW" id="Test Suites/Sprint-4/Master/Master-Limit-Cabang/Master-Limit-Cabang-Flow">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820"/>
+         <property name="logFiles" value="C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820\\console0.log, C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820\\execution0.log"/>
+         <property name="attachments" value="C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820\\1776065291145.png, C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820\\1776065339448.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Lenovo T490 - LITTLESNOW"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.1.1.0"/>
+         <property name="browser" value="Chrome 146.0.7680.178"/>
+         <property name="userFullName" value="Jody Imanuel"/>
+         <property name="hostAddress" value="192.168.12.2"/>
+         <property name="sessionId" value="1c543281dc05a71919d1c8e601377d6d"/>
+         <property name="projectName" value="Pilar4-CSUL-Regression"/>
+         <property name="seleniumVersion" value="4.39.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang" time="50.244" classname="Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang" status="FAILED">
+         <failure type="FAILED" message="Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)&#xa;	at SPV-CBU-Limit-Cabang.run(SPV-CBU-Limit-Cabang:47)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)&#xa;	at S1_0.run(S1_0.groovy:40)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 19 more&#xa;"/>
+         <system-out><![CDATA[13-04-2026T14:27:21 - [TEST_CASE][FAILED] - Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang: Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-CBU-Limit-Cabang.run(SPV-CBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+
+13-04-2026T14:27:22 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/SPV-CBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/SPV-CBU' successfully
+
+13-04-2026T14:27:22 - [TEST_CASE][PASSED] - Test Cases/Login/SPV-CBU: Test Cases/Login/SPV-CBU
+
+13-04-2026T14:27:23 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+13-04-2026T14:27:24 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+13-04-2026T14:27:24 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+13-04-2026T14:27:29 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+13-04-2026T14:27:29 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login"): Navigate to 'https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login' successfully
+
+13-04-2026T14:27:29 - [MESSAGE][PASSED] - Navigate to 'https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login' successfully
+
+13-04-2026T14:27:29 - [TEST_STEP][NOT_RUN] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+
+13-04-2026T14:27:30 - [MESSAGE][NOT_RUN] - NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+
+13-04-2026T14:27:30 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+13-04-2026T14:27:30 - [MESSAGE][PASSED] - Current window maximized
+
+13-04-2026T14:27:30 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto"): Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+13-04-2026T14:27:34 - [MESSAGE][PASSED] - Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+13-04-2026T14:27:34 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+13-04-2026T14:27:36 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+13-04-2026T14:27:36 - [TEST_STEP][NOT_RUN] - delay(15): NOT_RUN: delay(15)
+
+13-04-2026T14:27:36 - [MESSAGE][NOT_RUN] - NOT_RUN: delay(15)
+
+13-04-2026T14:27:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+13-04-2026T14:27:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+13-04-2026T14:27:36 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+13-04-2026T14:27:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+13-04-2026T14:27:40 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+13-04-2026T14:27:44 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+13-04-2026T14:27:44 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/SPV-CBU' successfully
+
+13-04-2026T14:27:44 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master' is clicked on
+
+13-04-2026T14:27:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master' is clicked on
+
+13-04-2026T14:27:44 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang' is clicked on
+
+13-04-2026T14:27:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang' is clicked on
+
+13-04-2026T14:27:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit' is clicked on
+
+13-04-2026T14:27:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit' is clicked on
+
+13-04-2026T14:27:51 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU"), "0", true): All options with value '0' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU'  using regular expression
+
+13-04-2026T14:27:53 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU'  using regular expression
+
+13-04-2026T14:27:53 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa"), "6", true): All options with value '6' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa'  using regular expression
+
+13-04-2026T14:27:55 - [MESSAGE][PASSED] - All options with value '6' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa'  using regular expression
+
+13-04-2026T14:27:55 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask"), STOP_ON_FAILURE): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask' is clicked on
+
+13-04-2026T14:27:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask' is clicked on
+
+13-04-2026T14:27:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask"), "1234567"): Text '1234567' is set on object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask'
+
+13-04-2026T14:27:58 - [MESSAGE][PASSED] - Text '1234567' is set on object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask'
+
+13-04-2026T14:27:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan' is clicked on
+
+13-04-2026T14:27:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan' is clicked on
+
+13-04-2026T14:27:59 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5): Object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405' is present
+
+13-04-2026T14:27:59 - [MESSAGE][PASSED] - Object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405' is present
+
+13-04-2026T14:27:59 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya' is clicked on
+
+13-04-2026T14:28:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya' is clicked on
+
+13-04-2026T14:28:00 - [TEST_STEP][FAILED] - selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU"), "0", true): Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-CBU-Limit-Cabang.run(SPV-CBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at Script1775630720144.run(Script1775630720144.groovy:47)
+	... 13 more
+)
+
+13-04-2026T14:28:11 - [MESSAGE][FAILED] - Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-CBU-Limit-Cabang.run(SPV-CBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at Script1775630720144.run(Script1775630720144.groovy:47)
+	... 13 more
+)
+[[ATTACHMENT|C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820\\1776065291145.png]]]]></system-out>
+         <system-err><![CDATA[13-04-2026T14:27:21 - [TEST_CASE][FAILED] - Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang: Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '0' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-CBU-Limit-Cabang.run(SPV-CBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang" time="48.756" classname="Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang" status="FAILED">
+         <failure type="FAILED" message="Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)&#xa;	at SPV-RBU-Limit-Cabang.run(SPV-RBU-Limit-Cabang:47)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)&#xa;	at S1_0.run(S1_0.groovy:40)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)&#xa;	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 19 more&#xa;"/>
+         <system-out><![CDATA[13-04-2026T14:28:11 - [TEST_CASE][FAILED] - Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang: Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-RBU-Limit-Cabang.run(SPV-RBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more
+
+
+13-04-2026T14:28:11 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/SPV-RBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/SPV-RBU' successfully
+
+13-04-2026T14:28:11 - [TEST_CASE][PASSED] - Test Cases/Login/SPV-RBU: Test Cases/Login/SPV-RBU
+
+13-04-2026T14:28:12 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+13-04-2026T14:28:12 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+13-04-2026T14:28:13 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+13-04-2026T14:28:13 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+13-04-2026T14:28:15 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+13-04-2026T14:28:15 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login"): Navigate to 'https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login' successfully
+
+13-04-2026T14:28:17 - [MESSAGE][PASSED] - Navigate to 'https://sakti-sandbox.csulfinance.com/CSULFoundation_Login/Login' successfully
+
+13-04-2026T14:28:17 - [TEST_STEP][NOT_RUN] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+
+13-04-2026T14:28:17 - [MESSAGE][NOT_RUN] - NOT_RUN: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+
+13-04-2026T14:28:17 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+13-04-2026T14:28:17 - [MESSAGE][PASSED] - Current window maximized
+
+13-04-2026T14:28:17 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "taufan.minangga"): Text 'taufan.minangga' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+13-04-2026T14:28:22 - [MESSAGE][PASSED] - Text 'taufan.minangga' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+13-04-2026T14:28:22 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+13-04-2026T14:28:23 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+13-04-2026T14:28:23 - [TEST_STEP][NOT_RUN] - delay(15): NOT_RUN: delay(15)
+
+13-04-2026T14:28:23 - [MESSAGE][NOT_RUN] - NOT_RUN: delay(15)
+
+13-04-2026T14:28:23 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+13-04-2026T14:28:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+13-04-2026T14:28:24 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+13-04-2026T14:28:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+13-04-2026T14:28:29 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+13-04-2026T14:28:32 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+13-04-2026T14:28:32 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/SPV-RBU' successfully
+
+13-04-2026T14:28:33 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master' is clicked on
+
+13-04-2026T14:28:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master' is clicked on
+
+13-04-2026T14:28:35 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang' is clicked on
+
+13-04-2026T14:28:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang' is clicked on
+
+13-04-2026T14:28:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit' is clicked on
+
+13-04-2026T14:28:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit' is clicked on
+
+13-04-2026T14:28:41 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU"), "1", true): All options with value '1' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU'  using regular expression
+
+13-04-2026T14:28:43 - [MESSAGE][PASSED] - All options with value '1' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU'  using regular expression
+
+13-04-2026T14:28:43 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa"), "15", true): All options with value '15' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa'  using regular expression
+
+13-04-2026T14:28:45 - [MESSAGE][PASSED] - All options with value '15' are selected in object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa'  using regular expression
+
+13-04-2026T14:28:45 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask"), STOP_ON_FAILURE): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask' is clicked on
+
+13-04-2026T14:28:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask' is clicked on
+
+13-04-2026T14:28:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask"), "1234567"): Text '1234567' is set on object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask'
+
+13-04-2026T14:28:47 - [MESSAGE][PASSED] - Text '1234567' is set on object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask'
+
+13-04-2026T14:28:47 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan' is clicked on
+
+13-04-2026T14:28:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan' is clicked on
+
+13-04-2026T14:28:48 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405"), 5): Object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405' is present
+
+13-04-2026T14:28:48 - [MESSAGE][PASSED] - Object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405' is present
+
+13-04-2026T14:28:48 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya")): Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya' is clicked on
+
+13-04-2026T14:28:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya' is clicked on
+
+13-04-2026T14:28:49 - [TEST_STEP][FAILED] - selectOptionByValue(findTestObject("Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU"), "1", true): Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-RBU-Limit-Cabang.run(SPV-RBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at Script1775630720144.run(Script1775630720144.groovy:47)
+	... 13 more
+)
+
+13-04-2026T14:29:00 - [MESSAGE][FAILED] - Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-RBU-Limit-Cabang.run(SPV-RBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at Script1775630720144.run(Script1775630720144.groovy:47)
+	... 13 more
+)
+[[ATTACHMENT|C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\Master-Limit-Cabang\\Master-Limit-Cabang-Flow\\20260413_140820\\1776065339448.png]]]]></system-out>
+         <system-err><![CDATA[13-04-2026T14:28:11 - [TEST_CASE][FAILED] - Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang: Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to select option by value '1' of object 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU'  using regular expression
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.selectOptionByValue(SelectOptionByValueKeyword.groovy:79)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword.execute(SelectOptionByValueKeyword.groovy:44)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.selectOptionByValue(WebUiBuiltInKeywords.groovy:1269)
+	at SPV-RBU-Limit-Cabang.run(SPV-RBU-Limit-Cabang:47)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S1_0.run(S1_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU' located by 'By.xpath: /html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div/div[1]/div/div/div[2]/div/select' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:193)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:91)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:74)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:69)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:43)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.SelectOptionByValueKeyword$_selectOptionByValue_closure1.doCall(SelectOptionByValueKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 19 more]]></system-err>
+      </testcase>
+      <system-out><![CDATA[13-04-2026T14:27:20 - [TEST_SUITE][FAILED] - Master-Limit-Cabang-Flow: null]]></system-out>
+      <system-err><![CDATA[13-04-2026T14:27:20 - [TEST_SUITE][FAILED] - Master-Limit-Cabang-Flow: null]]></system-err>
+   </testsuite>
+</testsuites>

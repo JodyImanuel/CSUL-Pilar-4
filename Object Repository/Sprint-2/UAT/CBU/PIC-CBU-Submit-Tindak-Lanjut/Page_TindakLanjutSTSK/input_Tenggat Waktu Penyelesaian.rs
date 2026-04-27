@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Tenggat Waktu Penyelesaian</name>
+   <tag></tag>
+   <elementGuidId>dc7559b9-d39a-431d-8999-ef5fc5ce962c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div/section/section/div/div[2]/article/div/div/div[3]/div/aside/div[2]/div/form/div[1]/span/input</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;\30 \.jbnsja8lgt9&quot;] input.form-control.OSFillParent[aria-required=&quot;true&quot;][type=&quot;date&quot;][value=&quot;&quot;][data-input=&quot;&quot;][required=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>252a68f8-3070-46de-8f10-2fe7156399b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control OSFillParent</value>
+      <webElementGuid>0ce96787-6e28-4ef4-a699-8c3f276797d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>date</value>
+      <webElementGuid>de6ea37f-6153-43ae-b954-417e3eb80b5e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-required</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>4f6f6a96-966b-4ef8-8e85-2b04569fce91</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>min</name>
+      <type>Main</type>
+      <value>2026-04-22</value>
+      <webElementGuid>5d9a2a96-8633-42d4-a325-3cbbaac9c154</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>b3-b3-b2-b7-b7-TenggatWaktuPenyelesaian</value>
+      <webElementGuid>a43ea250-00e3-4139-b4ce-e144544fa2b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-730ef0413ab8d4c043264a53d364852f</value>
+      <webElementGuid>a761361b-ebb0-4206-9384-00ccc5d8c6f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = '0.jbnsja8lgt9']//input[@class and contains(concat(' ', normalize-space(@class), ' '), ' form-control ') and contains(concat(' ', normalize-space(@class), ' '), ' OSFillParent ') and (@aria-required = 'true') and (@type = 'date') and (@value = '') and (@data-input = '') and (@required = '')]</value>
+      <webElementGuid>a123cda1-83b4-419d-a27e-930be61e159a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = '0.jbnsja8lgt9']//input[@class and contains(concat(' ', normalize-space(@class), ' '), ' form-control ') and contains(concat(' ', normalize-space(@class), ' '), ' OSFillParent ') and (@aria-required = 'true') and (@type = 'date') and (@value = '') and (@data-input = '') and (@required = '')]</value>
+      <webElementGuid>3adde65c-f619-4625-b308-363029dada74</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'date' and @id = 'b3-b3-b2-b7-b7-TenggatWaktuPenyelesaian']</value>
+      <webElementGuid>b072b9bd-3469-41d2-a06e-6e2cff6843f8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

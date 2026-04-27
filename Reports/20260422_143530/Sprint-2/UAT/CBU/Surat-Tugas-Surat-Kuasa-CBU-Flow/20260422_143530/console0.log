@@ -1,0 +1,403 @@
+2026-04-22 14:35:38.035 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Lenovo T490\.katalon\packages\KS-11.1.1\configuration\org.eclipse.osgi\150\0\.cp\resources\logback\logback-execution.xml
+2026-04-22 14:35:38.044 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\Lenovo T490\git\CSUL-Pilar-4\Include\config\log.properties
+2026-04-22 14:35:39.169 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Sprint-2/UAT/CBU/Surat-Tugas-Surat-Kuasa-CBU-Flow
+2026-04-22 14:35:39.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jody Imanuel
+2026-04-22 14:35:39.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Pilar4-CSUL-Regression
+2026-04-22 14:35:39.305 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Lenovo T490 - LITTLESNOW
+2026-04-22 14:35:39.307 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-04-22 14:35:39.308 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.12.2
+2026-04-22 14:35:39.308 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.1.1.0
+2026-04-22 14:35:39.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:35:39.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff
+2026-04-22 14:35:40.122 DEBUG testcase.SPV-CBU-Assign-Staff            - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-22 14:35:40.360 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:35:40.360 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:35:40.437 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-22 14:35:40.778 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-22 14:35:40.845 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-22 14:35:44.642 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9b7f37f355172a9105e9a44e4e237620
+2026-04-22 14:35:44.645 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-22 14:35:44.646 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-22 14:35:44.649 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-22 14:35:44.672 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-22 14:35:44.758 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-22 14:35:46.899 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-22 14:35:47.026 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-22 14:35:51.298 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-22 14:35:52.219 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-22 14:36:07.270 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-22 14:36:08.277 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-22 14:36:12.155 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-22 14:36:15.792 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:36:15.792 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:36:15.805 DEBUG testcase.SPV-CBU-Assign-Staff            - 2: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/MonitoringReview"))
+2026-04-22 14:36:16.331 DEBUG testcase.SPV-CBU-Assign-Staff            - 3: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/colelctionRecovery"))
+2026-04-22 14:36:17.344 DEBUG testcase.SPV-CBU-Assign-Staff            - 4: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-22 14:36:18.444 DEBUG testcase.SPV-CBU-Assign-Staff            - 5: setText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/input_b3-b1-b2-StartDate"), "01-02-2026")
+2026-04-22 14:36:22.293 DEBUG testcase.SPV-CBU-Assign-Staff            - 6: setText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/input_b3-b1-b2-EndDate"), "30-04-2026")
+2026-04-22 14:36:23.723 DEBUG testcase.SPV-CBU-Assign-Staff            - 7: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_b3-b1-b2-DropdownCabang"), "14", false)
+2026-04-22 14:36:25.157 DEBUG testcase.SPV-CBU-Assign-Staff            - 8: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_b3-b1-b2-DropdownStatus"), "0", false)
+2026-04-22 14:36:26.343 DEBUG testcase.SPV-CBU-Assign-Staff            - 9: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Cari"))
+2026-04-22 14:36:27.132 DEBUG testcase.SPV-CBU-Assign-Staff            - 10: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/input_b3-b1-l1_0-314_0-Checkbox2"))
+2026-04-22 14:36:28.317 DEBUG testcase.SPV-CBU-Assign-Staff            - 11: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Assign"))
+2026-04-22 14:36:29.480 DEBUG testcase.SPV-CBU-Assign-Staff            - 12: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_Penugasan_pop_up"), "0", false)
+2026-04-22 14:36:30.674 DEBUG testcase.SPV-CBU-Assign-Staff            - 13: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Assign_pop_up"))
+2026-04-22 14:36:31.522 DEBUG testcase.SPV-CBU-Assign-Staff            - 14: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_b3-b1-b2-DropdownStatus"), "1", false)
+2026-04-22 14:36:37.747 DEBUG testcase.SPV-CBU-Assign-Staff            - 15: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Cari"))
+2026-04-22 14:36:38.571 DEBUG testcase.SPV-CBU-Assign-Staff            - 16: delay(3)
+2026-04-22 14:36:41.587 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff
+2026-04-22 14:36:41.678 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:36:41.678 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/CBU/Staff-CBU-Assign-Task
+2026-04-22 14:36:41.952 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-22 14:36:42.349 DEBUG testcase.Staff-CBU-Assign-Task           - 1: callTestCase(findTestCase("Login/UAT/Staff-CBU"), [:], STOP_ON_FAILURE)
+2026-04-22 14:36:42.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:36:42.437 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-22 14:36:42.640 DEBUG testcase.Staff-CBU                       - 1: openBrowser("")
+2026-04-22 14:36:42.644 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-22 14:36:43.587 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-22 14:36:43.590 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-22 14:36:45.077 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 88af2c1c78d4680d8aaa92449e737034
+2026-04-22 14:36:45.081 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-22 14:36:45.082 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-22 14:36:45.083 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-22 14:36:45.083 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-22 14:36:45.130 DEBUG testcase.Staff-CBU                       - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-22 14:36:47.825 DEBUG testcase.Staff-CBU                       - 3: maximizeWindow()
+2026-04-22 14:36:47.940 DEBUG testcase.Staff-CBU                       - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra")
+2026-04-22 14:36:53.220 DEBUG testcase.Staff-CBU                       - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-22 14:36:54.027 DEBUG testcase.Staff-CBU                       - 6: delay(15)
+2026-04-22 14:37:09.040 DEBUG testcase.Staff-CBU                       - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-22 14:37:09.656 DEBUG testcase.Staff-CBU                       - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-22 14:37:13.667 DEBUG testcase.Staff-CBU                       - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-22 14:37:16.924 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/Staff-CBU
+2026-04-22 14:37:16.924 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:37:16.933 DEBUG testcase.Staff-CBU-Assign-Task           - 2: waitForElementVisible(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview"), 10)
+2026-04-22 14:37:17.557 DEBUG testcase.Staff-CBU-Assign-Task           - 3: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview"))
+2026-04-22 14:37:18.180 DEBUG testcase.Staff-CBU-Assign-Task           - 4: click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/colectionrecovery"))
+2026-04-22 14:37:18.956 DEBUG testcase.Staff-CBU-Assign-Task           - 5: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-22 14:37:20.225 DEBUG testcase.Staff-CBU-Assign-Task           - 6: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/select_b3-b3-b2-DropdownCabang"), "14", false)
+2026-04-22 14:37:24.055 DEBUG testcase.Staff-CBU-Assign-Task           - 7: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/select_b3-b3-b2-DropdownStatus"), "0", false)
+2026-04-22 14:37:25.204 DEBUG testcase.Staff-CBU-Assign-Task           - 8: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/button_Cari"))
+2026-04-22 14:37:25.919 DEBUG testcase.Staff-CBU-Assign-Task           - 9: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/button_Pemeriksaan"))
+2026-04-22 14:37:26.836 DEBUG testcase.Staff-CBU-Assign-Task           - 10: STSKRUN()
+2026-04-22 14:37:26.840 DEBUG testcase.Staff-CBU-Assign-Task           - 1: sp1 = getText(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/span_(1)"))
+2026-04-22 14:37:28.587 DEBUG testcase.Staff-CBU-Assign-Task           - 2: sp2 = getText(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/span_(2)"))
+2026-04-22 14:37:29.005 DEBUG testcase.Staff-CBU-Assign-Task           - 3: if (sp1 == "(0)")
+2026-04-22 14:37:29.016 DEBUG testcase.Staff-CBU-Assign-Task           - 1: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/span_surat_kuasa"))
+2026-04-22 14:37:29.754 DEBUG testcase.Staff-CBU-Assign-Task           - 4: if (sp1 == "(1)")
+2026-04-22 14:37:29.759 DEBUG testcase.Staff-CBU-Assign-Task           - 5: if (sp2 == "(0)")
+2026-04-22 14:37:29.762 DEBUG testcase.Staff-CBU-Assign-Task           - 6: if (sp2 == "(1)")
+2026-04-22 14:37:29.766 DEBUG testcase.Staff-CBU-Assign-Task           - 1: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/span_View Detail"))
+2026-04-22 14:37:30.991 DEBUG testcase.Staff-CBU-Assign-Task           - 2: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_Surat Peringatan 123"), "0", false)
+2026-04-22 14:37:31.951 DEBUG testcase.Staff-CBU-Assign-Task           - 3: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_SPBM-Penyerahan"), "1", false)
+2026-04-22 14:37:32.727 DEBUG testcase.Staff-CBU-Assign-Task           - 4: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_SPBM-Penarikan"), "1", false)
+2026-04-22 14:37:33.699 DEBUG testcase.Staff-CBU-Assign-Task           - 5: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_Proposal Reposition_Memo Analisa Kasus"), "1", false)
+2026-04-22 14:37:34.806 DEBUG testcase.Staff-CBU-Assign-Task           - 6: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_Dokumen SK"), "0", false)
+2026-04-22 14:37:35.767 DEBUG testcase.Staff-CBU-Assign-Task           - 7: setText(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/input_Tanggal Kembali"), "22-04-2026")
+2026-04-22 14:37:36.954 DEBUG testcase.Staff-CBU-Assign-Task           - 8: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_Keterangan"), "1", false)
+2026-04-22 14:37:38.058 DEBUG testcase.Staff-CBU-Assign-Task           - 9: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/select_Kategori Temuan"), "0", false)
+2026-04-22 14:37:39.150 DEBUG testcase.Staff-CBU-Assign-Task           - 10: setText(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/textarea_Catatan"), "Coba di cek kembali")
+2026-04-22 14:37:40.627 DEBUG testcase.Staff-CBU-Assign-Task           - 11: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/button_Unggah"))
+2026-04-22 14:37:41.324 DEBUG testcase.Staff-CBU-Assign-Task           - 12: uploadFile(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/div_b3-b1-b2-b8-b4-b3-dropzone"), Lorem1)
+2026-04-22 14:37:41.994 WARN  c.k.k.c.w.k.builtin.UploadFileKeyword    - Cannot clear the existing file path in the input element. Continue to upload file.
+2026-04-22 14:37:42.113 DEBUG testcase.Staff-CBU-Assign-Task           - 13: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/button_Unggah_1"))
+2026-04-22 14:37:43.015 DEBUG testcase.Staff-CBU-Assign-Task           - 14: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/button_Simpan"))
+2026-04-22 14:37:43.725 DEBUG testcase.Staff-CBU-Assign-Task           - 15: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/button_Submit"))
+2026-04-22 14:37:44.644 DEBUG testcase.Staff-CBU-Assign-Task           - 16: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/button_Submit_1"))
+2026-04-22 14:37:48.496 DEBUG testcase.Staff-CBU-Assign-Task           - 11: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/select_b3-b3-b2-DropdownStatus"), "2", false)
+2026-04-22 14:37:58.893 DEBUG testcase.Staff-CBU-Assign-Task           - 12: click(findTestObject("Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/button_Cari"))
+2026-04-22 14:37:59.541 DEBUG testcase.Staff-CBU-Assign-Task           - 13: delay(3)
+2026-04-22 14:38:02.548 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/CBU/Staff-CBU-Assign-Task
+2026-04-22 14:38:02.559 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:38:02.559 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Persetujuan
+2026-04-22 14:38:02.850 DEBUG testcase.SPV-CBU-Persetujuan             - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-22 14:38:02.915 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:38:02.915 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:38:02.947 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-22 14:38:02.949 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-22 14:38:03.505 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-22 14:38:03.507 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-22 14:38:04.775 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8063ad3b2dc95f6684dc3bb78bd01c92
+2026-04-22 14:38:04.776 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-22 14:38:04.776 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-22 14:38:04.778 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-22 14:38:04.778 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-22 14:38:04.815 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-22 14:38:09.124 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-22 14:38:09.223 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-22 14:38:13.861 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-22 14:38:23.906 WARN  c.k.k.c.w.k.b.SetEncryptedTextKeyword    - Waiting for element timed out
+2026-04-22 14:38:24.193 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-22 14:38:39.203 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-22 14:38:40.849 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-22 14:38:45.517 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-22 14:38:48.273 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:38:48.273 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:38:48.280 DEBUG testcase.SPV-CBU-Persetujuan             - 2: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/Persetujuan"))
+2026-04-22 14:38:49.338 DEBUG testcase.SPV-CBU-Persetujuan             - 3: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/collection and Recovery"))
+2026-04-22 14:38:50.331 DEBUG testcase.SPV-CBU-Persetujuan             - 4: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-22 14:38:51.936 DEBUG testcase.SPV-CBU-Persetujuan             - 5: setText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/input_b3-b1-b1-StartDate"), "22-04-2026")
+2026-04-22 14:38:55.675 DEBUG testcase.SPV-CBU-Persetujuan             - 6: setText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/input_b3-b1-b1-EndDate"), "22-04-2026")
+2026-04-22 14:38:57.014 DEBUG testcase.SPV-CBU-Persetujuan             - 7: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/select_b3-b1-b1-DropdownCabang"), "14", false)
+2026-04-22 14:38:57.978 DEBUG testcase.SPV-CBU-Persetujuan             - 8: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/select_Pilih Opsi_status"), "0", false)
+2026-04-22 14:38:59.298 DEBUG testcase.SPV-CBU-Persetujuan             - 9: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/button_Cari"))
+2026-04-22 14:38:59.975 DEBUG testcase.SPV-CBU-Persetujuan             - 10: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/button_Persetujuan"))
+2026-04-22 14:39:01.066 DEBUG testcase.SPV-CBU-Persetujuan             - 11: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/span_surat_kuasa"))
+2026-04-22 14:39:03.913 DEBUG testcase.SPV-CBU-Persetujuan             - 12: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/select_Status"), "0", false)
+2026-04-22 14:39:05.498 DEBUG testcase.SPV-CBU-Persetujuan             - 13: setText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/textarea_Catatan"), "Bisa dilanjut ya")
+2026-04-22 14:39:06.709 DEBUG testcase.SPV-CBU-Persetujuan             - 14: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/button_Submit"))
+2026-04-22 14:39:07.427 DEBUG testcase.SPV-CBU-Persetujuan             - 15: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/select_Pilih Opsi_status"), "1", false)
+2026-04-22 14:39:14.896 DEBUG testcase.SPV-CBU-Persetujuan             - 16: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/button_Cari"))
+2026-04-22 14:39:15.772 DEBUG testcase.SPV-CBU-Persetujuan             - 17: delay(3)
+2026-04-22 14:39:18.788 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Persetujuan
+2026-04-22 14:39:18.803 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:39:18.804 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC
+2026-04-22 14:39:19.161 DEBUG testcase.SPV-CBU-Assign-PIC              - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-22 14:39:19.227 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:39:19.227 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:39:19.254 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-22 14:39:19.257 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-22 14:39:19.798 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-22 14:39:19.805 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-22 14:39:21.220 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1d7af318ae76ce87bedc562f50ed8295
+2026-04-22 14:39:21.221 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-22 14:39:21.223 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-22 14:39:21.223 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-22 14:39:21.225 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-22 14:39:21.262 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-22 14:39:24.118 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-22 14:39:24.254 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-22 14:39:28.999 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-22 14:39:29.885 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-22 14:39:44.893 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-22 14:39:45.721 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-22 14:39:51.233 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-22 14:39:54.363 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:39:54.365 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:39:54.371 DEBUG testcase.SPV-CBU-Assign-PIC              - 2: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut"))
+2026-04-22 14:39:55.039 DEBUG testcase.SPV-CBU-Assign-PIC              - 3: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery"))
+2026-04-22 14:39:55.890 DEBUG testcase.SPV-CBU-Assign-PIC              - 4: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-22 14:39:56.718 DEBUG testcase.SPV-CBU-Assign-PIC              - 5: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang"), "14", false)
+2026-04-22 14:40:01.857 DEBUG testcase.SPV-CBU-Assign-PIC              - 6: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari"))
+2026-04-22 14:40:02.575 DEBUG testcase.SPV-CBU-Assign-PIC              - 7: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut"))
+2026-04-22 14:40:03.526 DEBUG testcase.SPV-CBU-Assign-PIC              - 8: STSKRUN()
+2026-04-22 14:40:03.533 DEBUG testcase.SPV-CBU-Assign-PIC              - 1: sp1 = getText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_(1)"))
+2026-04-22 14:40:07.070 DEBUG testcase.SPV-CBU-Assign-PIC              - 2: sp2 = getText(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_(2)"))
+2026-04-22 14:40:07.455 DEBUG testcase.SPV-CBU-Assign-PIC              - 3: if (sp1 == "(0)")
+2026-04-22 14:40:07.459 DEBUG testcase.SPV-CBU-Assign-PIC              - 1: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_surat_kuasa"))
+2026-04-22 14:40:08.343 DEBUG testcase.SPV-CBU-Assign-PIC              - 4: if (sp1 == "(1)")
+2026-04-22 14:40:08.354 DEBUG testcase.SPV-CBU-Assign-PIC              - 5: if (sp2 == "(0)")
+2026-04-22 14:40:08.360 DEBUG testcase.SPV-CBU-Assign-PIC              - 1: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_surat_kuasa"))
+2026-04-22 14:40:09.385 DEBUG testcase.SPV-CBU-Assign-PIC              - 6: if (sp2 == "(1)")
+2026-04-22 14:40:09.393 DEBUG testcase.SPV-CBU-Assign-PIC              - 9: delay(3)
+2026-04-22 14:40:12.413 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC
+2026-04-22 14:40:12.425 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:40:12.425 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut
+2026-04-22 14:40:12.500 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) Lorem1 = C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf
+2026-04-22 14:40:12.851 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 1: callTestCase(findTestCase("Login/UAT/PIC"), [:], STOP_ON_FAILURE)
+2026-04-22 14:40:12.916 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:40:12.917 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/PIC
+2026-04-22 14:40:13.058 DEBUG testcase.PIC                             - 1: openBrowser("")
+2026-04-22 14:40:13.060 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-22 14:40:13.926 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-22 14:40:13.933 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-22 14:40:15.540 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 72fd987a62de7435193c357c08a039a2
+2026-04-22 14:40:15.541 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-22 14:40:15.541 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-22 14:40:15.542 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-22 14:40:15.543 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-22 14:40:15.577 DEBUG testcase.PIC                             - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-22 14:40:18.419 DEBUG testcase.PIC                             - 3: maximizeWindow()
+2026-04-22 14:40:18.511 DEBUG testcase.PIC                             - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "fatimah.zahra")
+2026-04-22 14:40:23.148 DEBUG testcase.PIC                             - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-22 14:40:24.226 DEBUG testcase.PIC                             - 6: delay(15)
+2026-04-22 14:40:39.242 DEBUG testcase.PIC                             - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-22 14:40:40.009 DEBUG testcase.PIC                             - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-22 14:40:49.486 DEBUG testcase.PIC                             - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-22 14:40:53.558 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/PIC
+2026-04-22 14:40:53.558 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:40:53.558 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 2: click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/Tindak_lanjut"))
+2026-04-22 14:40:54.048 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 3: click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/collection_recovery"))
+2026-04-22 14:40:54.905 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 4: click(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-22 14:40:56.550 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 5: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_Unit Bisnis"), "0", false)
+2026-04-22 14:41:00.402 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 6: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_b3-b3-b1-DropdownCabang"), "14", false)
+2026-04-22 14:41:01.416 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 7: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_b3-b3-b1-DropdownStatus"), "4", false)
+2026-04-22 14:41:02.708 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 8: click(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/button_Cari"))
+2026-04-22 14:41:03.786 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 9: STSKRUN()
+2026-04-22 14:41:03.787 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 1: sp1 = getText(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/span_(1)"))
+2026-04-22 14:41:05.033 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 2: sp2 = getText(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/span_(2)"))
+2026-04-22 14:41:05.430 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 3: if (sp1 == "(0)")
+2026-04-22 14:41:05.437 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 1: click(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/span_surat_kuasa"))
+2026-04-22 14:41:05.984 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 4: if (sp1 == "(1)")
+2026-04-22 14:41:05.987 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 5: if (sp2 == "(0)")
+2026-04-22 14:41:05.989 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 1: click(findTestObject("Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/span_surat_kuasa"))
+2026-04-22 14:41:07.024 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 6: if (sp2 == "(1)")
+2026-04-22 14:41:07.032 DEBUG testcase.PIC-CBU-Submit-Tindak-Lanjut    - 10: delay(3)
+2026-04-22 14:41:10.049 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut
+2026-04-22 14:41:10.051 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:41:10.051 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut
+2026-04-22 14:41:10.348 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 1: callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE)
+2026-04-22 14:41:10.414 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:41:10.414 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:41:10.437 DEBUG testcase.SPV-CBU                         - 1: openBrowser("")
+2026-04-22 14:41:10.441 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-04-22 14:41:11.115 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-04-22 14:41:11.120 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-04-22 14:41:12.453 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0b822c6cfef3f0db35599e16aa9757b6
+2026-04-22 14:41:12.453 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 147.0.7727.57
+2026-04-22 14:41:12.453 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-04-22 14:41:12.453 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.39.0
+2026-04-22 14:41:12.457 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-04-22 14:41:12.491 DEBUG testcase.SPV-CBU                         - 2: navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F")
+2026-04-22 14:41:16.103 DEBUG testcase.SPV-CBU                         - 3: maximizeWindow()
+2026-04-22 14:41:16.185 DEBUG testcase.SPV-CBU                         - 4: setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto")
+2026-04-22 14:41:19.693 DEBUG testcase.SPV-CBU                         - 5: setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw=")
+2026-04-22 14:41:20.453 DEBUG testcase.SPV-CBU                         - 6: delay(15)
+2026-04-22 14:41:35.460 DEBUG testcase.SPV-CBU                         - 7: click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login"))
+2026-04-22 14:41:36.266 DEBUG testcase.SPV-CBU                         - 8: doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application"))
+2026-04-22 14:41:41.213 DEBUG testcase.SPV-CBU                         - 9: verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard"))
+2026-04-22 14:41:51.752 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login/UAT/SPV-CBU
+2026-04-22 14:41:51.752 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-04-22 14:41:51.760 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 2: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut"))
+2026-04-22 14:41:52.262 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 3: click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery"))
+2026-04-22 14:41:53.258 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 4: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa"))
+2026-04-22 14:41:54.364 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 5: selectOptionByValue(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang"), "14", false)
+2026-04-22 14:42:03.190 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 6: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari"))
+2026-04-22 14:42:03.819 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 7: click(findTestObject("Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut"))
+2026-04-22 14:42:04.821 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 8: STSKRUN()
+2026-04-22 14:42:04.830 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 1: sp1 = getText(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(1)"))
+2026-04-22 14:42:06.578 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 2: sp2 = getText(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(2)"))
+2026-04-22 14:42:06.927 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 3: if (sp1 == "(0)")
+2026-04-22 14:42:06.934 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 1: click(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_surat_kuasa"))
+2026-04-22 14:42:07.760 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 4: if (sp1 == "(1)")
+2026-04-22 14:42:07.762 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 5: if (sp2 == "(0)")
+2026-04-22 14:42:07.766 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 6: if (sp2 == "(1)")
+2026-04-22 14:42:07.768 DEBUG testcase.SPV-CBU-Submit-Tindak-Lanjut    - 1: click(findTestObject("Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/button_Tindak Lanjut"))
+2026-04-22 14:42:17.830 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2026-04-22 14:42:19.443 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'Object Repository/Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/button_Tindak Lanjut' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/button_Tindak Lanjut'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-CBU-Submit-Tindak-Lanjut.STSKRUN(SPV-CBU-Submit-Tindak-Lanjut:67)
+	at SPV-CBU-Submit-Tindak-Lanjut.run(SPV-CBU-Submit-Tindak-Lanjut:35)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-button="" class="btn btn-orange" type="button" disabled="">...</button> is not clickable at point (1550, 516). Other element would receive the click: <td class="text-align-center" data-header="Action">...</td>
+  (Session info: chrome=147.0.7727.57)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [0b822c6cfef3f0db35599e16aa9757b6, clickElement {id=f.3C1157D35B6C96D6DE721CBDC0483824.d.53785549993CBEAC9DF95FA5C9DF38A1.e.226}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 146.0.7680.80 (f08938029c88..., userDataDir: C:\Users\LENOVO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:48866}, goog:processID: 27196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:48866/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:7862/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[CChromeDriver: chrome on windows (0b822c6cfef3f0db35599e16aa9757b6)] -> xpath: /html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div[1]/section/section/div/div[2]/article/div/div/div/div/div[1]/table/tbody/tr/td[23]/button]
+Session ID: 0b822c6cfef3f0db35599e16aa9757b6
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$3(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$G8rHMs8R.click(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at Script1776832186559.STSKRUN(Script1776832186559.groovy:67)
+	at Script1776832186559.run(Script1776832186559.groovy:35)
+	... 13 more
+)
+2026-04-22 14:42:19.459 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/button_Tindak Lanjut'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:95)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:721)
+	at SPV-CBU-Submit-Tindak-Lanjut.STSKRUN(SPV-CBU-Submit-Tindak-Lanjut:67)
+	at SPV-CBU-Submit-Tindak-Lanjut.run(SPV-CBU-Submit-Tindak-Lanjut:35)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:504)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:474)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:466)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:336)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at S0.run(S0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-button="" class="btn btn-orange" type="button" disabled="">...</button> is not clickable at point (1550, 516). Other element would receive the click: <td class="text-align-center" data-header="Action">...</td>
+  (Session info: chrome=147.0.7727.57)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [0b822c6cfef3f0db35599e16aa9757b6, clickElement {id=f.3C1157D35B6C96D6DE721CBDC0483824.d.53785549993CBEAC9DF95FA5C9DF38A1.e.226}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 146.0.7680.80 (f08938029c88..., userDataDir: C:\Users\LENOVO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:48866}, goog:processID: 27196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:48866/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:7862/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[CChromeDriver: chrome on windows (0b822c6cfef3f0db35599e16aa9757b6)] -> xpath: /html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div/div[1]/section/section/div/div[2]/article/div/div/div/div/div[1]/table/tbody/tr/td[23]/button]
+Session ID: 0b822c6cfef3f0db35599e16aa9757b6
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$3(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$G8rHMs8R.click(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy55.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 20 more
+
+2026-04-22 14:42:19.468 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut
+2026-04-22 14:42:20.379 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-04-22 14:42:20.379 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Sprint-2/UAT/CBU/Surat-Tugas-Surat-Kuasa-CBU-Flow
+2026-04-22 14:42:20.379 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

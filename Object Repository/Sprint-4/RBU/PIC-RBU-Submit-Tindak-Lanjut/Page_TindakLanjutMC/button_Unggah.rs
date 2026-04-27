@@ -6,12 +6,12 @@
    <elementGuidId>cba604db-20f9-491e-88e7-91315df7b82f</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div[3]/div/aside/div[2]/div/form/div[3]/button</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>div:nth-of-type(3) > button.btn.btn-limegreen</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[4]/div/aside/div[2]/div/form/div[3]/button</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>28474747-d16e-496b-b127-4773bd5c35cc</webElementGuid>
+      <webElementGuid>9c28b67a-23c6-46dc-a935-e6fe55e6e415</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-limegreen</value>
-      <webElementGuid>d2c17553-9f39-4a12-af3b-baf5905f0951</webElementGuid>
+      <webElementGuid>be7ec75e-32b3-4e73-bb8b-c5895d28afdc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>075f35cf-6ec6-4c0c-87d9-6758cb1877a9</webElementGuid>
+      <webElementGuid>1d5898f5-e311-4441-b617-43d50b04ef90</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>tabindex</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>412ffd18-590a-44a8-9a97-b5eb4f5b1221</webElementGuid>
+      <webElementGuid>7f6f7696-d5ea-4dcb-b71a-07a4f7a0a223</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Unggah</value>
-      <webElementGuid>39ee8e89-ce16-47cb-9538-2d0fa022ddfc</webElementGuid>
+      <webElementGuid>9c5f815b-3119-4270-b49a-f5ad62b64978</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,15 +63,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b2-b2-b7-Form1&quot;)/div[3]/button[@class=&quot;btn btn-limegreen&quot;]</value>
-      <webElementGuid>3fea675e-3cb3-4d2b-86dc-41301104805c</webElementGuid>
+      <webElementGuid>8e035f58-0056-452d-8dbf-974a7212db00</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[8]</value>
-      <webElementGuid>74115360-d805-48bb-b88c-0eabffcd4a54</webElementGuid>
+      <webElementGuid>34554e1c-4c0b-4055-b473-b6b39ed6444a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='b3-b2-b2-b7-Form1']/div[3]/button</value>
-      <webElementGuid>764ad908-2ea6-4c58-a5a9-3068d38f6748</webElementGuid>
+      <webElementGuid>c62a9386-60a8-44fc-b952-a2902506ed34</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Dokumen'])[2]/following::button[1]</value>
-      <webElementGuid>d1184ab9-b8ea-49be-a4ab-20959e37ea2d</webElementGuid>
+      <webElementGuid>7318444f-a863-4d3b-bc6d-802764150e46</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tindak Lanjut'])[3]/following::button[1]</value>
-      <webElementGuid>f6116aaf-1d8c-49c9-a140-b72faa80e755</webElementGuid>
+      <webElementGuid>c2e201d0-12ac-4cf6-9a77-0daf80d9c109</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[1]/preceding::button[1]</value>
-      <webElementGuid>796f3359-9de9-4b3e-96c3-aa90379df706</webElementGuid>
+      <webElementGuid>b2f4dc50-e035-4e5c-81b5-c47efb37411a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Submit'])[1]/preceding::button[2]</value>
-      <webElementGuid>60daa1d5-8eab-4cbf-9b9f-af8a214b6986</webElementGuid>
+      <webElementGuid>6da0c630-9089-4c25-847d-2f6690550008</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Unggah']/parent::*</value>
-      <webElementGuid>9831833d-8a73-4c51-95ee-5f71b37b74ba</webElementGuid>
+      <webElementGuid>fee5dbb2-a7ec-4cb0-92b2-1722cc36a55a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +127,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/button</value>
-      <webElementGuid>d4e56b0e-cdd9-44d6-a67e-e007bd7ed1a1</webElementGuid>
+      <webElementGuid>3a991d4b-0d06-4330-ad46-1dacab58f278</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,6 +135,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Unggah' or . = 'Unggah')]</value>
-      <webElementGuid>bd02d34b-f836-4e47-99ba-b9cf41f9b49e</webElementGuid>
+      <webElementGuid>d2d72b56-66c0-4e8e-8839-08d707e8f939</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

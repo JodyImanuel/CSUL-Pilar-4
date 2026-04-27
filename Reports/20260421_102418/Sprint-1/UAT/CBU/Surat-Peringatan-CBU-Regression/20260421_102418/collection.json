@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/Sprint-1/UAT/CBU/Surat-Peringatan-CBU-Regression",
+  "name": "Surat-Peringatan-CBU-Regression",
+  "reportFolder": "C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260421_102418\\Sprint-1\\UAT\\CBU\\Surat-Peringatan-CBU-Regression\\20260421_102418",
+  "startTime": 1776741863720,
+  "endTime": 1776742262250,
+  "totalPassedTestCases": "6",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "0",
+  "totalTestCases": "6",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

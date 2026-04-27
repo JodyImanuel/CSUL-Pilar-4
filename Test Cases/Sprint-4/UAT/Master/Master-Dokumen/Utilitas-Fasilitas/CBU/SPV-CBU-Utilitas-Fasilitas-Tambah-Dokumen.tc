@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-CBU-Utilitas-Fasilitas-Tambah-Dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e44c8bc4-0950-4ffc-a6c7-32c8d7f81583</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ba3ea6a2-ce70-4abc-a70b-96b3130b141d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Utility Facility CBU Testing'</defaultValue>
+      <description></description>
+      <id>ba3ea6a2-ce70-4abc-a70b-96b3130b141d</id>
+      <masked>false</masked>
+      <name>Test</name>
+   </variable>
+</TestCaseEntity>

@@ -12,18 +12,18 @@
    <rerunImmediately>false</rerunImmediately>
    <testSuiteGuid>ddbec3eb-df69-477c-a504-a0c236d9bb94</testSuiteGuid>
    <testCaseLink>
-      <guid>88cc19e1-f4b7-4931-b76b-b1097e872a70</guid>
+      <guid>17229e75-7165-4d13-a6d9-eeea425700d8</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/Sprint-4/RBU/SPV-RBU-Assign-Staff</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>3e814231-9b81-4bb8-913c-b76e5614857d</guid>
+      <guid>08462b6e-d875-451f-9646-79719efda212</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/Sprint-4/RBU/Staff-RBU-Assign-Task</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
       <variableLink>
          <testDataLinkId></testDataLinkId>
          <type>DEFAULT</type>
@@ -32,25 +32,25 @@
       </variableLink>
    </testCaseLink>
    <testCaseLink>
-      <guid>8f5cbacd-5d87-4768-a885-177aebbc716f</guid>
+      <guid>af6fb29e-b19d-43fa-b1f8-03f577c559ae</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/Sprint-4/RBU/SPV-RBU-Persetujuan</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>896fedcb-3d41-48c9-a36f-8374cb10befd</guid>
+      <guid>0e549ca6-7c19-4276-839c-369b50ba2365</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/Sprint-4/RBU/SPV-RBU-Assign-PIC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>6e5e2145-0f10-4fcc-8e27-4739ff0638f8</guid>
+      <guid>0fab90a5-a3ef-4ec0-b377-70369bb2920f</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
       <variableLink>
          <testDataLinkId></testDataLinkId>
          <type>DEFAULT</type>
@@ -59,10 +59,10 @@
       </variableLink>
    </testCaseLink>
    <testCaseLink>
-      <guid>95ccc880-0b20-4a66-9981-d46f32bbb0d6</guid>
+      <guid>feccca50-91f2-447b-acfa-b46f3ebe7688</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>

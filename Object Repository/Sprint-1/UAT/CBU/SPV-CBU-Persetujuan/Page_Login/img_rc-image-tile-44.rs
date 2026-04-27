@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_rc-image-tile-44</name>
+   <tag></tag>
+   <elementGuidId>c9f1e145-e431-4964-b1e4-bc6e82110943</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>tr:nth-child(2) [aria-label=&quot;Image\ challenge&quot;]:nth-child(1) [alt=&quot;&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(name() = 'tr') and (position() = 2)]//*[(@aria-label = 'Image challenge') and (position() = 1)]//*[@alt = '']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>961fea80-2e7e-45e8-b581-857d606eea14</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>rc-image-tile-44</value>
+      <webElementGuid>3571297a-7669-4bfb-97bc-6dd2613a07a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://www.google.com/recaptcha/api2/payload?p=06AFcWeA4hFXbcX2854YeV9MAUY5kRozrv1zrizEzxZc1cpzt3Pc_S9x5JIAUngpl6uBdeOH-nE6eL_4D0LKinfGbhGcquoHmI7oujF3r4gwA_r3fRmS1N32iDkpwdq88YaA-jhv5N13RZCu9Kt7EBklbKAaYrKL-kEKdw9jf49Zzg-ex_Nr1hoqx6PSATSYf46TjFGjlgWzyf7j_GEIG0X_OPzU1fYyFdpA&amp;k=6LcK9lorAAAAADLTlu_Szx2WCfzkK4zmDdTOZUKd</value>
+      <webElementGuid>4138d3aa-9cdd-486c-94f4-275ddf6ef710</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1e156eca009df6799a12720684efd0fe</value>
+      <webElementGuid>6b15adc8-1865-4de9-8de1-c4a6095205a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(name() = 'tr') and (position() = 2)]//*[(@aria-label = 'Image challenge') and (position() = 1)]//*[@alt = '']</value>
+      <webElementGuid>85f58f82-9a5b-4d65-b0e4-6d1fc5ba5bd6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Login/iframe_c-bxt5xinlu6ji</value>
+      <webElementGuid>d6f02a6f-0d3e-410d-8dbd-d9520e2f2eef</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(name() = 'tr') and (position() = 2)]//*[(@aria-label = 'Image challenge') and (position() = 1)]//*[@alt = '']</value>
+      <webElementGuid>2e9ab39c-9f51-42a5-a78a-30008995e343</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://www.google.com/recaptcha/api2/payload?p=06AFcWeA4hFXbcX2854YeV9MAUY5kRozrv1zrizEzxZc1cpzt3Pc_S9x5JIAUngpl6uBdeOH-nE6eL_4D0LKinfGbhGcquoHmI7oujF3r4gwA_r3fRmS1N32iDkpwdq88YaA-jhv5N13RZCu9Kt7EBklbKAaYrKL-kEKdw9jf49Zzg-ex_Nr1hoqx6PSATSYf46TjFGjlgWzyf7j_GEIG0X_OPzU1fYyFdpA&amp;k=6LcK9lorAAAAADLTlu_Szx2WCfzkK4zmDdTOZUKd']</value>
+      <webElementGuid>4e397b60-ca32-44f3-a09f-962d7f2047fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

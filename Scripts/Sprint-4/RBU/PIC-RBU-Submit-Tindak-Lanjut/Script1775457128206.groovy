@@ -25,7 +25,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_Dashboard/a_Mobile Collection'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih OpsiCorporate Business UnitRet_46a7ca'), 
+not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih OpsiCorporate Business UnitRet_46a7ca'), 
     '0', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih OpsiMenunggu PersetujuanDikemb_1812a2'), 
@@ -36,7 +36,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/a_View Detail'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/input_Tenggat Waktu Penyelesaian_b3-b2-b2-b_a95b8c'), 
-    '07-04-2026')
+    '10-04-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/textarea_Tindak Lanjut_b3-b2-b2-b7-TextArea_ac44a3'), 
     'Data Approve')
@@ -54,4 +54,6 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU
     '0', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/button_Cari'))
+
+WebUI.delay(3)
 

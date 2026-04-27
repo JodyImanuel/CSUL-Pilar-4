@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>e4d697d5-86f5-426f-a3bf-85a162ed94e7</webElementGuid>
+      <webElementGuid>2ce6b01e-9d20-4eca-b3fe-3f9a537c935a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-primary OSFillParent</value>
-      <webElementGuid>500796df-33d0-465e-b14c-9465fe573e65</webElementGuid>
+      <webElementGuid>78466562-d05e-4f6d-9418-e64cc83457b9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>78229553-0c9e-41de-a631-4b70a6710fd9</webElementGuid>
+      <webElementGuid>a0c02532-6552-4994-a7b6-1535f1761fce</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Kirim Tindak Lanjut</value>
-      <webElementGuid>b8995721-face-470f-bedd-417605a107d5</webElementGuid>
+      <webElementGuid>8658cc5f-7fe1-47c8-bdc5-c30f45a33f7e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-b9-b10-Button&quot;)/button[@class=&quot;btn btn-primary OSFillParent&quot;]</value>
-      <webElementGuid>a084945a-af07-4d26-b47e-eec60f196cd1</webElementGuid>
+      <webElementGuid>fe7c2969-209f-48c6-a791-bb387a729a83</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[8]</value>
-      <webElementGuid>5ea7c3c5-3872-4b40-be83-428ac2ea484a</webElementGuid>
+      <webElementGuid>1de9908c-2e23-4617-b8d3-837fc022cd35</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-b9-b10-Button']/button</value>
-      <webElementGuid>d5e7d7d2-c411-4932-9ae3-725102f42b50</webElementGuid>
+      <webElementGuid>6e19b861-9ffb-4780-a634-0f7b22d52122</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[1]/following::button[1]</value>
-      <webElementGuid>754c6ea8-fb36-40cb-a474-fdacf6db8822</webElementGuid>
+      <webElementGuid>bba8b70c-08fa-4c38-9eb4-c845cef06c36</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Seluruh dokumen/kontrak yang telah dipilih akan dikirimkan kepada PIC yang telah Anda tentukan.'])[1]/following::button[2]</value>
-      <webElementGuid>53220a5e-dc00-470f-9e71-2e38dff89d12</webElementGuid>
+      <webElementGuid>a3d406e8-1b44-49ab-96c0-1c85c9314d82</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/button</value>
-      <webElementGuid>e459ead0-5a92-4972-aef4-dde2ce1f9b28</webElementGuid>
+      <webElementGuid>c8f1eda6-289a-41d5-a053-f8b908ed0dfd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +103,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Kirim Tindak Lanjut' or . = 'Kirim Tindak Lanjut')]</value>
-      <webElementGuid>95103d48-8775-4fd0-8791-ce12d62c1b4b</webElementGuid>
+      <webElementGuid>6eff3551-9e16-4b4f-8dae-a561f5a5dd6b</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

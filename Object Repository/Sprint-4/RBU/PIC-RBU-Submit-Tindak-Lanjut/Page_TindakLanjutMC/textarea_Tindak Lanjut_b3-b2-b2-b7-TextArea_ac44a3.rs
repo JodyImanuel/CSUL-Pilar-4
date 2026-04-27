@@ -6,12 +6,12 @@
    <elementGuidId>c718c62d-a72e-4281-bcc1-d21ffa7e004a</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div[3]/div/aside/div[2]/div/form/div[2]/span/textarea</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b2-b2-b7-TextArea_RemarksTindaklanjut</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[4]/div/aside/div[2]/div/form/div[2]/span/textarea</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>textarea</value>
-      <webElementGuid>c1676546-44f9-4df7-b48b-e1b7731c527c</webElementGuid>
+      <webElementGuid>807bf5dd-a2a4-41e1-aa12-bb7ef3504608</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control OSFillParent</value>
-      <webElementGuid>4136df00-9ed4-4c54-9591-344bedc8dab1</webElementGuid>
+      <webElementGuid>2b1e5362-4f0f-4535-b905-0bfcecc63873</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>rows</name>
       <type>Main</type>
       <value>3</value>
-      <webElementGuid>247a085d-e0d7-4708-a37a-e0fe1bc67752</webElementGuid>
+      <webElementGuid>8987df8b-faa6-4e3f-84ee-43e8df9a22d6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>500</value>
-      <webElementGuid>76ffed8a-07ba-4ade-85e5-a133ba61a5c3</webElementGuid>
+      <webElementGuid>31bad3aa-d17b-4ce5-8061-cac2f87d6cec</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b2-b2-b7-TextArea_RemarksTindaklanjut</value>
-      <webElementGuid>ea3f105d-0b63-42f2-9d68-5ede1b6e1199</webElementGuid>
+      <webElementGuid>03fb4838-b06e-4b73-9dc1-d2e3b430334c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>tabindex</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>3ec2e274-2672-4620-83a2-30ccb2799a91</webElementGuid>
+      <webElementGuid>67a03953-0198-43f4-aa87-2bfe85dffb9d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,15 +71,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b2-b2-b7-TextArea_RemarksTindaklanjut&quot;)</value>
-      <webElementGuid>b4dfdb34-4a6a-4866-847d-ca3263d32b98</webElementGuid>
+      <webElementGuid>62ea9eea-1354-4a92-9149-b10b75230575</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//textarea[@id='b3-b2-b2-b7-TextArea_RemarksTindaklanjut']</value>
-      <webElementGuid>40176d16-24c7-4d9d-8d4a-6ea4ff468a0c</webElementGuid>
+      <webElementGuid>1ef02949-d1de-441e-b03c-793d434a7493</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='b3-b2-b2-b7-Form1']/div[2]/span/textarea</value>
-      <webElementGuid>b776b5c2-f2f8-4713-87dc-fa7edcc0a580</webElementGuid>
+      <webElementGuid>4d74e560-78bd-4b22-9bf8-f56d33d6b391</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//textarea</value>
-      <webElementGuid>559b6b9d-3b2f-4ad0-99e1-b95ef6e5aaa0</webElementGuid>
+      <webElementGuid>7b468e35-57a4-49db-87d3-430a768fd5cd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +103,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//textarea[@id = 'b3-b2-b2-b7-TextArea_RemarksTindaklanjut']</value>
-      <webElementGuid>8f819d60-fc3a-4333-9321-af8ce1d16945</webElementGuid>
+      <webElementGuid>4903b42f-a9a6-4ed0-9a74-2ed680b14d74</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

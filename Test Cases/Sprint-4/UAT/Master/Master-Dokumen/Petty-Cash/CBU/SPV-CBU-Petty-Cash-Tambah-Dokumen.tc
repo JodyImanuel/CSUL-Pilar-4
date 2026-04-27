@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-CBU-Petty-Cash-Tambah-Dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6465452e-301c-46ca-b2dc-3320b114f191</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>646cb5aa-2ee3-47f5-854b-f4abef484a1e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Petty Cash CBU Testing'</defaultValue>
+      <description></description>
+      <id>646cb5aa-2ee3-47f5-854b-f4abef484a1e</id>
+      <masked>false</masked>
+      <name>Test</name>
+   </variable>
+</TestCaseEntity>

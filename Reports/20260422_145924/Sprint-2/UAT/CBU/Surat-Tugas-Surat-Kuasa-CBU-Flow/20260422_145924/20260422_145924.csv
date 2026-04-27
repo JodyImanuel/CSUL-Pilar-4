@@ -1,0 +1,114 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Surat-Tugas-Surat-Kuasa-CBU-Flow,Chrome 147.0.7727.57,,,22-04-2026 14:59:31,22-04-2026 15:06:40,7m - 9.024s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff,Chrome 147.0.7727.57,,,22-04-2026 14:59:32,22-04-2026 15:00:58,1m - 26.052s,PASSED
+"callTestCase(findTestCase(""Login/UAT/SPV-CBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,22-04-2026 14:59:32,22-04-2026 15:00:18,45.903s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/MonitoringReview""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:18,22-04-2026 15:00:21,3.114s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/colelctionRecovery""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:21,22-04-2026 15:00:22,1.066s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:22,22-04-2026 15:00:25,2.936s,PASSED
+"setText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/input_b3-b1-b2-StartDate""), ""01-02-2026"")",Chrome 147.0.7727.57,,,22-04-2026 15:00:25,22-04-2026 15:00:34,8.411s,PASSED
+"setText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/input_b3-b1-b2-EndDate""), ""30-04-2026"")",Chrome 147.0.7727.57,,,22-04-2026 15:00:34,22-04-2026 15:00:35,1.161s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_b3-b1-b2-DropdownCabang""), ""14"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:00:35,22-04-2026 15:00:37,1.600s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_b3-b1-b2-DropdownStatus""), ""0"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:00:37,22-04-2026 15:00:38,1.130s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:38,22-04-2026 15:00:38,0.858s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/input_b3-b1-l1_0-314_0-Checkbox2""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:39,22-04-2026 15:00:41,2.280s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Assign""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:41,22-04-2026 15:00:42,0.878s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_Penugasan_pop_up""), ""0"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:00:42,22-04-2026 15:00:43,1.009s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Assign_pop_up""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:43,22-04-2026 15:00:43,0.452s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/select_b3-b1-b2-DropdownStatus""), ""1"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:00:43,22-04-2026 15:00:54,10.790s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:00:54,22-04-2026 15:00:55,0.860s,PASSED
+delay(3),Chrome 147.0.7727.57,,,22-04-2026 15:00:55,22-04-2026 15:00:58,3.017s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/CBU/Staff-CBU-Assign-Task,Chrome 147.0.7727.57,,,22-04-2026 15:00:58,22-04-2026 15:02:17,1m - 18.863s,PASSED
+"DATA BINDING - {""(Default) Lorem..."":""C:\\Users\\Lenovo T490\\Downloads\\Tester File\\loremipsum1.pdf""}",,,,,,,
+"callTestCase(findTestCase(""Login/UAT/Staff-CBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,22-04-2026 15:00:58,22-04-2026 15:01:31,32.089s,PASSED
+"waitForElementVisible(findTestObject(""Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview""), 10)",Chrome 147.0.7727.57,,,22-04-2026 15:01:31,22-04-2026 15:01:31,0.662s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:31,22-04-2026 15:01:32,0.662s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/colectionrecovery""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:32,22-04-2026 15:01:33,0.736s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:33,22-04-2026 15:01:34,1.026s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/select_b3-b3-b2-DropdownCabang""), ""14"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:01:34,22-04-2026 15:01:38,4.397s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/select_b3-b3-b2-DropdownStatus""), ""0"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:01:38,22-04-2026 15:01:39,1.110s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:39,22-04-2026 15:01:40,0.795s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/button_Pemeriksaan""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:40,22-04-2026 15:01:41,1.116s,PASSED
+STSKRUN(),Chrome 147.0.7727.57,,,22-04-2026 15:01:41,22-04-2026 15:01:41,0.024s,PASSED
+"sp1 = getText(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/span_(1)""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:41,22-04-2026 15:01:43,2.385s,PASSED
+"sp2 = getText(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSTSK/span_(2)""))",Chrome 147.0.7727.57,,,22-04-2026 15:01:43,22-04-2026 15:01:44,0.600s,PASSED
+"if (sp1 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:01:44,22-04-2026 15:01:45,0.684s,PASSED
+"if (sp1 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:01:45,22-04-2026 15:01:45,0.004s,PASSED
+"if (sp2 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:01:45,22-04-2026 15:01:45,0.003s,PASSED
+"if (sp2 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:01:45,22-04-2026 15:02:03,18.486s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/select_b3-b3-b2-DropdownStatus""), ""2"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:02:03,22-04-2026 15:02:13,9.435s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:02:13,22-04-2026 15:02:14,0.944s,PASSED
+delay(3),Chrome 147.0.7727.57,,,22-04-2026 15:02:14,22-04-2026 15:02:17,3.020s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Persetujuan,Chrome 147.0.7727.57,,,22-04-2026 15:02:17,22-04-2026 15:03:21,1m - 4.355s,PASSED
+"callTestCase(findTestCase(""Login/UAT/SPV-CBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,22-04-2026 15:02:17,22-04-2026 15:02:51,33.530s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/Persetujuan""))",Chrome 147.0.7727.57,,,22-04-2026 15:02:51,22-04-2026 15:02:52,1.000s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/collection and Recovery""))",Chrome 147.0.7727.57,,,22-04-2026 15:02:52,22-04-2026 15:02:52,0.911s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:02:52,22-04-2026 15:02:54,1.085s,PASSED
+"setText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/input_b3-b1-b1-StartDate""), ""22-04-2026"")",Chrome 147.0.7727.57,,,22-04-2026 15:02:54,22-04-2026 15:02:57,3.528s,PASSED
+"setText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/input_b3-b1-b1-EndDate""), ""22-04-2026"")",Chrome 147.0.7727.57,,,22-04-2026 15:02:57,22-04-2026 15:02:59,1.607s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/select_b3-b1-b1-DropdownCabang""), ""14"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:02:59,22-04-2026 15:03:00,1.123s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/select_Pilih Opsi_status""), ""0"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:03:00,22-04-2026 15:03:01,1.157s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:03:01,22-04-2026 15:03:02,0.976s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/button_Persetujuan""))",Chrome 147.0.7727.57,,,22-04-2026 15:03:02,22-04-2026 15:03:03,1.203s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/span_surat_kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:03:03,22-04-2026 15:03:05,1.718s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/select_Status""), ""0"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:03:05,22-04-2026 15:03:06,1.395s,PASSED
+"setText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/textarea_Catatan""), ""Bisa dilanjut ya"")",Chrome 147.0.7727.57,,,22-04-2026 15:03:06,22-04-2026 15:03:08,1.457s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetailSTSK/button_Submit""))",Chrome 147.0.7727.57,,,22-04-2026 15:03:08,22-04-2026 15:03:08,0.759s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/select_Pilih Opsi_status""), ""1"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:03:08,22-04-2026 15:03:17,8.962s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:03:17,22-04-2026 15:03:18,0.592s,PASSED
+delay(3),Chrome 147.0.7727.57,,,22-04-2026 15:03:18,22-04-2026 15:03:21,3.021s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC,Chrome 147.0.7727.57,,,22-04-2026 15:03:21,22-04-2026 15:04:36,1m - 14.664s,PASSED
+"callTestCase(findTestCase(""Login/UAT/SPV-CBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,22-04-2026 15:03:21,22-04-2026 15:04:02,40.327s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:02,22-04-2026 15:04:03,0.861s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:03,22-04-2026 15:04:03,0.728s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:03,22-04-2026 15:04:04,0.832s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang""), ""14"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:04:04,22-04-2026 15:04:11,6.414s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:11,22-04-2026 15:04:11,0.835s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:11,22-04-2026 15:04:17,5.282s,PASSED
+STSKRUN(),Chrome 147.0.7727.57,,,22-04-2026 15:04:17,22-04-2026 15:04:17,0.005s,PASSED
+"sp1 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_(1)""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:17,22-04-2026 15:04:19,2.490s,PASSED
+"sp2 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_(2)""))",Chrome 147.0.7727.57,,,22-04-2026 15:04:19,22-04-2026 15:04:20,0.402s,PASSED
+"if (sp1 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:04:20,22-04-2026 15:04:21,0.950s,PASSED
+"if (sp1 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:04:21,22-04-2026 15:04:21,0.005s,PASSED
+"if (sp2 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:04:21,22-04-2026 15:04:21,0.002s,PASSED
+"if (sp2 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:04:21,22-04-2026 15:04:33,12.122s,PASSED
+delay(3),Chrome 147.0.7727.57,,,22-04-2026 15:04:33,22-04-2026 15:04:36,3.011s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut,Chrome 147.0.7727.57,,,22-04-2026 15:04:36,22-04-2026 15:05:37,1m - 1.307s,PASSED
+"DATA BINDING - {""(Default) Lorem..."":""C:\\Users\\Lenovo T490\\Downloads\\Tester File\\loremipsum1.pdf""}",,,,,,,
+"callTestCase(findTestCase(""Login/UAT/PIC""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,22-04-2026 15:04:36,22-04-2026 15:05:15,39.148s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/Tindak_lanjut""))",Chrome 147.0.7727.57,,,22-04-2026 15:05:15,22-04-2026 15:05:16,0.792s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/collection_recovery""))",Chrome 147.0.7727.57,,,22-04-2026 15:05:16,22-04-2026 15:05:17,1.032s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:05:17,22-04-2026 15:05:18,0.804s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_Unit Bisnis""), ""0"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:05:18,22-04-2026 15:05:21,3.540s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_b3-b3-b1-DropdownCabang""), ""14"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:05:21,22-04-2026 15:05:22,0.965s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_b3-b3-b1-DropdownStatus""), ""4"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:05:22,22-04-2026 15:05:24,1.296s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:05:24,22-04-2026 15:05:25,1.249s,PASSED
+STSKRUN(),Chrome 147.0.7727.57,,,22-04-2026 15:05:25,22-04-2026 15:05:25,0.016s,PASSED
+"sp1 = getText(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/span_(1)""))",Chrome 147.0.7727.57,,,22-04-2026 15:05:25,22-04-2026 15:05:26,1.003s,PASSED
+"sp2 = getText(findTestObject(""Sprint-2/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/span_(2)""))",Chrome 147.0.7727.57,,,22-04-2026 15:05:26,22-04-2026 15:05:26,0.409s,PASSED
+"if (sp1 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:05:26,22-04-2026 15:05:27,0.450s,PASSED
+"if (sp1 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:05:27,22-04-2026 15:05:27,0.001s,PASSED
+"if (sp2 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:05:27,22-04-2026 15:05:27,0.002s,PASSED
+"if (sp2 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:05:27,22-04-2026 15:05:34,7.256s,PASSED
+delay(3),Chrome 147.0.7727.57,,,22-04-2026 15:05:34,22-04-2026 15:05:37,3.019s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut,Chrome 147.0.7727.57,,,22-04-2026 15:05:37,22-04-2026 15:06:40,1m - 2.667s,PASSED
+"callTestCase(findTestCase(""Login/UAT/SPV-CBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,22-04-2026 15:05:37,22-04-2026 15:06:21,43.227s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:21,22-04-2026 15:06:21,0.788s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:21,22-04-2026 15:06:22,0.727s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:22,22-04-2026 15:06:23,0.709s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang""), ""14"", false)",Chrome 147.0.7727.57,,,22-04-2026 15:06:23,22-04-2026 15:06:27,3.691s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:27,22-04-2026 15:06:28,0.996s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:28,22-04-2026 15:06:29,1.235s,PASSED
+STSKRUN(),Chrome 147.0.7727.57,,,22-04-2026 15:06:29,22-04-2026 15:06:29,0.003s,PASSED
+"sp1 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(1)""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:29,22-04-2026 15:06:31,1.795s,PASSED
+"sp2 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(2)""))",Chrome 147.0.7727.57,,,22-04-2026 15:06:31,22-04-2026 15:06:31,0.345s,PASSED
+"if (sp1 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:06:31,22-04-2026 15:06:31,0.455s,PASSED
+"if (sp1 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:06:31,22-04-2026 15:06:31,0.002s,PASSED
+"if (sp2 == ""(0)"")",Chrome 147.0.7727.57,,,22-04-2026 15:06:31,22-04-2026 15:06:31,0.002s,PASSED
+"if (sp2 == ""(1)"")",Chrome 147.0.7727.57,,,22-04-2026 15:06:31,22-04-2026 15:06:37,5.286s,PASSED
+delay(3),Chrome 147.0.7727.57,,,22-04-2026 15:06:37,22-04-2026 15:06:40,3.016s,PASSED

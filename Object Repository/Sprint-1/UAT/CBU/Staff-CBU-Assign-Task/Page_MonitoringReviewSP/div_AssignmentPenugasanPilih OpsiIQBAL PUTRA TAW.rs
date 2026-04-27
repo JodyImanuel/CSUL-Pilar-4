@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_AssignmentPenugasanPilih OpsiIQBAL PUTRA TAW</name>
+   <tag></tag>
+   <elementGuidId>1abb1ec4-2f0d-47a2-8b50-71a824cc1017</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.popup-dialog</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' popup-dialog ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>bfec8abb-d108-49b1-989f-0eb86a249d63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>popup-dialog popup-dialog popup-assign</value>
+      <webElementGuid>e61a5a46-df6e-454d-ab53-80c10908bc3a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>dialog</value>
+      <webElementGuid>088786d1-3d09-465c-a67c-97a3cf781709</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-modal</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>757926f3-7391-40ac-a75d-c033590e31dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>AssignmentPenugasanPilih OpsiIQBAL PUTRA TAWAKALGIANDI EGHY GILRANDYTipe TugasTugas HarianTugas KhususAssign</value>
+      <webElementGuid>d402e2c5-cd10-4270-9427-65d6bcffdcdc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-97c32087b689c27a1beb15e6d518e55c</value>
+      <webElementGuid>8d579e76-de9e-4424-a448-1c433b71d0a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' popup-dialog ')]</value>
+      <webElementGuid>17a20883-4b81-4be8-b9eb-4c21bd394bde</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' popup-dialog ')]</value>
+      <webElementGuid>fb765400-ba94-4aad-86ed-9af7b836df85</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'AssignmentPenugasanPilih OpsiIQBAL PUTRA TAWAKALGIANDI EGHY GILRANDYTipe TugasTugas HarianTugas KhususAssign' or . = 'AssignmentPenugasanPilih OpsiIQBAL PUTRA TAWAKALGIANDI EGHY GILRANDYTipe TugasTugas HarianTugas KhususAssign')]</value>
+      <webElementGuid>c7649426-a5da-4b2a-ad5b-f84256e2c2a0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

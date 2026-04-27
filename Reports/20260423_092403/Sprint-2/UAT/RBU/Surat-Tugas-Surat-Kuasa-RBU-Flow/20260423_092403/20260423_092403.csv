@@ -1,0 +1,20 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Surat-Tugas-Surat-Kuasa-RBU-Flow,Chrome 147.0.7727.57,,,23-04-2026 09:24:10,23-04-2026 09:25:26,1m - 15.512s,PASSED
+,,,,,,,
+Test Cases/Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut,Chrome 147.0.7727.57,,,23-04-2026 09:24:10,23-04-2026 09:25:25,1m - 14.551s,PASSED
+"callTestCase(findTestCase(""Login/UAT/SPV-RBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,23-04-2026 09:24:11,23-04-2026 09:24:54,42.719s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut""))",Chrome 147.0.7727.57,,,23-04-2026 09:24:54,23-04-2026 09:24:54,0.520s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery""))",Chrome 147.0.7727.57,,,23-04-2026 09:24:54,23-04-2026 09:24:55,0.905s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,23-04-2026 09:24:55,23-04-2026 09:24:56,1.173s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang""), ""24"", false)",Chrome 147.0.7727.57,,,23-04-2026 09:24:56,23-04-2026 09:25:03,6.606s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutSTSK/select_Pilih Opsi_status""), ""0"", false)",Chrome 147.0.7727.57,,,23-04-2026 09:25:03,23-04-2026 09:25:04,1.326s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari""))",Chrome 147.0.7727.57,,,23-04-2026 09:25:04,23-04-2026 09:25:05,0.918s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut""))",Chrome 147.0.7727.57,,,23-04-2026 09:25:05,23-04-2026 09:25:07,1.298s,PASSED
+STSKRUN(),Chrome 147.0.7727.57,,,23-04-2026 09:25:07,23-04-2026 09:25:07,0.002s,PASSED
+"sp1 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(1)""))",Chrome 147.0.7727.57,,,23-04-2026 09:25:07,23-04-2026 09:25:09,2.817s,PASSED
+"sp2 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailSTSK/span_(2)""))",Chrome 147.0.7727.57,,,23-04-2026 09:25:09,23-04-2026 09:25:10,0.327s,PASSED
+"if (sp1 == ""(0)"")",Chrome 147.0.7727.57,,,23-04-2026 09:25:10,23-04-2026 09:25:10,0.003s,PASSED
+"if (sp1 == ""(1)"")",Chrome 147.0.7727.57,,,23-04-2026 09:25:10,23-04-2026 09:25:21,11.349s,PASSED
+"if (sp2 == ""(0)"")",Chrome 147.0.7727.57,,,23-04-2026 09:25:21,23-04-2026 09:25:22,0.950s,PASSED
+"if (sp2 == ""(1)"")",Chrome 147.0.7727.57,,,23-04-2026 09:25:22,23-04-2026 09:25:22,0.010s,PASSED
+delay(3),Chrome 147.0.7727.57,,,23-04-2026 09:25:22,23-04-2026 09:25:25,3.012s,PASSED

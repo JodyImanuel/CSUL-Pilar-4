@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Surat-Peringatan-CBU-Flow" time="364.568" tests="6" failures="0" errors="0">
+   <testsuite name="Surat-Peringatan-CBU-Flow" tests="6" failures="0" errors="0" time="364.568" skipped="0" timestamp="2026-04-21T04:17:48.801Z" hostname="Lenovo T490 - LITTLESNOW" id="Test Suites/Sprint-1/UAT/CBU/Surat-Peringatan-CBU-Flow">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260421_111739\\Sprint-1\\UAT\\CBU\\Surat-Peringatan-CBU-Flow\\20260421_111739"/>
+         <property name="logFiles" value="C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260421_111739\\Sprint-1\\UAT\\CBU\\Surat-Peringatan-CBU-Flow\\20260421_111739\\console0.log, C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260421_111739\\Sprint-1\\UAT\\CBU\\Surat-Peringatan-CBU-Flow\\20260421_111739\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Lenovo T490 - LITTLESNOW"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.1.1.0"/>
+         <property name="browser" value="Chrome 147.0.7727.57"/>
+         <property name="userFullName" value="Jody Imanuel"/>
+         <property name="hostAddress" value="192.168.12.2"/>
+         <property name="sessionId" value="094f4ec3afd1a1f6c74022ad74197ad6"/>
+         <property name="projectName" value="Pilar4-CSUL-Regression"/>
+         <property name="seleniumVersion" value="4.39.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff" time="60.191" classname="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff" status="PASSED">
+         <system-out><![CDATA[21-04-2026T11:17:49 - [TEST_CASE][PASSED] - Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff: Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff
+
+21-04-2026T11:17:49 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:17:50 - [TEST_CASE][PASSED] - Test Cases/Login/UAT/SPV-CBU: Test Cases/Login/UAT/SPV-CBU
+
+21-04-2026T11:17:50 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+21-04-2026T11:17:50 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+21-04-2026T11:17:50 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+21-04-2026T11:17:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+21-04-2026T11:17:54 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:17:56 - [MESSAGE][PASSED] - Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:17:56 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+21-04-2026T11:17:56 - [MESSAGE][PASSED] - Current window maximized
+
+21-04-2026T11:17:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto"): Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:18:00 - [MESSAGE][PASSED] - Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:18:00 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:18:01 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:18:01 - [TEST_STEP][PASSED] - delay(15): Delayed 15 second(s)
+
+21-04-2026T11:18:16 - [MESSAGE][PASSED] - Delayed 15 second(s)
+
+21-04-2026T11:18:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:18:16 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:18:16 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:18:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:18:20 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:18:24 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:18:24 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:18:24 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/MonitoringReview")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/MonitoringReview' is clicked on
+
+21-04-2026T11:18:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/MonitoringReview' is clicked on
+
+21-04-2026T11:18:24 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/colelctionRecovery")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/colelctionRecovery' is clicked on
+
+21-04-2026T11:18:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/colelctionRecovery' is clicked on
+
+21-04-2026T11:18:25 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Surat Peringatan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:18:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:18:26 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate")): Object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate' is visible
+
+21-04-2026T11:18:29 - [MESSAGE][PASSED] - Object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate' is visible
+
+21-04-2026T11:18:29 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate"), "01-12-2021"): Text '01-12-2021' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate'
+
+21-04-2026T11:18:30 - [MESSAGE][PASSED] - Text '01-12-2021' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-StartDate'
+
+21-04-2026T11:18:30 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-EndDate"), "28-02-2022"): Text '28-02-2022' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-EndDate'
+
+21-04-2026T11:18:31 - [MESSAGE][PASSED] - Text '28-02-2022' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-b2-EndDate'
+
+21-04-2026T11:18:31 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownCabang"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownCabang' 
+
+21-04-2026T11:18:32 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownCabang' 
+
+21-04-2026T11:18:32 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:18:33 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:18:33 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:18:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:18:34 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-l1_0-161_0-Checkbox2")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-l1_0-161_0-Checkbox2' is clicked on
+
+21-04-2026T11:18:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/input_b3-b1-l1_0-161_0-Checkbox2' is clicked on
+
+21-04-2026T11:18:35 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign' is clicked on
+
+21-04-2026T11:18:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign' is clicked on
+
+21-04-2026T11:18:35 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/div_AssignmentPenugasanPilih OpsiIQBAL PUTRA TAW"), 10): Object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/div_AssignmentPenugasanPilih OpsiIQBAL PUTRA TAW' is present
+
+21-04-2026T11:18:36 - [MESSAGE][PASSED] - Object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/div_AssignmentPenugasanPilih OpsiIQBAL PUTRA TAW' is present
+
+21-04-2026T11:18:36 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b6-DropdownPenugasan"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b6-DropdownPenugasan' 
+
+21-04-2026T11:18:36 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b6-DropdownPenugasan' 
+
+21-04-2026T11:18:36 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign_Penugasan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign_Penugasan' is clicked on
+
+21-04-2026T11:18:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Assign_Penugasan' is clicked on
+
+21-04-2026T11:18:37 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+21-04-2026T11:18:42 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+21-04-2026T11:18:42 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus"), "1", false): All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:18:43 - [MESSAGE][PASSED] - All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:18:43 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:18:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:18:44 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+21-04-2026T11:18:49 - [MESSAGE][PASSED] - Delayed 5 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task" time="84.589" classname="Test Cases/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) Lorem...":"C:\\Users\\Lenovo T490\\Downloads\\Tester File\\loremipsum1.pdf"}]]></property>
+         </properties>
+         <system-out><![CDATA[21-04-2026T11:18:49 - [TEST_CASE][PASSED] - Test Cases/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task: Test Cases/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task
+
+21-04-2026T11:18:49 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/UAT/Staff-CBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/UAT/Staff-CBU' successfully
+
+21-04-2026T11:18:49 - [TEST_CASE][PASSED] - Test Cases/Login/UAT/Staff-CBU: Test Cases/Login/UAT/Staff-CBU
+
+21-04-2026T11:18:49 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+21-04-2026T11:18:49 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+21-04-2026T11:18:50 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+21-04-2026T11:18:50 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+21-04-2026T11:18:51 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+21-04-2026T11:18:51 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:18:54 - [MESSAGE][PASSED] - Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:18:54 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+21-04-2026T11:18:54 - [MESSAGE][PASSED] - Current window maximized
+
+21-04-2026T11:18:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "iqbal.putra"): Text 'iqbal.putra' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:18:57 - [MESSAGE][PASSED] - Text 'iqbal.putra' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:18:57 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:18:57 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:18:57 - [TEST_STEP][PASSED] - delay(15): Delayed 15 second(s)
+
+21-04-2026T11:19:12 - [MESSAGE][PASSED] - Delayed 15 second(s)
+
+21-04-2026T11:19:12 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:19:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:19:13 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:19:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:19:18 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:19:21 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:19:21 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/UAT/Staff-CBU' successfully
+
+21-04-2026T11:19:21 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview"), 10): Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview' is visible
+
+21-04-2026T11:19:21 - [MESSAGE][PASSED] - Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview' is visible
+
+21-04-2026T11:19:21 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview' is clicked on
+
+21-04-2026T11:19:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/monitorigreview' is clicked on
+
+21-04-2026T11:19:21 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/colectionrecovery")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/colectionrecovery' is clicked on
+
+21-04-2026T11:19:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/colectionrecovery' is clicked on
+
+21-04-2026T11:19:22 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/a_Surat Peringatan")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:19:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:19:23 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownCabang"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownCabang' 
+
+21-04-2026T11:19:26 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownCabang' 
+
+21-04-2026T11:19:26 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus' 
+
+21-04-2026T11:19:27 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus' 
+
+21-04-2026T11:19:27 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:19:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:19:27 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Pemeriksaan")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Pemeriksaan' is clicked on
+
+21-04-2026T11:19:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Pemeriksaan' is clicked on
+
+21-04-2026T11:19:28 - [TEST_STEP][PASSED] - suratPeringatanRun(): null
+
+21-04-2026T11:19:28 - [TEST_STEP][PASSED] - sp1 = getText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_1")): Text of object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_1' is: ' (0)'
+
+21-04-2026T11:19:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_1' is: ' (0)'
+
+21-04-2026T11:19:30 - [TEST_STEP][PASSED] - sp2 = getText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_2")): Text of object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_2' is: ' (0)'
+
+21-04-2026T11:19:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_2' is: ' (0)'
+
+21-04-2026T11:19:30 - [TEST_STEP][PASSED] - sp3 = getText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_3")): Text of object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_3' is: '(1)'
+
+21-04-2026T11:19:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/jumlah_surat_peringatan_3' is: '(1)'
+
+21-04-2026T11:19:30 - [TEST_STEP][PASSED] - if (sp1.trim() == "(0)"): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 2' is clicked on
+
+21-04-2026T11:19:30 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 2")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 2' is clicked on
+
+21-04-2026T11:19:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 2' is clicked on
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - if (sp1.trim() == "(1)"): null
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - if (sp2.trim() == "(0)"): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:19:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - if (sp2.trim() == "(1)"): null
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - if (sp3.trim() == "(0)"): null
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - if (sp3.trim() == "(1)"): Delayed 5 second(s)
+
+21-04-2026T11:19:31 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail"), 10): Scroll to object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail' successfully
+
+21-04-2026T11:19:32 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail' successfully
+
+21-04-2026T11:19:32 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail' is clicked on
+
+21-04-2026T11:19:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/span_View Detail' is clicked on
+
+21-04-2026T11:19:32 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_PIC Pengiriman_b3-b1-b3-b8-b2-PICPengiriman")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_PIC Pengiriman_b3-b1-b3-b8-b2-PICPengiriman' is clicked on
+
+21-04-2026T11:19:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_PIC Pengiriman_b3-b1-b3-b8-b2-PICPengiriman' is clicked on
+
+21-04-2026T11:19:33 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_Lainnya_b3-b1-b3-b8-b2-b5-b2-NamaKaryawan4"), "J & T Express"): Text 'J & T Express' is set on object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_Lainnya_b3-b1-b3-b8-b2-b5-b2-NamaKaryawan4'
+
+21-04-2026T11:19:34 - [MESSAGE][PASSED] - Text 'J & T Express' is set on object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/input_Lainnya_b3-b1-b3-b8-b2-b5-b2-NamaKaryawan4'
+
+21-04-2026T11:19:34 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Gunakan Lainnya")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Gunakan Lainnya' is clicked on
+
+21-04-2026T11:19:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Gunakan Lainnya' is clicked on
+
+21-04-2026T11:19:34 - [TEST_STEP][WARNING] - waitForElementVisible(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan"), 10, STOP_ON_FAILURE): Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan' is not visible after 10 second(s)
+
+21-04-2026T11:19:45 - [MESSAGE][WARNING] - Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan' is not visible after 10 second(s)
+
+21-04-2026T11:19:45 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan"), "1", false): All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan' 
+
+21-04-2026T11:19:45 - [MESSAGE][PASSED] - All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Register Surat Peringatan' 
+
+21-04-2026T11:19:45 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih status airway bill"), "1", false): All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih status airway bill' 
+
+21-04-2026T11:19:46 - [MESSAGE][PASSED] - All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih status airway bill' 
+
+21-04-2026T11:19:46 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Kategori_temuan"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Kategori_temuan' 
+
+21-04-2026T11:19:47 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/select_Pilih Kategori_temuan' 
+
+21-04-2026T11:19:47 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/textarea_Catatan"), "Berkas ilang ni"): Text 'Berkas ilang ni' is set on object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/textarea_Catatan'
+
+21-04-2026T11:19:47 - [MESSAGE][PASSED] - Text 'Berkas ilang ni' is set on object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/textarea_Catatan'
+
+21-04-2026T11:19:47 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah' is clicked on
+
+21-04-2026T11:19:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah' is clicked on
+
+21-04-2026T11:19:48 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Drag  drop files orBrowseSupported form_db4dee"), Lorem1): File 'C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf' sent to object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Drag  drop files orBrowseSupported form_db4dee'
+
+21-04-2026T11:19:48 - [MESSAGE][WARNING] - Cannot clear the existing file path in the input element. Continue to upload file.
+
+21-04-2026T11:19:48 - [MESSAGE][PASSED] - File 'C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf' sent to object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Drag  drop files orBrowseSupported form_db4dee'
+
+21-04-2026T11:19:48 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah_1")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah_1' is clicked on
+
+21-04-2026T11:19:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Unggah_1' is clicked on
+
+21-04-2026T11:19:49 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Simpan")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Simpan' is clicked on
+
+21-04-2026T11:19:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Simpan' is clicked on
+
+21-04-2026T11:19:54 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+21-04-2026T11:19:59 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+21-04-2026T11:19:59 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:20:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewDetailSP/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:20:00 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_SP_Final")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_SP_Final' is clicked on
+
+21-04-2026T11:20:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_SP_Final' is clicked on
+
+21-04-2026T11:20:00 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Apakah anda yakin ingin melanjutkan_pop_up_submit"), 10): Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Apakah anda yakin ingin melanjutkan_pop_up_submit' is present
+
+21-04-2026T11:20:01 - [MESSAGE][PASSED] - Object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/div_Apakah anda yakin ingin melanjutkan_pop_up_submit' is present
+
+21-04-2026T11:20:01 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_pop_up")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_pop_up' is clicked on
+
+21-04-2026T11:20:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/another-element/Page_MonitoringReviewDetailSP/button_Submit_pop_up' is clicked on
+
+21-04-2026T11:20:01 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus"), "2", false): All options with value '2' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus' 
+
+21-04-2026T11:20:08 - [MESSAGE][PASSED] - All options with value '2' are selected in object 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/select_b3-b3-b2-DropdownStatus' 
+
+21-04-2026T11:20:08 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:20:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/Staff-CBU-Assign-Task/Page_MonitoringReviewSP/button_Cari' is clicked on
+
+21-04-2026T11:20:08 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+21-04-2026T11:20:13 - [MESSAGE][PASSED] - Delayed 5 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan" time="64.55" classname="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan" status="PASSED">
+         <system-out><![CDATA[21-04-2026T11:20:13 - [TEST_CASE][PASSED] - Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan: Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan
+
+21-04-2026T11:20:14 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:20:14 - [TEST_CASE][PASSED] - Test Cases/Login/UAT/SPV-CBU: Test Cases/Login/UAT/SPV-CBU
+
+21-04-2026T11:20:14 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+21-04-2026T11:20:14 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+21-04-2026T11:20:14 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+21-04-2026T11:20:14 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+21-04-2026T11:20:15 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+21-04-2026T11:20:15 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:20:18 - [MESSAGE][PASSED] - Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:20:18 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+21-04-2026T11:20:18 - [MESSAGE][PASSED] - Current window maximized
+
+21-04-2026T11:20:18 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto"): Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:20:23 - [MESSAGE][PASSED] - Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:20:23 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:20:28 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:20:28 - [TEST_STEP][PASSED] - delay(15): Delayed 15 second(s)
+
+21-04-2026T11:20:43 - [MESSAGE][PASSED] - Delayed 15 second(s)
+
+21-04-2026T11:20:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:20:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:20:44 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:20:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:20:48 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:20:52 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:20:52 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:20:52 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/Persetujuan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/Persetujuan' is clicked on
+
+21-04-2026T11:20:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/Persetujuan' is clicked on
+
+21-04-2026T11:20:52 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/collection and Recovery")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/collection and Recovery' is clicked on
+
+21-04-2026T11:20:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/collection and Recovery' is clicked on
+
+21-04-2026T11:20:53 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Surat Peringatan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:20:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:20:55 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/input_b3-b1-b1-StartDate"), "21-04-2026"): Text '21-04-2026' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/input_b3-b1-b1-StartDate'
+
+21-04-2026T11:20:58 - [MESSAGE][PASSED] - Text '21-04-2026' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/input_b3-b1-b1-StartDate'
+
+21-04-2026T11:20:58 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/input_b3-b1-b1-EndDate"), "21-04-2026"): Text '21-04-2026' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/input_b3-b1-b1-EndDate'
+
+21-04-2026T11:20:59 - [MESSAGE][PASSED] - Text '21-04-2026' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/input_b3-b1-b1-EndDate'
+
+21-04-2026T11:20:59 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownCabang"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownCabang' 
+
+21-04-2026T11:21:00 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownCabang' 
+
+21-04-2026T11:21:00 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownStatus"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownStatus' 
+
+21-04-2026T11:21:01 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownStatus' 
+
+21-04-2026T11:21:01 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Cari' is clicked on
+
+21-04-2026T11:21:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Cari' is clicked on
+
+21-04-2026T11:21:02 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Persetujuan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Persetujuan' is clicked on
+
+21-04-2026T11:21:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Persetujuan' is clicked on
+
+21-04-2026T11:21:03 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/span_SURAT PERINGATAN 3")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:21:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/span_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:21:05 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/select_b3-b1-b12-Dropdown_Status_persetujuan"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/select_b3-b1-b12-Dropdown_Status_persetujuan' 
+
+21-04-2026T11:21:06 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/select_b3-b1-b12-Dropdown_Status_persetujuan' 
+
+21-04-2026T11:21:06 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/textarea_b3-b1-b12-TextArea_Remark"), "Done ya"): Text 'Done ya' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/textarea_b3-b1-b12-TextArea_Remark'
+
+21-04-2026T11:21:07 - [MESSAGE][PASSED] - Text 'Done ya' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/textarea_b3-b1-b12-TextArea_Remark'
+
+21-04-2026T11:21:07 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/button_Submit")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/button_Submit' is clicked on
+
+21-04-2026T11:21:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_PersetujuanDetail/button_Submit' is clicked on
+
+21-04-2026T11:21:07 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownStatus"), "1", false): All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownStatus' 
+
+21-04-2026T11:21:14 - [MESSAGE][PASSED] - All options with value '1' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/select_b3-b1-b1-DropdownStatus' 
+
+21-04-2026T11:21:14 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Cari' is clicked on
+
+21-04-2026T11:21:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Persetujuan/Page_Persetujuan/button_Cari' is clicked on
+
+21-04-2026T11:21:15 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+21-04-2026T11:21:18 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC" time="57.713" classname="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC" status="PASSED">
+         <system-out><![CDATA[21-04-2026T11:21:18 - [TEST_CASE][PASSED] - Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC: Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC
+
+21-04-2026T11:21:18 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:21:18 - [TEST_CASE][PASSED] - Test Cases/Login/UAT/SPV-CBU: Test Cases/Login/UAT/SPV-CBU
+
+21-04-2026T11:21:18 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+21-04-2026T11:21:18 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+21-04-2026T11:21:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+21-04-2026T11:21:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+21-04-2026T11:21:21 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+21-04-2026T11:21:21 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:21:24 - [MESSAGE][PASSED] - Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:21:24 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+21-04-2026T11:21:26 - [MESSAGE][PASSED] - Current window maximized
+
+21-04-2026T11:21:26 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto"): Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:21:29 - [MESSAGE][PASSED] - Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:21:30 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:21:31 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:21:31 - [TEST_STEP][PASSED] - delay(15): Delayed 15 second(s)
+
+21-04-2026T11:21:46 - [MESSAGE][PASSED] - Delayed 15 second(s)
+
+21-04-2026T11:21:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:21:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:21:46 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:21:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:21:52 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:21:55 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:21:55 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:21:55 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut' is clicked on
+
+21-04-2026T11:21:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut' is clicked on
+
+21-04-2026T11:21:56 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery' is clicked on
+
+21-04-2026T11:21:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery' is clicked on
+
+21-04-2026T11:21:56 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Peringatan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:21:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:21:58 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownCabang"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownCabang' 
+
+21-04-2026T11:22:02 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownCabang' 
+
+21-04-2026T11:22:02 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownStatus"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:22:03 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:22:03 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:22:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:22:04 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Tindak Lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Tindak Lanjut' is clicked on
+
+21-04-2026T11:22:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Tindak Lanjut' is clicked on
+
+21-04-2026T11:22:04 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/span_Surat_peringatan3")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/span_Surat_peringatan3' is clicked on
+
+21-04-2026T11:22:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/span_Surat_peringatan3' is clicked on
+
+21-04-2026T11:22:06 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b10-l1_0-283_0-Checkbox1")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b10-l1_0-283_0-Checkbox1' is clicked on
+
+21-04-2026T11:22:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b10-l1_0-283_0-Checkbox1' is clicked on
+
+21-04-2026T11:22:07 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut' is clicked on
+
+21-04-2026T11:22:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut' is clicked on
+
+21-04-2026T11:22:07 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b12-b2-NamaKaryawan"), "Fatimah AZ"): Text 'Fatimah AZ' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b12-b2-NamaKaryawan'
+
+21-04-2026T11:22:08 - [MESSAGE][PASSED] - Text 'Fatimah AZ' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b12-b2-NamaKaryawan'
+
+21-04-2026T11:22:08 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Cari' is clicked on
+
+21-04-2026T11:22:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Cari' is clicked on
+
+21-04-2026T11:22:09 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b12-l1_0-325_0-IsPICUtama")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b12-l1_0-325_0-IsPICUtama' is clicked on
+
+21-04-2026T11:22:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/input_b3-b1-b2-b12-l1_0-325_0-IsPICUtama' is clicked on
+
+21-04-2026T11:22:09 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.transform='scale(0.9)'; document.body.style.transformOrigin='0 0';", null): Execute JavaScript 'document.body.style.transform='scale(0.9)'; document.body.style.transformOrigin='0 0';' successfully
+
+21-04-2026T11:22:09 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.transform='scale(0.9)'; document.body.style.transformOrigin='0 0';' successfully
+
+21-04-2026T11:22:09 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut_after-PIC-Utama")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut_after-PIC-Utama' is clicked on
+
+21-04-2026T11:22:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut_after-PIC-Utama' is clicked on
+
+21-04-2026T11:22:10 - [TEST_STEP][PASSED] - executeJavaScript("document.body.style.transform='none'; document.body.style.transformOrigin='initial';", null): Execute JavaScript 'document.body.style.transform='none'; document.body.style.transformOrigin='initial';' successfully
+
+21-04-2026T11:22:10 - [MESSAGE][PASSED] - Execute JavaScript 'document.body.style.transform='none'; document.body.style.transformOrigin='initial';' successfully
+
+21-04-2026T11:22:10 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut_Submit")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut_Submit' is clicked on
+
+21-04-2026T11:22:11 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/button_Kirim Tindak Lanjut_Submit' is clicked on
+
+21-04-2026T11:22:11 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+21-04-2026T11:22:16 - [MESSAGE][PASSED] - Delayed 5 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut" time="46.515" classname="Test Cases/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) Lorem...":"C:\\Users\\Lenovo T490\\Downloads\\Tester File\\loremipsum1.pdf"}]]></property>
+         </properties>
+         <system-out><![CDATA[21-04-2026T11:22:16 - [TEST_CASE][PASSED] - Test Cases/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut: Test Cases/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut
+
+21-04-2026T11:22:16 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/UAT/PIC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/UAT/PIC' successfully
+
+21-04-2026T11:22:16 - [TEST_CASE][PASSED] - Test Cases/Login/UAT/PIC: Test Cases/Login/UAT/PIC
+
+21-04-2026T11:22:16 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+21-04-2026T11:22:16 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+21-04-2026T11:22:16 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+21-04-2026T11:22:16 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+21-04-2026T11:22:18 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+21-04-2026T11:22:18 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:22:18 - [MESSAGE][PASSED] - Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:22:18 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+21-04-2026T11:22:19 - [MESSAGE][PASSED] - Current window maximized
+
+21-04-2026T11:22:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "fatimah.zahra"): Text 'fatimah.zahra' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:22:23 - [MESSAGE][PASSED] - Text 'fatimah.zahra' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:22:23 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:22:23 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:22:23 - [TEST_STEP][PASSED] - delay(15): Delayed 15 second(s)
+
+21-04-2026T11:22:38 - [MESSAGE][PASSED] - Delayed 15 second(s)
+
+21-04-2026T11:22:38 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:22:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:22:39 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:22:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:22:42 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:22:45 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:22:45 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/UAT/PIC' successfully
+
+21-04-2026T11:22:45 - [TEST_STEP][PASSED] - switchToWindowTitle("Dashboard"): Switched to window with title: 'Dashboard'
+
+21-04-2026T11:22:45 - [MESSAGE][PASSED] - Switched to window with title: 'Dashboard'
+
+21-04-2026T11:22:45 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/Tindak_lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/Tindak_lanjut' is clicked on
+
+21-04-2026T11:22:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/Tindak_lanjut' is clicked on
+
+21-04-2026T11:22:46 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/collection_recovery")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/collection_recovery' is clicked on
+
+21-04-2026T11:22:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/collection_recovery' is clicked on
+
+21-04-2026T11:22:46 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/a_Surat Peringatan")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:22:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:22:47 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_Unit Bisnis"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_Unit Bisnis' 
+
+21-04-2026T11:22:50 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_Unit Bisnis' 
+
+21-04-2026T11:22:50 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownCabang"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownCabang' 
+
+21-04-2026T11:22:51 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownCabang' 
+
+21-04-2026T11:22:51 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownStatus"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownStatus' 
+
+21-04-2026T11:22:51 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownStatus' 
+
+21-04-2026T11:22:51 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:22:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:22:52 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/div_SURAT PERINGATAN 3")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/div_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:22:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/div_SURAT PERINGATAN 3' is clicked on
+
+21-04-2026T11:22:53 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/a_View Detail")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/a_View Detail' is clicked on
+
+21-04-2026T11:22:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/a_View Detail' is clicked on
+
+21-04-2026T11:22:53 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/input_Tenggat Waktu Penyelesaian"), "21-04-2026"): Text '21-04-2026' is set on object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/input_Tenggat Waktu Penyelesaian'
+
+21-04-2026T11:22:54 - [MESSAGE][PASSED] - Text '21-04-2026' is set on object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/input_Tenggat Waktu Penyelesaian'
+
+21-04-2026T11:22:54 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/textarea_Tindak Lanjut"), "Surat sudah sesuai ya"): Text 'Surat sudah sesuai ya' is set on object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/textarea_Tindak Lanjut'
+
+21-04-2026T11:22:55 - [MESSAGE][PASSED] - Text 'Surat sudah sesuai ya' is set on object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/textarea_Tindak Lanjut'
+
+21-04-2026T11:22:55 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Unggah")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Unggah' is clicked on
+
+21-04-2026T11:22:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Unggah' is clicked on
+
+21-04-2026T11:22:55 - [TEST_STEP][PASSED] - uploadFile(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/div_b3-b3-b2-b10-b5-b3-dropzone"), Lorem1): File 'C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf' sent to object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/div_b3-b3-b2-b10-b5-b3-dropzone'
+
+21-04-2026T11:22:56 - [MESSAGE][WARNING] - Cannot clear the existing file path in the input element. Continue to upload file.
+
+21-04-2026T11:22:56 - [MESSAGE][PASSED] - File 'C:\Users\Lenovo T490\Downloads\Tester File\loremipsum1.pdf' sent to object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/div_b3-b3-b2-b10-b5-b3-dropzone'
+
+21-04-2026T11:22:56 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Unggah_1")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Unggah_1' is clicked on
+
+21-04-2026T11:22:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Unggah_1' is clicked on
+
+21-04-2026T11:22:56 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Submit")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Submit' is clicked on
+
+21-04-2026T11:22:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Submit' is clicked on
+
+21-04-2026T11:22:57 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownStatus"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownStatus' 
+
+21-04-2026T11:22:59 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/select_b3-b3-b1-DropdownStatus' 
+
+21-04-2026T11:22:59 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:22:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/PIC-CBU-Submit-Tindak-Lanjut/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:22:59 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+21-04-2026T11:23:02 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut" time="50.66" classname="Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut" status="PASSED">
+         <system-out><![CDATA[21-04-2026T11:23:02 - [TEST_CASE][PASSED] - Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut: Test Cases/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut
+
+21-04-2026T11:23:02 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/UAT/SPV-CBU"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:23:02 - [TEST_CASE][PASSED] - Test Cases/Login/UAT/SPV-CBU: Test Cases/Login/UAT/SPV-CBU
+
+21-04-2026T11:23:02 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+21-04-2026T11:23:02 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+21-04-2026T11:23:03 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+21-04-2026T11:23:03 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+21-04-2026T11:23:04 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+21-04-2026T11:23:04 - [TEST_STEP][PASSED] - navigateToUrl("https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F"): Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:23:07 - [MESSAGE][PASSED] - Navigate to 'https://sakti-test.csulfinance.com/CSULFoundation_Login/Login?RedirectURL=https%3A%2F%2Fsakti-test.csulfinance.com%2F' successfully
+
+21-04-2026T11:23:07 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+21-04-2026T11:23:07 - [MESSAGE][PASSED] - Current window maximized
+
+21-04-2026T11:23:07 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal"), "adhy.surnanto"): Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:23:12 - [MESSAGE][PASSED] - Text 'adhy.surnanto' is set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'
+
+21-04-2026T11:23:12 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal"), "DKZg8gTnVzw="): Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:23:16 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'
+
+21-04-2026T11:23:16 - [TEST_STEP][PASSED] - delay(15): Delayed 15 second(s)
+
+21-04-2026T11:23:31 - [MESSAGE][PASSED] - Delayed 15 second(s)
+
+21-04-2026T11:23:31 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:23:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login' is clicked on
+
+21-04-2026T11:23:32 - [TEST_STEP][PASSED] - doubleClick(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application")): Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:23:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application' is double clicked on
+
+21-04-2026T11:23:35 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard")): Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:23:38 - [MESSAGE][PASSED] - Object 'Object Repository/Login/SPV-CBU-Login/Page_Dashboard/span_Dashboard' is visible
+
+21-04-2026T11:23:38 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/UAT/SPV-CBU' successfully
+
+21-04-2026T11:23:38 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut' is clicked on
+
+21-04-2026T11:23:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut' is clicked on
+
+21-04-2026T11:23:38 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery' is clicked on
+
+21-04-2026T11:23:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery' is clicked on
+
+21-04-2026T11:23:39 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Peringatan")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:23:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Peringatan' is clicked on
+
+21-04-2026T11:23:40 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownCabang"), "4", false): All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownCabang' 
+
+21-04-2026T11:23:45 - [MESSAGE][PASSED] - All options with value '4' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownCabang' 
+
+21-04-2026T11:23:45 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownStatus"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:23:46 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/select_b3-b1-b2-DropdownStatus' 
+
+21-04-2026T11:23:46 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Cari")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:23:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Cari' is clicked on
+
+21-04-2026T11:23:46 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Tindak Lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Tindak Lanjut' is clicked on
+
+21-04-2026T11:23:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjut/button_Tindak Lanjut' is clicked on
+
+21-04-2026T11:23:47 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/span_Surat_peringatan3")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/span_Surat_peringatan3' is clicked on
+
+21-04-2026T11:23:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetail/span_Surat_peringatan3' is clicked on
+
+21-04-2026T11:23:49 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetail/button_Tindak Lanjut_detail")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetail/button_Tindak Lanjut_detail' is clicked on
+
+21-04-2026T11:23:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetail/button_Tindak Lanjut_detail' is clicked on
+
+21-04-2026T11:23:50 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/select_b3-b1-l1-340_0-b2-TindakLanjutStatus"), "0", false): All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/select_b3-b1-l1-340_0-b2-TindakLanjutStatus' 
+
+21-04-2026T11:23:52 - [MESSAGE][PASSED] - All options with value '0' are selected in object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/select_b3-b1-l1-340_0-b2-TindakLanjutStatus' 
+
+21-04-2026T11:23:52 - [TEST_STEP][PASSED] - setText(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/textarea_b3-b1-l1-340_0-b2-TextArea_Remarks"), "Data Approved"): Text 'Data Approved' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/textarea_b3-b1-l1-340_0-b2-TextArea_Remarks'
+
+21-04-2026T11:23:52 - [MESSAGE][PASSED] - Text 'Data Approved' is set on object 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/textarea_b3-b1-l1-340_0-b2-TextArea_Remarks'
+
+21-04-2026T11:23:52 - [TEST_STEP][PASSED] - click(findTestObject("Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/button_Submit_hasil_tindak_lanjut")): Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/button_Submit_hasil_tindak_lanjut' is clicked on
+
+21-04-2026T11:23:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Sprint-1/UAT/CBU/SPV-CBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanSP/button_Submit_hasil_tindak_lanjut' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[21-04-2026T11:17:48 - [TEST_SUITE][PASSED] - Surat-Peringatan-CBU-Flow: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

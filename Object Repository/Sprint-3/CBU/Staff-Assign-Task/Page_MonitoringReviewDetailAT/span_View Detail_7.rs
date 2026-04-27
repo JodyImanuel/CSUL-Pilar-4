@@ -7,11 +7,15 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/section/section/div/div[1]/article/div/div/div/div/div/table/tbody/tr[8]/td[7]/a/div/span</value>
+         <value>/html/body/div[1]/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/section/section/div/div[1]/article/div/div/div/div/div/table/tbody/tr[8]/td[7]/a/div/span</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'View Detail' or . = 'View Detail')]</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value></value>
+         <value>.table-row:nth-child(8) [data-header=&quot;Action&quot;] [data-expression=&quot;&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>93f02c27-41d2-4638-98c6-54e63103213d</webElementGuid>
+      <webElementGuid>3af3e78a-e61a-4efe-b43a-2c517e6a335f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,18 +35,42 @@
       <name>text</name>
       <type>Main</type>
       <value>View Detail</value>
-      <webElementGuid>98fff6ad-7744-4c38-a727-c30eb3fb5aef</webElementGuid>
+      <webElementGuid>c2a92d4c-f137-4048-a2de-ca6aa0b1b21c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>id(&quot;b3-b1-$b7&quot;)/table[@class=&quot;table&quot;]/tbody[1]/tr[@class=&quot;table-row&quot;]/td[7]/a[1]/div[@class=&quot;table-row-xs&quot;]/span[1]</value>
-      <webElementGuid>fb4df6d9-5a03-4e7f-b2a8-dd0c4c8c1f57</webElementGuid>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' table-row ') and (position() = 8)]//*[@data-header = 'Action']//*[@data-expression = '']</value>
+      <webElementGuid>da382b4a-4256-4acf-a97a-cc8db6ba7028</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-73aa09291d18d67971dc5686b0cc113c</value>
+      <webElementGuid>c3d384bd-ec96-4268-a680-5437565509d2</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' table-row ') and (position() = 8)]//*[@data-header = 'Action']//*[@data-expression = '']</value>
+      <webElementGuid>b85af237-d959-4b79-9b63-c3f4be954d0e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'View Detail' or . = 'View Detail')]</value>
+      <webElementGuid>a15bcf3d-09b8-49d4-aeb8-056cf050d44f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
@@ -88,13 +116,5 @@
       <type>Main</type>
       <value>//tr[8]/td[7]/a/div/span</value>
       <webElementGuid>eaff6a5a-9371-4781-933e-37c9412fee89</webElementGuid>
-   </webElementXpaths>
-   <webElementXpaths>
-      <isSelected>false</isSelected>
-      <matchCondition>equals</matchCondition>
-      <name>xpath:customAttributes</name>
-      <type>Main</type>
-      <value>//span[(text() = 'View Detail' or . = 'View Detail')]</value>
-      <webElementGuid>8a89e1f4-e436-43e0-aa9d-70d8d4ebcf82</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

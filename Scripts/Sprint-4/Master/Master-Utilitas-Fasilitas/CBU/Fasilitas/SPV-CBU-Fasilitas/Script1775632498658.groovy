@@ -34,7 +34,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '0', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Fasilitas/CBU/Page_MasterUtilityFacility/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7_2'), 
-    '0', true)
+    '6', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Fasilitas/CBU/Page_MasterUtilityFacility/select_Pilih OpsiAuto Test HereRuang Server_1bb163_1'), 
     '0', true)
@@ -56,7 +56,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '0', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Fasilitas/CBU/Page_MasterUtilityFacility/select_Pilih OpsiBALIKPAPANBANJARMASINJAKAR_8fa0d7_3'), 
-    '0', true)
+    '6', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Utilitas-Fasilitas/Fasilitas/CBU/Page_MasterUtilityFacility/select_Pilih OpsiUtilitasFasilitas_2'), 
     '1', true)

@@ -35,7 +35,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Limit-Caban
     FailureHandling.STOP_ON_FAILURE)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask'), 
-    '5500000')
+    '1234567')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan'))
 

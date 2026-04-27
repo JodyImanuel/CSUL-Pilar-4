@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/Sprint-4/Master/All-Master-Execute",
+  "name": "All-Master-Execute",
+  "reportFolder": "C:\\Users\\Lenovo T490\\git\\CSUL-Pilar-4\\Reports\\20260413_140819\\Sprint-4\\Master\\All-Master-Execute\\20260413_140819",
+  "startTime": 1776064111408,
+  "endTime": 1776065549330,
+  "totalPassedTestCases": "5",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "7",
+  "totalTestCases": "12",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[1]/form/div[3]/div/div/div[2]/div[2]/span/input</value>
+         <value>/html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[1]/form/div[3]/div/div/div[2]/div/div/div[1]/div/div/div[2]/div/span/input</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>30997af9-add5-4f5e-8d4e-cfc867f0a641</webElementGuid>
+      <webElementGuid>2d1700e8-66fa-4b08-b18a-b3b36d4a5d4a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>switch</value>
-      <webElementGuid>143b8ae0-4fc9-4798-b981-f281b2c6bc78</webElementGuid>
+      <webElementGuid>702fd4c5-f8e9-4d60-8833-0e2e5ea57cc4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>checkbox</value>
-      <webElementGuid>d09ab402-b48e-4766-b51e-a003f2d2cb7c</webElementGuid>
+      <webElementGuid>549f4560-cb9b-45be-8f70-2dee260cb164</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b7-Switch2</value>
-      <webElementGuid>a81d6988-affb-408c-94b5-704a87024d29</webElementGuid>
+      <webElementGuid>e9b7a6ec-86fa-4b8c-9acd-3abd39b1761b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b7-Switch2&quot;)</value>
-      <webElementGuid>a6d06d25-7539-4dc1-ba53-6912b5c776e6</webElementGuid>
+      <webElementGuid>f9530872-edfe-46b1-9010-f0ae9c912e0f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='b3-b7-Switch2']</value>
-      <webElementGuid>e75323a1-2071-4da4-a2f9-3998910401f7</webElementGuid>
+      <webElementGuid>508b5f41-2157-474f-8e09-2433fe4bba13</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b7-b4-Column2']/div[2]/span/input</value>
-      <webElementGuid>d47e1645-44e9-4302-a977-949d73991e24</webElementGuid>
+      <webElementGuid>ff2b6a32-b47b-4580-abd4-659d13522248</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div[2]/span/input</value>
-      <webElementGuid>49d5f2a7-c267-4b13-88b6-080ef10d36b4</webElementGuid>
+      <webElementGuid>5c391e31-a051-4524-97b4-70c9f6d831b1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +87,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'checkbox' and @id = 'b3-b7-Switch2']</value>
-      <webElementGuid>d5539fcf-b574-46a3-bd0b-8d399099e1e9</webElementGuid>
+      <webElementGuid>4790e3a7-61cb-4c11-ad5a-e02bfebe9053</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

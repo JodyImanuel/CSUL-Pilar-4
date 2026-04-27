@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_b3-b3-b2-b7-b7-b3-dropzone</name>
+   <tag></tag>
+   <elementGuidId>c841c462-cf47-44a2-95a0-b3e47e062fad</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[2]/div/div/div/div/div/div[2]/div/span/label/input</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.upload-box-file</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>80da22e4-ab64-4e37-9af1-fac68bb0dc08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>upload-box-file drop-zone </value>
+      <webElementGuid>356f7bf1-e3b7-4c26-a8cb-e59c718dccdb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>b3-b3-b2-b7-b7-b3-dropzone</value>
+      <webElementGuid>4c77e4ea-def4-4441-8f0d-e4d2fdacfcd8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file</value>
+      <webElementGuid>78815a43-79c4-497b-bd47-feb00d630047</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f75d792cfe7f25ded2a7b205452f88c9</value>
+      <webElementGuid>52a382a1-c7f9-4d1e-9605-bbdb94942f23</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upload-box-file ')]</value>
+      <webElementGuid>a2c3bdf9-48e8-43c4-85de-996ac8c807be</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upload-box-file ')]</value>
+      <webElementGuid>11c729e3-7752-42ec-b844-db043914bed1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'b3-b3-b2-b7-b7-b3-dropzone' and (text() = 'Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file' or . = 'Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file')]</value>
+      <webElementGuid>a8befb78-622c-424e-81b6-ef55c7ebf4fa</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

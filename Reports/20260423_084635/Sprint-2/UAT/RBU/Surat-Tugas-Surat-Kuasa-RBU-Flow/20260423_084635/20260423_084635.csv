@@ -1,0 +1,27 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Surat-Tugas-Surat-Kuasa-RBU-Flow,Chrome 147.0.7727.57,,,23-04-2026 08:46:42,23-04-2026 08:49:11,2m - 28.982s,FAILED
+,,,,,,,
+Test Cases/Sprint-2/UAT/RBU/SPV-RBU-Assign-PIC,Chrome 147.0.7727.57,,,23-04-2026 08:46:42,23-04-2026 08:48:00,1m - 18.234s,FAILED
+"callTestCase(findTestCase(""Login/UAT/SPV-RBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,23-04-2026 08:46:42,23-04-2026 08:47:20,37.671s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/Tindak_Lanjut""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:20,23-04-2026 08:47:20,0.384s,PASSED
+"click(findTestObject(""Sprint-1/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/collection_recovery""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:20,23-04-2026 08:47:21,0.533s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_Dashboard/a_Surat Tugas  Surat Kuasa""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:21,23-04-2026 08:47:22,1.198s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/select_Cabang""), ""24"", false)",Chrome 147.0.7727.57,,,23-04-2026 08:47:22,23-04-2026 08:47:28,5.502s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutSTSK/select_Pilih Opsi_status""), ""4"", false)",Chrome 147.0.7727.57,,,23-04-2026 08:47:28,23-04-2026 08:47:28,0.785s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Cari""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:28,23-04-2026 08:47:29,0.647s,PASSED
+"click(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutSTSK/button_Tindak Lanjut""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:29,23-04-2026 08:47:30,0.780s,PASSED
+STSKRUN(),Chrome 147.0.7727.57,,,23-04-2026 08:47:30,23-04-2026 08:47:30,0.000s,PASSED
+"sp1 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_(1)""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:30,23-04-2026 08:47:33,3.253s,PASSED
+"sp2 = getText(findTestObject(""Sprint-2/UAT/CBU/SPV-CBU-Assign-PIC/Page_TindakLanjutDetailSTSK/span_(2)""))",Chrome 147.0.7727.57,,,23-04-2026 08:47:33,23-04-2026 08:47:34,0.390s,PASSED
+"if (sp1 == ""(0)"")",Chrome 147.0.7727.57,,,23-04-2026 08:47:34,23-04-2026 08:47:34,0.003s,PASSED
+"if (sp1 == ""(1)"")",Chrome 147.0.7727.57,,,23-04-2026 08:47:34,23-04-2026 08:47:49,15.556s,PASSED
+"if (sp2 == ""(0)"")",Chrome 147.0.7727.57,,,23-04-2026 08:47:49,23-04-2026 08:47:50,0.581s,PASSED
+"if (sp2 == ""(1)"")",Chrome 147.0.7727.57,,,23-04-2026 08:47:50,23-04-2026 08:47:50,0.001s,PASSED
+"selectOptionByValue(findTestObject(""Sprint-2/UAT/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutSTSK/select_Pilih Opsi_status""), ""0"", false)",Chrome 147.0.7727.57,,,23-04-2026 08:47:50,23-04-2026 08:48:00,10.367s,FAILED
+,,,,,,,
+Test Cases/Sprint-2/UAT/RBU/PIC-RBU-Submit-Tindak-Lanjut,Chrome 147.0.7727.57,,,23-04-2026 08:48:00,23-04-2026 08:48:36,35.732s,FAILED
+"DATA BINDING - {""(Default) Lorem..."":""C:\\Users\\Lenovo T490\\Downloads\\Tester File\\loremipsum1.pdf""}",,,,,,,
+"callTestCase(findTestCase(""Login/UAT/PIC""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,23-04-2026 08:48:00,23-04-2026 08:48:36,35.502s,FAILED
+,,,,,,,
+Test Cases/Sprint-2/UAT/RBU/SPV-RBU-Submit-Tindak-Lanjut,Chrome 147.0.7727.57,,,23-04-2026 08:48:36,23-04-2026 08:49:10,34.264s,FAILED
+"callTestCase(findTestCase(""Login/UAT/SPV-RBU""), [:], STOP_ON_FAILURE)",Chrome 147.0.7727.57,,,23-04-2026 08:48:36,23-04-2026 08:49:10,34.151s,FAILED

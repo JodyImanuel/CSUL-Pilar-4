@@ -36,7 +36,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/span_View Detail'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/select_Pilih Opsi.SesuaiTidak Sesuai'), 
+not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/select_Pilih Opsi.SesuaiTidak Sesuai'), 
     '1', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/select_Pilih Opsi.RendahSedangTinggi'), 
@@ -65,4 +65,6 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-R
     '2', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/button_Cari'))
+
+WebUI.delay(3)
 

@@ -1,0 +1,30 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Master-Limit-Cabang-Flow,Chrome 146.0.7680.178,,,13-04-2026 14:27:20,13-04-2026 14:29:00,1m - 40.229s,FAILED
+,,,,,,,
+Test Cases/Sprint-4/Master/Master-Limit-Cabang/CBU/SPV-CBU-Limit-Cabang,Chrome 146.0.7680.178,,,13-04-2026 14:27:21,13-04-2026 14:28:11,50.244s,FAILED
+"callTestCase(findTestCase(""Login/SPV-CBU""), [:], STOP_ON_FAILURE)",Chrome 146.0.7680.178,,,13-04-2026 14:27:22,13-04-2026 14:27:44,21.648s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master""))",Chrome 146.0.7680.178,,,13-04-2026 14:27:44,13-04-2026 14:27:44,0.710s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang""))",Chrome 146.0.7680.178,,,13-04-2026 14:27:44,13-04-2026 14:27:46,1.403s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit""))",Chrome 146.0.7680.178,,,13-04-2026 14:27:46,13-04-2026 14:27:51,5.034s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU""), ""0"", true)",Chrome 146.0.7680.178,,,13-04-2026 14:27:51,13-04-2026 14:27:53,2.218s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa""), ""6"", true)",Chrome 146.0.7680.178,,,13-04-2026 14:27:53,13-04-2026 14:27:55,2.018s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask""), STOP_ON_FAILURE)",Chrome 146.0.7680.178,,,13-04-2026 14:27:55,13-04-2026 14:27:56,1.147s,PASSED
+"setText(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask""), ""1234567"")",Chrome 146.0.7680.178,,,13-04-2026 14:27:56,13-04-2026 14:27:58,1.489s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan""))",Chrome 146.0.7680.178,,,13-04-2026 14:27:58,13-04-2026 14:27:59,0.984s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405""), 5)",Chrome 146.0.7680.178,,,13-04-2026 14:27:59,13-04-2026 14:27:59,0.620s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya""))",Chrome 146.0.7680.178,,,13-04-2026 14:27:59,13-04-2026 14:28:00,0.854s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU""), ""0"", true)",Chrome 146.0.7680.178,,,13-04-2026 14:28:00,13-04-2026 14:28:11,10.685s,FAILED
+,,,,,,,
+Test Cases/Sprint-4/Master/Master-Limit-Cabang/RBU/SPV-RBU-Limit-Cabang,Chrome 146.0.7680.178,,,13-04-2026 14:28:11,13-04-2026 14:29:00,48.756s,FAILED
+"callTestCase(findTestCase(""Login/SPV-RBU""), [:], STOP_ON_FAILURE)",Chrome 146.0.7680.178,,,13-04-2026 14:28:11,13-04-2026 14:28:33,21.263s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/div_Master""))",Chrome 146.0.7680.178,,,13-04-2026 14:28:33,13-04-2026 14:28:35,2.444s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_Dashboard/a_Master Limit Cabang""))",Chrome 146.0.7680.178,,,13-04-2026 14:28:35,13-04-2026 14:28:36,1.272s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Tambah Limit""))",Chrome 146.0.7680.178,,,13-04-2026 14:28:36,13-04-2026 14:28:41,4.339s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih Unit BisnisCBURBU""), ""1"", true)",Chrome 146.0.7680.178,,,13-04-2026 14:28:41,13-04-2026 14:28:43,1.954s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Pilih CabangBALIKPAPANBANJARMASINJAK_f792aa""), ""15"", true)",Chrome 146.0.7680.178,,,13-04-2026 14:28:43,13-04-2026 14:28:45,2.423s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask""), STOP_ON_FAILURE)",Chrome 146.0.7680.178,,,13-04-2026 14:28:45,13-04-2026 14:28:46,0.865s,PASSED
+"setText(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/input_Limit_b3-b4-b2-Input_Mask""), ""1234567"")",Chrome 146.0.7680.178,,,13-04-2026 14:28:46,13-04-2026 14:28:47,1.259s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Simpan""))",Chrome 146.0.7680.178,,,13-04-2026 14:28:47,13-04-2026 14:28:48,0.667s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/div_Apakah anda yakin akan menambahkan Doku_6c0405""), 5)",Chrome 146.0.7680.178,,,13-04-2026 14:28:48,13-04-2026 14:28:48,0.570s,PASSED
+"click(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/button_Ya""))",Chrome 146.0.7680.178,,,13-04-2026 14:28:48,13-04-2026 14:28:49,0.557s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Sprint-4/Master/Master-Limit-Cabang/CBU/Page_MasterLimit/select_Select a categoryCBURBU""), ""1"", true)",Chrome 146.0.7680.178,,,13-04-2026 14:28:49,13-04-2026 14:29:00,10.814s,FAILED
