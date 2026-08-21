@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>97b3fed2-7df3-4efd-ae59-5dc1230dc5dc</webElementGuid>
+      <webElementGuid>c29dce12-94f1-4781-91a4-a61dd4997957</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>osui-submenu__header needsclick</value>
-      <webElementGuid>4777e7bf-6192-491a-add9-fd324f4f84d6</webElementGuid>
+      <webElementGuid>001a5139-51b7-4afd-bbb6-5667619fdc10</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b2-l1-17_5-b3-SubMenuHeader</value>
-      <webElementGuid>cf0f4faf-cd3a-43ae-88e9-496321f6182d</webElementGuid>
+      <webElementGuid>9538c763-bf67-42aa-aefc-81260e005c86</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>aria-haspopup</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>f164dfeb-57a6-4995-b6fa-b323cdb0163a</webElementGuid>
+      <webElementGuid>d7f4aa44-3661-4183-a22b-986c41a4ae34</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>tabindex</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>cd4160c4-bc0a-4310-9ce6-eeae3ca6c42b</webElementGuid>
+      <webElementGuid>6d2b92c7-1501-49c2-8ba6-ce3c37208d79</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>aria-controls</name>
       <type>Main</type>
       <value>b2-l1-17_5-b3-Items</value>
-      <webElementGuid>c6dc4d62-9ba2-4f03-98d6-2b0edc0dcaf9</webElementGuid>
+      <webElementGuid>856baeaf-bafd-47d8-9a8f-39f62f8a4d42</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>role</name>
       <type>Main</type>
       <value>menuitem</value>
-      <webElementGuid>9a133984-850d-47be-ba26-317922a1580b</webElementGuid>
+      <webElementGuid>95165cc4-2ba6-4571-b6b9-c8483809aa19</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>aria-expanded</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>0bd71668-1e86-4d0f-9a50-6b3dd0ddffee</webElementGuid>
+      <webElementGuid>707c56c2-7194-463a-ba61-478edf75e328</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -87,7 +87,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Monitoring &amp; Review</value>
-      <webElementGuid>454ef707-a624-4114-b231-f7c61cbd4c24</webElementGuid>
+      <webElementGuid>ef8688b1-5fd8-4256-a47c-1ce3cb360349</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -95,15 +95,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b2-l1-17_5-b3-SubMenuHeader&quot;)</value>
-      <webElementGuid>1f9e4e22-f8bb-4b04-b250-3743f6f34701</webElementGuid>
+      <webElementGuid>5393faef-33c5-435c-bc99-dfa6b69a1999</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//div[@id='b2-l1-17_5-b3-SubMenuHeader']</value>
-      <webElementGuid>26f0d5b7-6f31-49e8-b9a0-8d8e7f258258</webElementGuid>
+      <webElementGuid>b945baad-3dc3-4b4f-9715-47a933929a46</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b2-l1-17_5-b3-Submenu']/div</value>
-      <webElementGuid>7dd8192c-186e-4064-b4ec-a804e7289225</webElementGuid>
+      <webElementGuid>9947e6dd-66c2-4e99-9d9a-24c18296581e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Dashboard'])[2]/following::div[8]</value>
-      <webElementGuid>9e8e054d-7ef5-414c-9e50-fc06dd530efd</webElementGuid>
+      <webElementGuid>add0f7eb-5c91-4d07-9f5f-310ba7bd1f3a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +127,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Akuisisi'])[1]/preceding::div[3]</value>
-      <webElementGuid>341b6f70-0647-4f69-b65e-ecdcb2fb74c4</webElementGuid>
+      <webElementGuid>28e5c5f2-5ab4-44fc-95b6-793b711b6809</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,7 +135,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/div[2]/div/div/div</value>
-      <webElementGuid>a32abc6d-1e27-470c-ada1-a6a00febfe67</webElementGuid>
+      <webElementGuid>be775192-9019-4c98-989a-9c6d3a92a5b4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -143,6 +143,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[@id = 'b2-l1-17_5-b3-SubMenuHeader' and (text() = 'Monitoring &amp; Review' or . = 'Monitoring &amp; Review')]</value>
-      <webElementGuid>6da31a7e-5b27-41d8-b19e-dc33e47ed7e7</webElementGuid>
+      <webElementGuid>c0cf6eab-b90a-4839-a888-dae8b7b0ab83</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

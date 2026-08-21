@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>620e3959-721b-4098-a956-64531bf613aa</webElementGuid>
+      <webElementGuid>29c24d16-7ac4-45a7-bd52-6e9b4200af06</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +31,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Risk Control Unit Application</value>
-      <webElementGuid>5bea86ee-7005-41f5-ab60-92d8c11cd0ce</webElementGuid>
+      <webElementGuid>5175edd6-96d5-497e-a018-c1ab0e370815</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,15 +39,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b5-Content&quot;)/div[@class=&quot;list list-group OSFillParent&quot;]/div[1]/a[1]/div[1]</value>
-      <webElementGuid>9e49ac26-5b56-4e00-9983-53bfd41e069b</webElementGuid>
+      <webElementGuid>e57896f7-4771-4dfb-8458-1fdf4882ace7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b5-Content']/div/div/a/div</value>
-      <webElementGuid>bf3bdfb1-2ba2-4d08-95bc-71170441ae64</webElementGuid>
+      <webElementGuid>e2a2bbd9-54d9-4e01-a3e2-f23d170f74ef</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Please select an application that you wanted to access'])[1]/following::div[8]</value>
-      <webElementGuid>56a4bb48-d6bf-49eb-bd64-92c8809b0acb</webElementGuid>
+      <webElementGuid>4149c421-626c-443a-a390-65afcccdaf8e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Ops Risk CBU Supervisor'])[1]/following::div[21]</value>
-      <webElementGuid>c4455079-f69f-4b43-a9bf-94293541558d</webElementGuid>
+      <webElementGuid>19013256-14e3-410f-a9dc-3fb811e4d745</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Copyright © Designed &amp; Developed by'])[1]/preceding::div[3]</value>
-      <webElementGuid>5a59a187-d34d-41f7-9c55-fdf2539d72a5</webElementGuid>
+      <webElementGuid>c7288f2c-31b6-4228-9d2a-1e921202238f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//a/div</value>
-      <webElementGuid>871cf85f-4497-46da-95a2-86e1032ac931</webElementGuid>
+      <webElementGuid>aac9a5c4-b6f0-4264-9bab-988ae4f74cad</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +87,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'Risk Control Unit Application' or . = 'Risk Control Unit Application')]</value>
-      <webElementGuid>e2089ad3-ea8b-4cb7-8fcb-55adbcdf9edf</webElementGuid>
+      <webElementGuid>a598929e-d314-46ce-940c-09a7f1369dab</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[3]/div/div/div/div/table/tbody/tr/td[8]/button</value>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[3]/div/div/div/div/table/tbody/tr/td[8]/button</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>7851015f-0e61-4433-9822-c83eaaa44131</webElementGuid>
+      <webElementGuid>b0c52f2f-40cd-4c08-b2a3-9da8d916eba5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn second btn-orange</value>
-      <webElementGuid>dfbf564f-45ee-4156-9211-84777571a02e</webElementGuid>
+      <webElementGuid>3ca01c63-fe00-4738-85be-52e5ec4f44d9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>3e7b9944-690b-42da-b791-634110092cf9</webElementGuid>
+      <webElementGuid>28b31d4a-e504-450f-8b2c-2888fbc4c776</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Edit</value>
-      <webElementGuid>2fd58c05-6808-4bb5-9a7e-12b4ec0285fd</webElementGuid>
+      <webElementGuid>15733275-eafc-43a2-a983-98a1aeb18b65</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b2-Content&quot;)/div[1]/div[1]/table[@class=&quot;table&quot;]/tbody[1]/tr[@class=&quot;table-row&quot;]/td[8]/button[@class=&quot;btn second btn-orange&quot;]</value>
-      <webElementGuid>794c128d-c26b-4e72-942f-5e4564746e39</webElementGuid>
+      <webElementGuid>d2595c1d-3a4d-42cf-b1b2-ddd25205639b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[3]</value>
-      <webElementGuid>994fad7f-9616-4a3e-8a04-ef8ee4e6467e</webElementGuid>
+      <webElementGuid>5174b7ec-1682-49ea-951d-d144b0418d4e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b2-Content']/div/div/table/tbody/tr/td[8]/button</value>
-      <webElementGuid>b6fe06e7-668e-4944-847f-ab8ce9402cfb</webElementGuid>
+      <webElementGuid>12c6291b-75c8-40af-8cc9-9dad61e38614</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Active'])[1]/following::button[1]</value>
-      <webElementGuid>37f0bd83-fda2-4f69-a343-fb18d55f7d16</webElementGuid>
+      <webElementGuid>5b0523ce-72b4-4e50-b23b-6c732f3c6764</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='CBU'])[1]/following::button[1]</value>
-      <webElementGuid>1cb27b3c-b933-4530-a5e6-82ed613d0b40</webElementGuid>
+      <webElementGuid>c943443b-81f7-4104-9c46-0359f2b618fd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Show'])[1]/preceding::button[1]</value>
-      <webElementGuid>914894b4-26b3-48bd-92bf-a75b2e9e1e82</webElementGuid>
+      <webElementGuid>217e3257-1a4b-4fe5-a9b9-861023c21aba</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Entries'])[1]/preceding::button[1]</value>
-      <webElementGuid>dc20409a-f8b9-473f-bf1b-583d1f5a85c0</webElementGuid>
+      <webElementGuid>78e0f14f-df4a-4ba9-b40d-938125604f8e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Edit']/parent::*</value>
-      <webElementGuid>1c542386-0afa-47dd-8e56-212fa93df56e</webElementGuid>
+      <webElementGuid>a2fff119-d511-4bde-abd0-b453f4ab0c56</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[8]/button</value>
-      <webElementGuid>29ae99f3-ecd5-452c-bc41-2e9442dc3b95</webElementGuid>
+      <webElementGuid>1f753528-7564-40f2-84b4-457c0cd0c57d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Edit' or . = 'Edit')]</value>
-      <webElementGuid>66d1063c-0b98-447c-8733-bbcec2264b47</webElementGuid>
+      <webElementGuid>ce02583e-c004-40a8-8a2e-68e2b207f3de</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,12 +6,12 @@
    <elementGuidId>75587118-e45e-406a-b432-2c112b2d868b</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div[2]/div/select</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b1-CaraPembiayaan</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[1]/div/div/div[1]/div[2]/div/select</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>4ae1e60a-0ba0-4356-aac1-93a3365589a7</webElementGuid>
+      <webElementGuid>8f9f6731-7cdb-49ed-b328-c0fc5cc01e1b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>dropdown-display dropdown</value>
-      <webElementGuid>2dc96f91-6794-48fc-9ffb-0c43e9aacb1c</webElementGuid>
+      <webElementGuid>205e46eb-04d7-4b82-a605-280d1092d426</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>e6e5993b-72d4-4890-968b-02a31a6afc9d</webElementGuid>
+      <webElementGuid>55e7dbac-7c3d-4324-ae31-a8016c44a53d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-CaraPembiayaan</value>
-      <webElementGuid>183151a7-0551-4e98-9cb1-34c31c3a90cd</webElementGuid>
+      <webElementGuid>28d39ee8-5493-4dda-a4cb-a28f5bd31359</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Pilih OpsiDokumen Aplikasi Go LivePetty CashUtilitas FasilitasAset Tarikan</value>
-      <webElementGuid>bcbd9712-684d-4f35-8d4a-26bfc5da591f</webElementGuid>
+      <webElementGuid>19ba3de3-1791-4773-8b30-1134b728276e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,15 +63,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-CaraPembiayaan&quot;)</value>
-      <webElementGuid>875115f0-0296-41a8-a5ce-2d22fc29fc72</webElementGuid>
+      <webElementGuid>b267d266-6449-4f0d-b650-0097ea8695a9</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='b3-b1-CaraPembiayaan']</value>
-      <webElementGuid>fe8ac205-341f-49ba-abba-94ad214b2f2f</webElementGuid>
+      <webElementGuid>1d36b63c-2ba1-43af-8b0c-528c3122e0c7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-CaraPembiayaan-container']/select</value>
-      <webElementGuid>15aa088e-5e5d-4b48-8f6b-d59fcfa08c3e</webElementGuid>
+      <webElementGuid>d49076ba-c745-4382-9260-19209fa4c7fd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Sub Pilar :'])[1]/following::select[1]</value>
-      <webElementGuid>d9e93b52-9295-4402-a221-a8491eb50edb</webElementGuid>
+      <webElementGuid>5d503cca-d454-4f7c-8103-90f08fcd1fad</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Ops Risk CBU Supervisor'])[1]/following::select[1]</value>
-      <webElementGuid>c6c83dcf-5b2a-48d7-aaa3-0ee4a015151a</webElementGuid>
+      <webElementGuid>02fe028b-e5fa-4108-9f1b-d00cafc691ce</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Unit Bisnis :'])[1]/preceding::select[1]</value>
-      <webElementGuid>2a69820d-6149-4437-8b65-ddb4133333fb</webElementGuid>
+      <webElementGuid>35e1d32d-36ab-4a37-a56a-dd8843ed4e6f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pencarian Berdasarkan :'])[1]/preceding::select[2]</value>
-      <webElementGuid>bc2bbcb9-d768-4fea-92c6-19df37e02f1e</webElementGuid>
+      <webElementGuid>bd184ad8-a64e-42b8-803e-cab296db8c06</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//select</value>
-      <webElementGuid>c709101a-a43d-4675-b7de-126f06311b79</webElementGuid>
+      <webElementGuid>d19c5416-bbe4-4f27-8b63-55469dbd9acb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//select[@id = 'b3-b1-CaraPembiayaan' and (text() = 'Pilih OpsiDokumen Aplikasi Go LivePetty CashUtilitas FasilitasAset Tarikan' or . = 'Pilih OpsiDokumen Aplikasi Go LivePetty CashUtilitas FasilitasAset Tarikan')]</value>
-      <webElementGuid>49d869aa-f9c4-41de-9416-0652d3f94c17</webElementGuid>
+      <webElementGuid>c9a35c4a-7c9c-471a-8c8c-01fa8dd3d7de</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

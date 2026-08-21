@@ -6,12 +6,12 @@
    <elementGuidId>740274f3-5655-4805-99fd-3a3b24066db5</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[2]/button</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>button.btn.btn-primary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[2]/button</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>2421e2f6-7b19-48c7-85c8-1229ffde9783</webElementGuid>
+      <webElementGuid>f4c7915c-6b70-4072-a077-9dba376cd42c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-primary</value>
-      <webElementGuid>df459cba-f5a3-43eb-a8ee-a67a2dd6586b</webElementGuid>
+      <webElementGuid>dd7cf4c2-763c-4c71-b928-677ea60f40e7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>2655c689-cc42-48a0-ab23-66d83410912c</webElementGuid>
+      <webElementGuid>b446bd5c-6eaf-490f-83e5-7f5d1fc85249</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Tambah Dokumen</value>
-      <webElementGuid>acc35940-a120-4b90-9f5e-9a6e25b4f4b4</webElementGuid>
+      <webElementGuid>34e81523-2d59-4bee-bf93-635379204dc5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;$b3&quot;)/div[@class=&quot;text-align-right margin-top-m margin-bottom-m&quot;]/button[@class=&quot;btn btn-primary&quot;]</value>
-      <webElementGuid>b397da1d-95a8-4ac5-9011-814e02d5619b</webElementGuid>
+      <webElementGuid>38b5b318-27f9-4e19-a9fa-d5544d2d614b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[2]</value>
-      <webElementGuid>ae65c9ca-561c-4070-83d4-8d05d9b68515</webElementGuid>
+      <webElementGuid>8730c8c4-ae6a-42fd-be9e-7719d0251606</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='$b3']/div[2]/button</value>
-      <webElementGuid>a569118e-24f8-4c11-aee1-cb4c61087bcf</webElementGuid>
+      <webElementGuid>d2edd9e9-6428-4494-9d11-c9b7c6df9dff</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cari'])[1]/following::button[1]</value>
-      <webElementGuid>2a60dec2-722c-4e90-b306-f70b155dd266</webElementGuid>
+      <webElementGuid>1dd7d786-532a-48fe-afd5-567581b82871</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pencarian Berdasarkan :'])[1]/following::button[2]</value>
-      <webElementGuid>66692145-52c7-46a6-b345-71210bc2147e</webElementGuid>
+      <webElementGuid>7f477e49-52fd-428a-8011-381f4529336d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Sub Pilar'])[1]/preceding::button[1]</value>
-      <webElementGuid>8bde1de8-137c-43d0-a3d3-0fbd81c35da1</webElementGuid>
+      <webElementGuid>36014c6d-bec1-441f-8968-9e13b3d2f6a8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nama Dokumen'])[2]/preceding::button[1]</value>
-      <webElementGuid>93141e06-9424-4451-81b7-e979b840934f</webElementGuid>
+      <webElementGuid>6a4c02d7-601f-4b61-b9bf-5f8b3620b629</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Tambah Dokumen']/parent::*</value>
-      <webElementGuid>36fa792d-79b6-4281-ab25-69adb524c684</webElementGuid>
+      <webElementGuid>9229f842-c82f-48e2-b6f6-7e5148aa1669</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/button</value>
-      <webElementGuid>85198b97-427e-42a6-9915-a1d5e8e500d9</webElementGuid>
+      <webElementGuid>d10cce43-7eb3-4fe6-abea-8d358cd5dd06</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Tambah Dokumen' or . = 'Tambah Dokumen')]</value>
-      <webElementGuid>e33bbbcb-7716-447d-8029-a8c65937c9ba</webElementGuid>
+      <webElementGuid>558073a7-d9fa-49fc-a5c1-17344b8304c6</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

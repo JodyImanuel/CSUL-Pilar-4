@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>SPV CBU Assign ke Staff</description>
+   <name>SPV-CBU-Assign-Staff</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fd2b1f26-37f1-4247-8df8-94a2b738e7f1</testCaseGuid>
+</TestCaseEntity>

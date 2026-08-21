@@ -6,12 +6,12 @@
    <elementGuidId>ed6f0162-c111-4274-ba30-5389ff3b9468</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[2]/div[2]/div/select</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b1-b1-DropdownCabang</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[2]/div[2]/div/select</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>70cd368d-0f58-4497-83bd-69a3d9c32362</webElementGuid>
+      <webElementGuid>fa8f2032-d492-4cfb-b967-b01601d3ef8c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>dropdown-display dropdown</value>
-      <webElementGuid>01b133e5-895c-40dd-8753-464517002088</webElementGuid>
+      <webElementGuid>94c15ed9-9971-48e5-8a9d-94d88489f832</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>6d953c50-10b3-4da2-8dc0-fa337f4d554e</webElementGuid>
+      <webElementGuid>285a9b42-4b05-4cd8-adfd-390878fe2aa7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-b1-DropdownCabang</value>
-      <webElementGuid>c33c9c40-0ffd-4d7a-9c61-c4d961e15d9f</webElementGuid>
+      <webElementGuid>54a19ec9-ce0a-46e7-ab29-475c07fe4da0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Pilih OpsiSEMARANGSURABAYAJAKARTA GROUPJAKARTA 1JAKARTA 2JAKARTA 3PEKANBARUPALEMBANGJAMBIBALIKPAPANSAMARINDABANJARMASINPONTIANAKMAKASARMANADOJAKARTA 1 SYARIAH</value>
-      <webElementGuid>16ceaa6c-6111-4a69-a9eb-abe250474681</webElementGuid>
+      <webElementGuid>ba69918f-760d-4dc0-8b98-9d73d13b6a2d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,15 +63,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-b1-DropdownCabang&quot;)</value>
-      <webElementGuid>d72e8044-141b-49e3-9036-09b63f7ed307</webElementGuid>
+      <webElementGuid>409d7ee9-35b4-47da-9fa9-e551b894770a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='b3-b1-b1-DropdownCabang']</value>
-      <webElementGuid>5efd809c-142f-488e-8e8e-440bee8b1278</webElementGuid>
+      <webElementGuid>9280cf3b-9754-4dbb-ba55-0f24f3a031bc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-b1-DropdownCabang-container']/select</value>
-      <webElementGuid>482ee6c1-83d8-4b15-acdc-b0ef655f463d</webElementGuid>
+      <webElementGuid>72af45ec-47e9-4872-9bff-dfe2b3672970</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cabang :'])[1]/following::select[1]</value>
-      <webElementGuid>f031f89d-2164-47b4-87ce-738417905dde</webElementGuid>
+      <webElementGuid>ca717791-be39-47b8-b82d-3ae0b72dd970</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='ー'])[1]/following::select[1]</value>
-      <webElementGuid>161c35b4-26f3-4653-b40d-b68664bbf703</webElementGuid>
+      <webElementGuid>eea68498-9b16-4079-98d4-ca7010452be4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='This field is required.'])[1]/preceding::select[1]</value>
-      <webElementGuid>95eb93e1-4327-4685-8d88-752b9410ecfd</webElementGuid>
+      <webElementGuid>1a6ee0ce-53c8-4795-8ecc-7eb3b413a937</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Status :'])[1]/preceding::select[1]</value>
-      <webElementGuid>18853347-f489-41b5-bc25-8451cafee8df</webElementGuid>
+      <webElementGuid>c8b2fb48-6d32-4222-9a9c-f91e5d57b5e0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//select</value>
-      <webElementGuid>b859821f-4bc1-4854-9ae6-68a7e5a28997</webElementGuid>
+      <webElementGuid>d259b4ff-a1ed-4c49-800a-0ae94b1382de</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//select[@id = 'b3-b1-b1-DropdownCabang' and (text() = 'Pilih OpsiSEMARANGSURABAYAJAKARTA GROUPJAKARTA 1JAKARTA 2JAKARTA 3PEKANBARUPALEMBANGJAMBIBALIKPAPANSAMARINDABANJARMASINPONTIANAKMAKASARMANADOJAKARTA 1 SYARIAH' or . = 'Pilih OpsiSEMARANGSURABAYAJAKARTA GROUPJAKARTA 1JAKARTA 2JAKARTA 3PEKANBARUPALEMBANGJAMBIBALIKPAPANSAMARINDABANJARMASINPONTIANAKMAKASARMANADOJAKARTA 1 SYARIAH')]</value>
-      <webElementGuid>dddb02d0-93d0-427e-8971-d2f3ccd54557</webElementGuid>
+      <webElementGuid>6367674d-b9c4-4117-9cbf-c84f82f6245d</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

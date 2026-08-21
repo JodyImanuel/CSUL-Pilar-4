@@ -25,38 +25,41 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Ase
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Tambah Dokumen'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422'), 
-    '0', true)
+WebUI.selectOptionByValue(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/select_Pilih SubPilar'), 
+    '4', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryPetty Cash Reimburs_65255d'), 
+WebUI.selectOptionByValue(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/select_Tipe Dokumen'), 
     '0', true)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Select a categoryCorporate Business _29aeb4'), 
+WebUI.selectOptionByValue(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/select_Unit Bisnis'), 
     '0', true)
 
-WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Nama Dokumen_b3-b6-NamaDokumen'), 
-    'CBU Aset Tarikan Test')
+WebUI.setText(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/input_Order No'), 
+    '001')
 
-WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan'))
+WebUI.setText(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/input_Nama Dokumen'), 
+    'Aset Tarikan Test (CBU)')
+
+WebUI.click(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/button_Simpan_PopUp'))
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/div_Apakah anda yakin akan menambahkan Doku_6c0405'), 
     5)
 
-WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Ya'))
+WebUI.click(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/button_Ya_PopUpSuccess'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1'), 
+WebUI.selectOptionByValue(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/select_SubPilar_Header'), 
+    '4', true)
+
+WebUI.selectOptionByValue(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/select_Unit Bisnis_Header'), 
     '0', true)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca'), 
+WebUI.selectOptionByValue(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/select_Pencarian Berdasarkan'), 
     '0', true)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiNama DokumenTipe DokumenSu_11810e'), 
-    '0', true)
-
-WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue'), 
-    'CBU Aset Tarikan Test')
+WebUI.setText(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/input_Pencarian Berdasarkan'), 
+    'Aset Tarikan Test (CBU)')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari'))
 
@@ -78,7 +81,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '14', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'), 
-    '0', true)
+    '5', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Cari'))
 
@@ -98,7 +101,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Ase
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/a_Master Dokumen'))
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiDokumen Aplikasi Go LivePe_fed422_1'), 
-    '0', true)
+    '4', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/select_Pilih OpsiCorporate Business UnitRet_46a7ca'), 
     '0', true)
@@ -107,13 +110,13 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '0', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/input_Pencarian Berdasarkan_b3-b1-SearchValue'), 
-    'CBU Aset Tarikan Test')
+    'Aset Tarikan Test (CBU)')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Cari'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Edit'))
 
-WebUI.click(findTestObject('Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_Dashboard/Page_MasterDocument/input_Is Active_b3-b8-Switch2'))
+WebUI.click(findTestObject('Sprint-4/UAT/Master/Master-Dokumen/Aset Tarikan/CBU/Page_MasterDocument/input_Is Active_SwitchOff'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Petty-Cash/CBU/Page_MasterDocument/button_Simpan'))
 
@@ -140,7 +143,7 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Mast
     '14', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'), 
-    '0', true)
+    '5', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/Master/Master-Dokumen/Aset-Tarikan/CBU/Page_MonitoringReviewAT/button_Cari'))
 

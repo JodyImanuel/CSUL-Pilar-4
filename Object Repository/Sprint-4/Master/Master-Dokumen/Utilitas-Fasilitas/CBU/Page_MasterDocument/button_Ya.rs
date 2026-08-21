@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>041f0008-3a78-4c89-8aa4-f54e0439705c</webElementGuid>
+      <webElementGuid>36695c0f-ceaf-4448-967c-5bf6c3de67eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn second btn-primary</value>
-      <webElementGuid>e13089cb-838f-4b72-b47a-bad017494b16</webElementGuid>
+      <webElementGuid>f2865459-9614-4234-91ea-a6df0104d52d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>9129ea62-ce04-4f8b-b18e-629217c8cbf1</webElementGuid>
+      <webElementGuid>5d1e1bcf-6f0e-4194-bed7-e680ca4804c4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Ya</value>
-      <webElementGuid>f733523f-2d54-4988-896f-02674d80bda7</webElementGuid>
+      <webElementGuid>dddae8ff-a5a9-49cc-9671-170c024493f7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b6-b9-Button&quot;)/button[@class=&quot;btn second btn-primary&quot;]</value>
-      <webElementGuid>eea66ad8-e19b-4142-b768-6e9c224ea4e5</webElementGuid>
+      <webElementGuid>f93e00dd-2a82-486b-a2ed-4a83bed38df7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[7]</value>
-      <webElementGuid>450020fb-cb58-4ac5-ba28-acadbb2308b9</webElementGuid>
+      <webElementGuid>21a54226-695b-450b-a264-bbd619c3197e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b6-b9-Button']/button</value>
-      <webElementGuid>d4b99d7d-22dd-4d91-b190-f9b547cae4e3</webElementGuid>
+      <webElementGuid>07a17eed-d19c-43a3-9b08-d9849f6ee5da</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[2]/following::button[1]</value>
-      <webElementGuid>42616ab5-4f3c-4b69-9303-a0b35444f1df</webElementGuid>
+      <webElementGuid>980780b3-ac20-4cde-bc2d-fbb61bf373da</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Apakah anda yakin akan menambahkan Dokumen?'])[1]/following::button[2]</value>
-      <webElementGuid>b98053b4-db26-4898-8d6f-e7923f898f05</webElementGuid>
+      <webElementGuid>24a24487-a266-4afe-b281-807354e3d967</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Ya']/parent::*</value>
-      <webElementGuid>cb1dc640-f8e7-49d4-b24e-56c80d24316a</webElementGuid>
+      <webElementGuid>d006b3a9-5be3-4e6e-911b-589f77236133</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[4]/div/div/div/button</value>
-      <webElementGuid>5e19b84b-70aa-4fc1-a725-18df5d8f5d02</webElementGuid>
+      <webElementGuid>26e51e8d-7f67-4758-8d5b-935653e218e1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,6 +111,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Ya' or . = 'Ya')]</value>
-      <webElementGuid>82b9367b-e1a6-406d-b789-a43459c3cebb</webElementGuid>
+      <webElementGuid>19432e54-dfba-43d7-966d-f282eaaff8d6</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

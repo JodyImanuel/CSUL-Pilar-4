@@ -28,9 +28,12 @@ WebUI.setText(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/i
 WebUI.setEncryptedText(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'), 
     'DKZg8gTnVzw=')
 
-WebUI.delay(15)
+WebUI.delay(25)
 
 WebUI.click(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/button_Login'))
+
+WebUI.waitForElementVisible(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application'), 
+    15)
 
 WebUI.doubleClick(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_ApplicationsCatalog/div_Risk Control Unit Application'))
 

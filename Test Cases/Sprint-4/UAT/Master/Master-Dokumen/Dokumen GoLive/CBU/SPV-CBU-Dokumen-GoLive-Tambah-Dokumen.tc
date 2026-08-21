@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SPV-CBU-Dokumen-GoLive-Tambah-Dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1f80e545-485b-440b-9728-2846adc8ba56</testCaseGuid>
+</TestCaseEntity>

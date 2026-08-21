@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[3]/div[2]/div[1]/span/input</value>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[1]/div/div/div[3]/div[2]/div[1]/span/input</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>163aaeb7-3a3d-4ea8-b5eb-77a53c05a0fc</webElementGuid>
+      <webElementGuid>52731fc9-aa9b-4ac1-9c91-a43beacd474b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control OSFillParent</value>
-      <webElementGuid>554b7ef9-87c6-4d2f-bcbc-611b4d4618a9</webElementGuid>
+      <webElementGuid>d2050e4b-f757-4a1a-a6ec-3c77624da845</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>search</value>
-      <webElementGuid>8d96c593-3dc2-4b9d-8b48-c4c642e40767</webElementGuid>
+      <webElementGuid>667f18ee-306c-41ac-9005-b1a2d8fb6a11</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>aria-required</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>a7a98cdc-653a-4fb3-8a52-0abc19de8393</webElementGuid>
+      <webElementGuid>40a369f2-d3ed-49d9-a7c0-8106f5d28f65</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>50</value>
-      <webElementGuid>7348da83-1316-4492-846f-1120c9e166c3</webElementGuid>
+      <webElementGuid>e466acd1-e950-4d83-a61f-26c60b834628</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>value</name>
       <type>Main</type>
       <value>A</value>
-      <webElementGuid>6fd020c1-034f-412d-acf8-0e0f12fbbf66</webElementGuid>
+      <webElementGuid>f1408784-095b-4937-afad-fb9c60a53d52</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -71,7 +71,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-SearchValue</value>
-      <webElementGuid>8d494e6a-0fc8-4971-b0aa-ede42c415e01</webElementGuid>
+      <webElementGuid>87f1f44a-c516-4091-85e4-a17d76056761</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,15 +79,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-SearchValue&quot;)</value>
-      <webElementGuid>b0cf839d-0d2a-4b8b-a0fc-3bd383a85c28</webElementGuid>
+      <webElementGuid>c86841b7-08ff-4446-9dcb-9cad6956ed65</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='b3-b1-SearchValue']</value>
-      <webElementGuid>9ef5b3af-5f19-4052-9e04-f99098137aad</webElementGuid>
+      <webElementGuid>62929ddc-df5f-42b3-b5c6-1477947f0a9c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-$b1']/div/div[3]/div[2]/div/span/input</value>
-      <webElementGuid>24a3ee03-bf21-499a-adbc-7289f3a1c2a9</webElementGuid>
+      <webElementGuid>76f722d6-f83e-4f98-89a1-77f221ff3199</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/span/input</value>
-      <webElementGuid>96d0e738-9ee6-4def-a1ee-bb7579f2c878</webElementGuid>
+      <webElementGuid>e9e9db24-9f85-4efe-a076-f92e6af97c65</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,6 +111,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'search' and @id = 'b3-b1-SearchValue']</value>
-      <webElementGuid>eb4d2a96-89ef-4df5-b0bd-fdb3cb7f1d62</webElementGuid>
+      <webElementGuid>791c7d26-0235-41f9-9579-4488e6081d8e</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

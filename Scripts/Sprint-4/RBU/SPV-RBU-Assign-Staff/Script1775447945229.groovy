@@ -31,7 +31,7 @@ WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staf
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/input__b3-b1-b1-EndDate'), 
     '31-01-2026')
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e'), 
+WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih Status'), 
     '0', true)
 
 WebUI.selectOptionByValue(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_cabang'), '24', 

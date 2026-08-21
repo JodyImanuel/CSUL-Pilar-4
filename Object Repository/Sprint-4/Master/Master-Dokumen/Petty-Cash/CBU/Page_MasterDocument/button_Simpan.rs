@@ -6,12 +6,12 @@
    <elementGuidId>bd39c2a8-01e5-4293-a494-7161d0cab8ea</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[2]/button[2]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>button.btn.btn-limegreen.ThemeGrid_MarginGutter</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[2]/div/div/div/div/div/div[1]/div[2]/div/div[2]/button[2]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>67cb40ce-fd1d-4af0-975d-c48008b67656</webElementGuid>
+      <webElementGuid>30253cc3-50e7-416f-ab3e-cff8683a5f24</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-limegreen ThemeGrid_MarginGutter</value>
-      <webElementGuid>e46b7d86-d69d-42d4-9ed4-1884db998ca3</webElementGuid>
+      <webElementGuid>e61c2aeb-6459-41c2-9398-035444e6cc54</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>9b336597-16e9-4302-bb76-67424e709f61</webElementGuid>
+      <webElementGuid>4b5638d0-294e-4398-82ce-8e4539f0a9ed</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Simpan</value>
-      <webElementGuid>c91f1595-efe6-46ec-aebc-340c549f2505</webElementGuid>
+      <webElementGuid>7c17ba1f-886d-497e-b958-c8c0e1f8c4a0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b5-b1-Content&quot;)/div[1]/div[@class=&quot;text-align-right&quot;]/button[@class=&quot;btn btn-limegreen ThemeGrid_MarginGutter&quot;]</value>
-      <webElementGuid>098a85dc-525d-493d-ac10-b5f0a5e5efb3</webElementGuid>
+      <webElementGuid>56b79485-6261-4276-ad21-16d746f902d2</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[5]</value>
-      <webElementGuid>8349e666-b44e-4cab-9ae8-7804f843639e</webElementGuid>
+      <webElementGuid>6261f1dc-bfb2-44af-a319-b027785946b0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b5-b1-Content']/div/div[2]/button[2]</value>
-      <webElementGuid>27a09e33-c470-467a-b190-1cfa075f4bdf</webElementGuid>
+      <webElementGuid>f61283c2-8b60-48bf-83fd-e1d30534a341</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[1]/following::button[1]</value>
-      <webElementGuid>cffdc73d-d472-498f-9b94-8afa5ed9014a</webElementGuid>
+      <webElementGuid>b3d7ed2e-8523-42fd-b13a-391a6c455d4a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Sub Pilar'])[2]/following::button[2]</value>
-      <webElementGuid>8ab7617b-8471-427a-94c8-04d0cb40d485</webElementGuid>
+      <webElementGuid>cd1f9624-06f5-4dc5-a106-dd9c89c3aac8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Simpan']/parent::*</value>
-      <webElementGuid>89332d3b-b432-4233-82e5-d67417899735</webElementGuid>
+      <webElementGuid>906bbead-8ce0-4cb6-ad45-3cebdd2906c3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//button[2]</value>
-      <webElementGuid>60732263-7e3e-493a-bc9e-845e6db645c1</webElementGuid>
+      <webElementGuid>7c913126-f5f8-4c1a-8722-be5e12f7e9b1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,6 +111,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Simpan' or . = 'Simpan')]</value>
-      <webElementGuid>855515d9-5993-45df-b81a-1fb9c5340c3c</webElementGuid>
+      <webElementGuid>048d31ff-e20a-4afd-9865-0e4446c10920</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

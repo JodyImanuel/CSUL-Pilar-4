@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>2d1700e8-66fa-4b08-b18a-b3b36d4a5d4a</webElementGuid>
+      <webElementGuid>26a5fae1-f8fa-41c4-9de3-1b2eadc0f0db</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>switch</value>
-      <webElementGuid>702fd4c5-f8e9-4d60-8833-0e2e5ea57cc4</webElementGuid>
+      <webElementGuid>ee2bd415-141e-4b4e-a901-37062ead3129</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>checkbox</value>
-      <webElementGuid>549f4560-cb9b-45be-8f70-2dee260cb164</webElementGuid>
+      <webElementGuid>415e9139-a1a7-40dc-9f15-160d64755f3d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b7-Switch2</value>
-      <webElementGuid>e9b7a6ec-86fa-4b8c-9acd-3abd39b1761b</webElementGuid>
+      <webElementGuid>0185f65d-e4d9-4ec2-a026-7bd4a88dc585</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b7-Switch2&quot;)</value>
-      <webElementGuid>f9530872-edfe-46b1-9010-f0ae9c912e0f</webElementGuid>
+      <webElementGuid>77c03798-a7ed-4dfa-9744-4fe6b72125e9</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='b3-b7-Switch2']</value>
-      <webElementGuid>508b5f41-2157-474f-8e09-2433fe4bba13</webElementGuid>
+      <webElementGuid>8a6be3b9-a18c-4023-8460-957bf98b4829</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b7-b4-Column2']/div[2]/span/input</value>
-      <webElementGuid>ff2b6a32-b47b-4580-abd4-659d13522248</webElementGuid>
+      <webElementGuid>dca8025f-3bc1-48eb-bb9d-2156e56eb697</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div[2]/span/input</value>
-      <webElementGuid>5c391e31-a051-4524-97b4-70c9f6d831b1</webElementGuid>
+      <webElementGuid>c3aed71f-08b5-4934-9513-aaf713b9dd96</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +87,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'checkbox' and @id = 'b3-b7-Switch2']</value>
-      <webElementGuid>4790e3a7-61cb-4c11-ad5a-e02bfebe9053</webElementGuid>
+      <webElementGuid>8c0e37c9-75aa-464f-b1ac-062d3c535f8f</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,12 +6,12 @@
    <elementGuidId>20d56d2a-edae-4d20-8301-62b35d84131e</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[3]/div[2]/div/select</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b1-b1-DropdownStatus</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[3]/div[2]/div/select</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>4bfea8d0-0aee-438d-88c0-0203f4508d69</webElementGuid>
+      <webElementGuid>4e50b8ea-15e7-4eb7-bc60-91fc3cf84751</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>dropdown-display dropdown</value>
-      <webElementGuid>1afe5b23-f9d5-4ece-a903-3d5df6e4dc3b</webElementGuid>
+      <webElementGuid>b8d45af2-932c-47b8-a2e7-0bdc181942be</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>7559ff5b-553c-4a5a-890d-650609119ea5</webElementGuid>
+      <webElementGuid>36f5e0dc-9f44-45d6-b139-815ab67c5f6f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-b1-DropdownStatus</value>
-      <webElementGuid>b22a1486-6030-47e1-9add-137fc61022f7</webElementGuid>
+      <webElementGuid>2901a172-1869-40ca-9dc2-7154e763e38a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Pilih OpsiBaruPenugasanDalam ProsesMenunggu PersetujuanDisetujuiDikembalikanTidak Selesai</value>
-      <webElementGuid>220dfc51-d8de-4e49-85d3-2b2531213406</webElementGuid>
+      <webElementGuid>622a046a-55f1-4dd1-a5b6-5a70a7600f4b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,15 +63,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-b1-DropdownStatus&quot;)</value>
-      <webElementGuid>89a4da2a-5c7a-447a-b730-904dea6234b2</webElementGuid>
+      <webElementGuid>7d9fef3f-91f8-40aa-b0b4-48ed713a424b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='b3-b1-b1-DropdownStatus']</value>
-      <webElementGuid>ae521b09-3cb9-43f0-85df-cc684e2420f9</webElementGuid>
+      <webElementGuid>061a02a9-8615-40ff-94a3-b816a13f1e3b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-b1-DropdownStatus-container']/select</value>
-      <webElementGuid>c5f658b4-fc56-4dab-89c6-1a898ea814eb</webElementGuid>
+      <webElementGuid>8b7fe5bb-ed69-4103-9798-0119ea050f92</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Status :'])[1]/following::select[1]</value>
-      <webElementGuid>da1e781c-c158-483d-9ab4-92a652df667c</webElementGuid>
+      <webElementGuid>ebe530fb-c89f-4eca-94fd-12f3803275de</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cabang :'])[1]/following::select[2]</value>
-      <webElementGuid>42eb7464-817f-4f88-ad7a-d9f0dd9dc400</webElementGuid>
+      <webElementGuid>60725c4f-8f12-48f4-81da-e4ad4acbc5af</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cara Pembiayaan :'])[1]/preceding::select[1]</value>
-      <webElementGuid>be246cb6-3296-43dc-b979-6bcd9639ec51</webElementGuid>
+      <webElementGuid>ef67c20d-dbd5-4d2e-ba5c-9b5ab330b27e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Status Asset :'])[1]/preceding::select[2]</value>
-      <webElementGuid>6f3934d6-7cf6-4255-9c31-8f99706bd2ab</webElementGuid>
+      <webElementGuid>114230d1-93f6-4cf7-a464-7dc879a19fad</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div[2]/div/select</value>
-      <webElementGuid>77c51f48-c9d1-4a9b-991c-9fc2631a0de0</webElementGuid>
+      <webElementGuid>08d8f242-e96b-4c7a-b4e0-6ca6fe2bf3f1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//select[@id = 'b3-b1-b1-DropdownStatus' and (text() = 'Pilih OpsiBaruPenugasanDalam ProsesMenunggu PersetujuanDisetujuiDikembalikanTidak Selesai' or . = 'Pilih OpsiBaruPenugasanDalam ProsesMenunggu PersetujuanDisetujuiDikembalikanTidak Selesai')]</value>
-      <webElementGuid>30bede52-3b1b-49a1-b974-4b8c9078fc59</webElementGuid>
+      <webElementGuid>84bf0d81-0e5d-4527-a617-0b4fb2d98d12</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

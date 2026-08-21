@@ -6,12 +6,12 @@
    <elementGuidId>f7fa8168-8e8d-40c9-b663-76092f189b24</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//input[@id='b3-b1-b1-StartDate']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#b3-b1-b1-StartDate</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[1]/div/div/div[1]/div[2]/span[1]/input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>dacc0729-2e4a-4e63-8155-5ef5568e90a2</webElementGuid>
+      <webElementGuid>a2266d87-8c7b-483f-bbb4-962dd93762ef</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>bbcede92-3ef2-49c6-b928-a4a380991455</webElementGuid>
+      <webElementGuid>4187829b-9d09-4e11-a96e-9d3f145b6cb7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>date</value>
-      <webElementGuid>f282cd91-ea72-46c0-ad9e-36ef072eba46</webElementGuid>
+      <webElementGuid>9ec65f0d-b95d-47dc-92b6-7d37cfbb5156</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>aria-required</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>dc13f6e3-fea9-4da0-a10e-eb4b9d19478f</webElementGuid>
+      <webElementGuid>6180d97c-9bb8-48ec-aab5-4b5bf8a398ca</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>max</name>
       <type>Main</type>
       <value>2026-03-17</value>
-      <webElementGuid>0d70b41a-c4cf-4b20-b099-b5bc17f21b64</webElementGuid>
+      <webElementGuid>72077347-acbc-41ae-99de-bdd1d7d2ee91</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-b1-StartDate</value>
-      <webElementGuid>d3f06b15-42b0-4187-8fe2-b37911b8fa85</webElementGuid>
+      <webElementGuid>ec1fae22-5137-4f6c-b3d4-dace1a50f22d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,15 +71,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-b1-StartDate&quot;)</value>
-      <webElementGuid>7f880f42-e0b0-40a1-be7c-6d4a8f74306e</webElementGuid>
+      <webElementGuid>221e10be-1712-4e09-99e7-317b1d465dd5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='b3-b1-b1-StartDate']</value>
-      <webElementGuid>bdde3014-5e13-4375-aa5f-62231e94ddbf</webElementGuid>
+      <webElementGuid>25175898-3f92-48fa-9003-82aed2a68715</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-$b1']/div/div/div[2]/span/input</value>
-      <webElementGuid>2f8bb7b3-4fb3-46f4-a8ea-c2f2330e855a</webElementGuid>
+      <webElementGuid>b2b59788-5011-4535-9010-4625773f6688</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/div/div/div/div/div/div/div/div[2]/span/input</value>
-      <webElementGuid>e9855319-8bb4-41ea-9ad6-c6a10daa1491</webElementGuid>
+      <webElementGuid>af49039a-3b40-47ef-97dd-0e8df397729b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +103,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'date' and @id = 'b3-b1-b1-StartDate']</value>
-      <webElementGuid>9da4edcb-274e-4eec-8c19-a4e5555b25f0</webElementGuid>
+      <webElementGuid>b1cfeffc-5f61-4bee-92d2-eaf5b125d329</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

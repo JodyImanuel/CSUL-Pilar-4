@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[1]/div[2]/div/select</value>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[1]/div/div/div[1]/div[2]/div/select</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>4ae1e60a-0ba0-4356-aac1-93a3365589a7</webElementGuid>
+      <webElementGuid>78997a04-1c2e-4382-8734-086dfb480f3d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>dropdown-display dropdown</value>
-      <webElementGuid>2dc96f91-6794-48fc-9ffb-0c43e9aacb1c</webElementGuid>
+      <webElementGuid>c3662772-b7c2-420e-9741-a639d11ad717</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>e6e5993b-72d4-4890-968b-02a31a6afc9d</webElementGuid>
+      <webElementGuid>b6437e3d-4db5-4659-bde8-fa0d1858906d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-CaraPembiayaan</value>
-      <webElementGuid>183151a7-0551-4e98-9cb1-34c31c3a90cd</webElementGuid>
+      <webElementGuid>58420822-8a29-43e0-87ee-3eac70d89414</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Pilih OpsiDokumen Aplikasi Go LivePetty CashUtilitas FasilitasAset Tarikan</value>
-      <webElementGuid>bcbd9712-684d-4f35-8d4a-26bfc5da591f</webElementGuid>
+      <webElementGuid>caffb181-36ba-45f1-8469-19c8e39e3920</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,15 +63,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-CaraPembiayaan&quot;)</value>
-      <webElementGuid>875115f0-0296-41a8-a5ce-2d22fc29fc72</webElementGuid>
+      <webElementGuid>3e2ec92d-ec46-4b1a-9089-809b55277e7b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='b3-b1-CaraPembiayaan']</value>
-      <webElementGuid>fe8ac205-341f-49ba-abba-94ad214b2f2f</webElementGuid>
+      <webElementGuid>93e4fbb0-c01b-46f1-adcb-d551599f4a9b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-CaraPembiayaan-container']/select</value>
-      <webElementGuid>15aa088e-5e5d-4b48-8f6b-d59fcfa08c3e</webElementGuid>
+      <webElementGuid>836b25f4-26b1-462a-8d26-451e2d4d83ca</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Sub Pilar :'])[1]/following::select[1]</value>
-      <webElementGuid>d9e93b52-9295-4402-a221-a8491eb50edb</webElementGuid>
+      <webElementGuid>20aa23c1-f6a8-4fb3-bf70-3783b1074822</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Ops Risk CBU Supervisor'])[1]/following::select[1]</value>
-      <webElementGuid>c6c83dcf-5b2a-48d7-aaa3-0ee4a015151a</webElementGuid>
+      <webElementGuid>e17c3ccf-a4c5-41c7-8cd4-831f137eef0e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Unit Bisnis :'])[1]/preceding::select[1]</value>
-      <webElementGuid>2a69820d-6149-4437-8b65-ddb4133333fb</webElementGuid>
+      <webElementGuid>2e7094a1-0732-4868-96a2-6c2fe7f49c1d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pencarian Berdasarkan :'])[1]/preceding::select[2]</value>
-      <webElementGuid>bc2bbcb9-d768-4fea-92c6-19df37e02f1e</webElementGuid>
+      <webElementGuid>dded8de5-644b-4d9b-9f21-1a1f335cc013</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//select</value>
-      <webElementGuid>c709101a-a43d-4675-b7de-126f06311b79</webElementGuid>
+      <webElementGuid>0e7441d7-6654-4df5-881a-9cee38a1ca7b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//select[@id = 'b3-b1-CaraPembiayaan' and (text() = 'Pilih OpsiDokumen Aplikasi Go LivePetty CashUtilitas FasilitasAset Tarikan' or . = 'Pilih OpsiDokumen Aplikasi Go LivePetty CashUtilitas FasilitasAset Tarikan')]</value>
-      <webElementGuid>49d869aa-f9c4-41de-9416-0652d3f94c17</webElementGuid>
+      <webElementGuid>06478421-46fd-43d9-9290-28916fa851f7</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

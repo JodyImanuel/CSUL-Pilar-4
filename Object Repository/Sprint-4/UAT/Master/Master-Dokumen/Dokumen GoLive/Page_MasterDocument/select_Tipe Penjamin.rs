@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>select_Pilih Opsi.RendahSedangTinggi</name>
+   <name>select_Tipe Penjamin</name>
    <tag></tag>
-   <elementGuidId>728763bc-5300-4d6b-a920-e861f6906b37</elementGuidId>
+   <elementGuidId>0bc143ff-3662-450f-a2c3-b2cc2d3e8fa0</elementGuidId>
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div[2]/div/div[4]/div/aside/div[2]/div/form/div[2]/div/select</value>
+         <value>/html/body/div[2]/div/div/div/div/div/div/div[2]/div/form/div[4]/div/div/div[1]/div/select</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>#b3-b1-b2-b5-KategoriTemuan</value>
+         <value>#b3-b1-b4-TipePenjamin</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>571a5a2e-6e7e-42c8-aa66-e94af48f479c</webElementGuid>
+      <webElementGuid>8b76cf45-f875-4456-966c-b0772bd27cc3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>dropdown-display dropdown</value>
-      <webElementGuid>2e4139be-d0d2-47d9-a624-71ab8b491f79</webElementGuid>
+      <webElementGuid>a20cb2d8-acd7-4db7-8c72-59aa5a50883d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,102 +39,94 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>2fdedb2f-73ab-428c-b4d3-ffa32aaa1702</webElementGuid>
+      <webElementGuid>d631a70e-0b8c-4394-bf4f-3df10f5ee096</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>id</name>
       <type>Main</type>
-      <value>b3-b1-b2-b5-KategoriTemuan</value>
-      <webElementGuid>0f32baf1-6483-4587-9066-e7b70dcebde6</webElementGuid>
-   </webElementProperties>
-   <webElementProperties>
-      <isSelected>false</isSelected>
-      <matchCondition>equals</matchCondition>
-      <name>tabindex</name>
-      <type>Main</type>
-      <value>0</value>
-      <webElementGuid>e4e01827-9dc9-4285-99fc-75d8804f061f</webElementGuid>
+      <value>b3-b1-b4-TipePenjamin</value>
+      <webElementGuid>df93d4c8-5a1c-4561-b0df-ff78c50369b4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Pilih Opsi...RendahSedangTinggi</value>
-      <webElementGuid>c0d59fd8-4730-4ce4-8f22-35b5ff065b02</webElementGuid>
+      <value>Select a categoryBADAN USAHAPERORANGAN</value>
+      <webElementGuid>09ee98fd-f1b7-4104-8bb3-5907767e6701</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>id(&quot;b3-b1-b2-b5-KategoriTemuan&quot;)</value>
-      <webElementGuid>19f0039f-7392-4da5-9a4f-3bd68877f4be</webElementGuid>
+      <value>id(&quot;b3-b1-b4-TipePenjamin&quot;)</value>
+      <webElementGuid>fe85fcea-5d1c-4e70-9c5e-fc0f0a501b2f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//select[@id='b3-b1-b2-b5-KategoriTemuan']</value>
-      <webElementGuid>1621ecae-c5bd-4174-bba3-a8565f3944e3</webElementGuid>
+      <value>//select[@id='b3-b1-b4-TipePenjamin']</value>
+      <webElementGuid>22a174c2-3f91-44da-8d4c-d5ce04e2cb4f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
-      <value>//div[@id='b3-b1-b2-b5-KategoriTemuan-container']/select</value>
-      <webElementGuid>432582f7-c7fa-4ae6-9f35-48d232725ba6</webElementGuid>
+      <value>//div[@id='b3-b1-b4-TipePenjamin-container']/select</value>
+      <webElementGuid>8eab43a4-6075-4c33-8ea4-05b144ab9df8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kategori Temuan'])[2]/following::select[1]</value>
-      <webElementGuid>0728306c-7d3a-4073-96a5-b4ff8f89774b</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipe Penjamin'])[1]/following::select[1]</value>
+      <webElementGuid>51b1e221-472f-4e27-b51a-b2cd603c56c4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kesesuaian'])[2]/following::select[2]</value>
-      <webElementGuid>91062fae-57f6-4b78-91d3-39c9af04704b</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unit Bisnis'])[1]/following::select[2]</value>
+      <webElementGuid>69e4fad6-b397-4b34-9898-a1e512806285</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Catatan'])[1]/preceding::select[1]</value>
-      <webElementGuid>af63aa4c-44b8-498e-9bd9-46c30f3ff43d</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Order No'])[1]/preceding::select[1]</value>
+      <webElementGuid>5015d019-45ce-4454-a9d2-d5355db793c7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dokumen'])[2]/preceding::select[1]</value>
-      <webElementGuid>8fc4d100-c12a-4f5f-91bd-098f05829728</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cara Pembiayaan'])[1]/preceding::select[1]</value>
+      <webElementGuid>d8e919de-bd6c-4cfc-b3a4-4e0227222a75</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:position</name>
       <type>Main</type>
-      <value>//div[2]/div/select</value>
-      <webElementGuid>b2aa7aa5-90c8-48b7-8f05-345bf5826465</webElementGuid>
+      <value>//div[4]/div/div/div/div/select</value>
+      <webElementGuid>ee5e6970-ce58-4eca-969b-5b75c9f66c1f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:customAttributes</name>
       <type>Main</type>
-      <value>//select[@id = 'b3-b1-b2-b5-KategoriTemuan' and (text() = 'Pilih Opsi...RendahSedangTinggi' or . = 'Pilih Opsi...RendahSedangTinggi')]</value>
-      <webElementGuid>5a6c322f-7173-4208-8f12-c7a676c99f3a</webElementGuid>
+      <value>//select[@id = 'b3-b1-b4-TipePenjamin' and (text() = 'Select a categoryBADAN USAHAPERORANGAN' or . = 'Select a categoryBADAN USAHAPERORANGAN')]</value>
+      <webElementGuid>134d0661-62bd-4a67-824d-10f710ea4efc</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

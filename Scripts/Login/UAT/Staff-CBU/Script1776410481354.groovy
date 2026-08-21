@@ -23,7 +23,7 @@ WebUI.navigateToUrl('https://sakti-test.csulfinance.com/CSULFoundation_Login/Log
 
 WebUI.maximizeWindow()
 
-WebUI.setText(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'), 'iqbal.putra')
+WebUI.setText(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/input_Username_Input_UsernameVal'), 'giandi.gilrandy')
 
 WebUI.setEncryptedText(findTestObject('Object Repository/Login/SPV-CBU-Login/Page_Login/input_Password_Input_PasswordVal'), 
     'DKZg8gTnVzw=')

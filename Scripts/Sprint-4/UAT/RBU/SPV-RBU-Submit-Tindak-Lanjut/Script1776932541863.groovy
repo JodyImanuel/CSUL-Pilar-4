@@ -25,11 +25,17 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Pa
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_Dashboard/a_Mobile Collection'))
 
+WebUI.setText(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/Page_TindakLanjutMC/input_StartDate'), 
+    '23-07-2026')
+
+WebUI.setText(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/Page_TindakLanjutMC/input__EndDate'), 
+    '23-07-2026')
+
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih OpsiBALI ABU 1BANDUNG ABU 1BAN_e1d45f'), 
     '24', true)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih OpsiMenunggu PersetujuanDikemb_1812a2'), 
-    '0', true)
+    '3', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/button_Cari'))
 
@@ -37,17 +43,27 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailMC/button_Tindak Lanjut'))
 
+WebUI.click(findTestObject('Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/Page_TindakLanjutPersetujuanMC/button_Lihat Dokumen'))
+
+WebUI.click(findTestObject('Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/Page_TindakLanjutPersetujuanMC/span_Download dokumen popup'))
+
+WebUI.delay(5)
+
+WebUI.click(findTestObject('Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/Page_TindakLanjutPersetujuanMC/button_Tutup'))
+
+WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/button_Lihat Tanggapan'))
+
+WebUI.delay(5)
+
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/select_Select a categorySelesaiSedang Berja_127797'), 
     '0', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/textarea_Catatan_b3-b1-l1-319_0-b2-TextArea_09b8a4'), 
-    'Done ya, data sudah benar')
+    'Okay good job, saya selesaikan ya')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/button_Submit'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutDetailMC/button_Tindak Lanjut'))
-
-WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutPersetujuanMC/button_Lihat Tanggapan'))
 
 WebUI.delay(3)
 

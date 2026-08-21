@@ -7,7 +7,8 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div[2]/div/div/div/div/div/div[2]/div/span/label/input</value>
+         <value>/html/body/div[2]/div/div/div/div/div/div[2]/div/span/label/input&#xd;
+</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +24,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>9adc6540-5531-4a0e-bd5c-8d4e4c6f09ed</webElementGuid>
+      <webElementGuid>8af5bfca-f516-4285-ad01-83cf66299d04</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +32,7 @@
       <name>class</name>
       <type>Main</type>
       <value>upload-box-file drop-zone </value>
-      <webElementGuid>5d9e3d84-d1ed-4caa-b0ec-f777c950ca16</webElementGuid>
+      <webElementGuid>d680ab0c-9373-4a19-af5b-8c9f4b33ac9d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +40,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-b2-b5-b3-dropzone</value>
-      <webElementGuid>f7b229e4-b7b8-4247-82f0-09bab8c86756</webElementGuid>
+      <webElementGuid>32508613-331f-4246-97b3-aa7a631af42d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +48,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file</value>
-      <webElementGuid>3d6aae3b-8f12-4cfb-b52b-04719e9baada</webElementGuid>
+      <webElementGuid>dd9a950c-cd3f-45fc-9a24-bb3e3aecc4a3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +56,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-b2-b5-b3-dropzone&quot;)</value>
-      <webElementGuid>cf0c1607-abd3-48fa-8ae6-eae753d65d85</webElementGuid>
+      <webElementGuid>298147e6-5feb-4cba-9639-1de8a977c60b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-b2-b5-b3-dropzone']</value>
-      <webElementGuid>37bbd229-f134-4f78-84fa-de0c33a3eb02</webElementGuid>
+      <webElementGuid>02f17ef1-60a1-47d2-983b-baa04fe1ed7d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +72,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-b2-b5-$b3']/div[2]/div</value>
-      <webElementGuid>8ed2f89a-781c-414a-a331-f12b7c5529fc</webElementGuid>
+      <webElementGuid>05a2b010-2363-4d00-b85f-891a3aca77d3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +80,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Unggah Dokumen'])[1]/following::div[2]</value>
-      <webElementGuid>cf2522aa-6a25-4302-8b72-88eb75ef163b</webElementGuid>
+      <webElementGuid>45b3826d-95de-4010-b830-a39407dd8f44</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +88,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/div/div/div/div[2]/div</value>
-      <webElementGuid>a40e2dc2-97ac-464b-bd90-c12ee6adce7a</webElementGuid>
+      <webElementGuid>aabe3c56-3bd0-4f2d-a235-6c159665ce99</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,6 +96,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[@id = 'b3-b1-b2-b5-b3-dropzone' and (text() = 'Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file' or . = 'Drag &amp; drop files or BrowseSupported formats : jpg,png,jpeg,docx,pdf,pptx,xlsxSelect file')]</value>
-      <webElementGuid>7e13c250-6c9e-43a8-92b5-686585350247</webElementGuid>
+      <webElementGuid>d970018b-8294-47bd-a176-3e230fa0a034</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

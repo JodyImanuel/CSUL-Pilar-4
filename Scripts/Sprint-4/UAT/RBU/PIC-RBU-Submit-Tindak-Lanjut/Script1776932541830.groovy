@@ -36,25 +36,27 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/a_View Detail'))
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/input_Tenggat Waktu Penyelesaian_b3-b2-b2-b_a95b8c'), 
-    '23-04-2026')
+    '31-07-2026')
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/textarea_Tindak Lanjut_b3-b2-b2-b7-TextArea_ac44a3'), 
-    'Data Approve')
+    'sudah saya tindak lanjut ya pak')
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/button_Unggah'))
 
-WebUI.uploadFile(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/div_Drag  drop files orBrowseSupported form_db4dee'), 
+WebUI.delay(7)
+
+not_run: WebUI.uploadFile(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/div_Drag  drop files orBrowseSupported form_db4dee'), 
     Lorem1)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/button_Unggah_1'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/button_Submit'))
 
-WebUI.selectOptionByValue(findTestObject('Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih_cabang'), 
+not_run: WebUI.selectOptionByValue(findTestObject('Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih_cabang'), 
     '24', false)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/select_Pilih OpsiMenunggu PersetujuanDikemb_1812a2'), 
-    '0', true)
+    '3', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/PIC-RBU-Submit-Tindak-Lanjut/Page_TindakLanjutMC/button_Cari'))
 

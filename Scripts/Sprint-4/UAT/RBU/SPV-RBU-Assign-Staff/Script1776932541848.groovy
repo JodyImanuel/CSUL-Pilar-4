@@ -34,8 +34,8 @@ WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staf
 WebUI.selectOptionByValue(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_cabang'), '24', 
     true)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e'), 
-    '0', true)
+WebUI.selectOptionByValue(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih Status'), 
+    '5', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/button_Cari'))
 
@@ -48,8 +48,8 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-4/RBU/SPV-RB
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/button_Assign_1'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e'), 
-    '1', true)
+WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/select_Pilih Status'), 
+    '6', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-Staff/Page_MonitoringReviewMC/button_Cari'))
 

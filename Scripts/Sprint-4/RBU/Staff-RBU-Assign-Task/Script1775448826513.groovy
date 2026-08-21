@@ -27,7 +27,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task
 
 WebUI.delay(1)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'), 
+WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/select_Pilih Status'), 
     '0', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/button_Cari'))
@@ -39,7 +39,7 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task
 not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/select_Pilih Opsi.SesuaiTidak Sesuai'), 
     '1', true)
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/select_Pilih Opsi.RendahSedangTinggi'), 
+WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/select_Pilih Kategori Temuan'), 
     '0', true)
 
 WebUI.setText(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/textarea_Catatan_b3-b1-b2-b5-TextArea_Catatan'), 
@@ -61,7 +61,7 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Sprint-4/RBU/Staff-
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewDetailMC/button_Submit_1'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/select_Pilih OpsiBaruDalam ProsesMenunggu P_427f57'), 
+WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/select_Pilih Status'), 
     '2', true)
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/Staff-RBU-Assign-Task/Page_MonitoringReviewMC/button_Cari'))

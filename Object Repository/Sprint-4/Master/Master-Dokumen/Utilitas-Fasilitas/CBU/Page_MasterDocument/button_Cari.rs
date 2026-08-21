@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[3]/div[2]/div[2]/button</value>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[1]/div/div/div[3]/div[2]/div[2]/button</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>83c8a8f5-986e-4ff9-9089-46d655bb6020</webElementGuid>
+      <webElementGuid>95f1e889-a4ab-4c72-879b-e04f754a50d7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-rounded btn-limegreen</value>
-      <webElementGuid>c1b7913c-fba1-45f9-abe1-08c1dcfc4988</webElementGuid>
+      <webElementGuid>06539f4c-a345-4500-8436-2134cf11b38a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>2932581a-fcab-4b07-aa59-fe21b508da3f</webElementGuid>
+      <webElementGuid>8d427a00-08f8-4ef8-bd67-874af7b704e0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Cari</value>
-      <webElementGuid>76e1a98f-95fb-4f7d-bdc2-874f185ba842</webElementGuid>
+      <webElementGuid>e58ca353-ef84-4ca2-86cc-effea13c7d1f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-$b1&quot;)/div[@class=&quot;card-filter&quot;]/div[@class=&quot;display-flex align-items-center&quot;]/div[@class=&quot;display-flex justify-content-space-between align-items-center OSInline&quot;]/div[2]/button[@class=&quot;btn btn-rounded btn-limegreen&quot;]</value>
-      <webElementGuid>5c7d4ff3-86ab-42b6-9a38-7773c02991f0</webElementGuid>
+      <webElementGuid>13dc3f8a-ce79-45c8-9d95-1ca1ca1504c3</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//button[@type='button']</value>
-      <webElementGuid>f6716c9d-1392-4ab6-9fea-198d42a9570f</webElementGuid>
+      <webElementGuid>26b35247-d50e-4729-b042-174c7006e27c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-$b1']/div/div[3]/div[2]/div[2]/button</value>
-      <webElementGuid>19208d32-cf59-4d98-9649-483dc872453c</webElementGuid>
+      <webElementGuid>b4c4d1a6-7615-46e2-a22c-ea317bdf5770</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pencarian Berdasarkan :'])[1]/following::button[1]</value>
-      <webElementGuid>7426ad2b-359a-4764-9ab1-c487a98b9e33</webElementGuid>
+      <webElementGuid>a5933db2-8174-4a36-b044-ca067703f508</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Unit Bisnis :'])[1]/following::button[1]</value>
-      <webElementGuid>b9bfe649-5970-4963-8a28-12663cb4ee75</webElementGuid>
+      <webElementGuid>1b508490-9df5-4441-96da-c73e54c44a78</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tambah Dokumen'])[1]/preceding::button[1]</value>
-      <webElementGuid>eaf0d63e-b920-4f75-8c2f-d0bd40c7c4a6</webElementGuid>
+      <webElementGuid>d65515d1-1d44-4b71-ac26-31ad675f37bb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Sub Pilar'])[1]/preceding::button[2]</value>
-      <webElementGuid>8fa74a1f-e9e1-4975-96e9-0d56fe6bd42d</webElementGuid>
+      <webElementGuid>1d1cb489-2d70-45b9-90aa-9daff7314461</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Cari']/parent::*</value>
-      <webElementGuid>0c748e4b-2a89-46cc-8cfc-99234a00144c</webElementGuid>
+      <webElementGuid>4c1c73f1-e237-47f1-8305-3ada48ede9b1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//button</value>
-      <webElementGuid>faff5ee7-b966-4440-b56e-3d58ed7a809c</webElementGuid>
+      <webElementGuid>6344e557-e27a-4b7a-a0f3-504c4dda4ae1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Cari' or . = 'Cari')]</value>
-      <webElementGuid>d81c2700-26f3-4125-90f5-2b5620182dff</webElementGuid>
+      <webElementGuid>bc205c01-9ee7-49eb-b208-597e651fd981</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

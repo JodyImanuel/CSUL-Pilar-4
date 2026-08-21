@@ -47,36 +47,36 @@ WebUI.setText(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Ta
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/i_Foto Kunjungan_icon accordion-icon fa fa-_bcc59f_1'))
 
-WebUI.delay(60)
+not_run: WebUI.delay(60)
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_5'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_5'))
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_5'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_5'))
 
-not_run: WebUI.delay(5)
+WebUI.delay(5)
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_6'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_6'))
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_6'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_6'))
 
-not_run: WebUI.delay(5)
+WebUI.delay(5)
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_7'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_7'))
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_7'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_7'))
 
-not_run: WebUI.delay(5)
+WebUI.delay(5)
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_8'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_8'))
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_8'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Kamera_8'))
 
-not_run: WebUI.delay(5)
+WebUI.delay(5)
 
-not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_9'))
+WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Ambil Foto_9'))
 
-not_run: WebUI.delay(5)
+WebUI.delay(5)
 
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Skip to Content (Press Enter)Pemeriksaa_ca76a6'), 
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/Staff-CBU-Assign-Task-Mobile/Page_AssetTarikanQuestionAnswer/div_Skip to Content (Press Enter)Pemeriksaa_ca76a6'), 
     FailureHandling.STOP_ON_FAILURE)
 

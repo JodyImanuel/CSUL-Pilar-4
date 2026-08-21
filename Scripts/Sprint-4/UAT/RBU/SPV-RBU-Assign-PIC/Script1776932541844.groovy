@@ -25,6 +25,12 @@ WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Pa
 
 WebUI.click(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_Dashboard/a_Mobile Collection'))
 
+WebUI.setText(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/Page_TindakLanjutMC/input_StartDate'), 
+    '23-07-2026')
+
+WebUI.setText(findTestObject('Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/Page_TindakLanjutMC/input__EndDate'), 
+    '23-07-2026')
+
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-4/RBU/SPV-RBU-Assign-PIC/Page_TindakLanjutMC/select_Pilih OpsiBALI ABU 1BANDUNG ABU 1BAN_e1d45f'), 
     '24', true)
 

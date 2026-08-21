@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div[1]/div/div/div[3]/div[2]/div[1]/div[1]/select</value>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div[1]/div/div/div[3]/div[2]/div[1]/div[1]/select</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>13df1c8b-78f6-4b8c-9cd9-9f34f5f8f641</webElementGuid>
+      <webElementGuid>577fb4fd-e133-4da7-a5a5-34fe590932c6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>dropdown-display dropdown</value>
-      <webElementGuid>0c3ac485-f485-4ebc-9449-f9ab78008563</webElementGuid>
+      <webElementGuid>f1967fb9-5c22-44e7-bb97-1e174f337370</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>27065e02-58fa-4288-9d6e-7e6322a16566</webElementGuid>
+      <webElementGuid>e8b50dd5-3687-4ac2-ba8b-00636a95d537</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>id</name>
       <type>Main</type>
       <value>b3-b1-DropdownSearchBy</value>
-      <webElementGuid>e4097c8d-0b00-4882-a40c-6f7e920bd76b</webElementGuid>
+      <webElementGuid>93bc11d9-3268-41e4-9ea4-e7743fa91f1c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Pilih OpsiNama DokumenTipe DokumenSub Tipe Dokumen</value>
-      <webElementGuid>0aedc24a-cf7e-4065-a309-df6007c5a5d2</webElementGuid>
+      <webElementGuid>44d207fb-2ce6-407e-9ff5-d47f4773405e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,15 +63,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-b1-DropdownSearchBy&quot;)</value>
-      <webElementGuid>b429f341-53ab-409a-8fde-53f3dc171fd5</webElementGuid>
+      <webElementGuid>ad579c8a-df3f-45b9-b5b9-50bf09ff5e1e</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='b3-b1-DropdownSearchBy']</value>
-      <webElementGuid>556c5017-1cfe-4487-9424-0f2dbdf67fce</webElementGuid>
+      <webElementGuid>e5ed113a-bc3d-455b-9704-25ae16d2d9cb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-b1-DropdownSearchBy-container']/select</value>
-      <webElementGuid>9aa9efc8-910e-4e6c-a259-cab2c3c2c861</webElementGuid>
+      <webElementGuid>a9d22084-97d0-431e-9c63-8857473d83d6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Pencarian Berdasarkan :'])[1]/following::select[1]</value>
-      <webElementGuid>8d4edfe9-8979-4f00-a1c4-c5d5464b402e</webElementGuid>
+      <webElementGuid>8a53bc55-fc3e-4f36-8f3b-7d4267fce662</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Unit Bisnis :'])[1]/following::select[2]</value>
-      <webElementGuid>0ede0754-ed9a-43cc-b09f-51bd87627fe9</webElementGuid>
+      <webElementGuid>022b0c28-5cf4-4eab-9a5f-a59571192302</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cari'])[1]/preceding::select[1]</value>
-      <webElementGuid>227e4d82-ffef-4b50-86ba-574102dacfe1</webElementGuid>
+      <webElementGuid>175df9bd-2526-4c81-8df8-be75346b225c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tambah Dokumen'])[1]/preceding::select[1]</value>
-      <webElementGuid>886f2e44-0e9b-4e68-9b63-ca9b038ae703</webElementGuid>
+      <webElementGuid>ec5667c2-4089-4f33-88b9-ffd733afde1c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div[2]/div/div/select</value>
-      <webElementGuid>a75939e3-87c3-43aa-82c9-3802f5fbe9a7</webElementGuid>
+      <webElementGuid>bf53b261-4186-437b-b49a-fea57cd09012</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,6 +127,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//select[@id = 'b3-b1-DropdownSearchBy' and (text() = 'Pilih OpsiNama DokumenTipe DokumenSub Tipe Dokumen' or . = 'Pilih OpsiNama DokumenTipe DokumenSub Tipe Dokumen')]</value>
-      <webElementGuid>fd6e9fd2-fa14-4214-9ec8-ce1d427cb638</webElementGuid>
+      <webElementGuid>023d207e-60c8-47db-a973-0717e3832930</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

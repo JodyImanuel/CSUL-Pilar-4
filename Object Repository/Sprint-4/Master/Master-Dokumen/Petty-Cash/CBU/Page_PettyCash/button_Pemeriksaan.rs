@@ -6,12 +6,13 @@
    <elementGuidId>8b450178-3a56-43b4-9a03-4f25b26674b3</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div/div[2]/div/table/tbody/tr[1]/td[7]/div/button</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>button.btn.btn-pemeriksaan</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div/div[2]/div/table/tbody/tr[1]/td[7]/div/button&#xd;
+</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +24,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>b33ccbea-8311-41d7-8679-3024bc8b2780</webElementGuid>
+      <webElementGuid>620e38f8-8ee4-4948-b61e-8ec24dfc624f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +32,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-pemeriksaan</value>
-      <webElementGuid>96c940b6-f282-4ac8-8684-7e2b195f217d</webElementGuid>
+      <webElementGuid>2e92c1ae-882e-41f9-9bda-2d1e1a9a67a5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +40,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>08ffed29-8968-4c9f-b08f-131d7187f3bd</webElementGuid>
+      <webElementGuid>191a0225-bbf3-44f8-8be7-a0311d9e6750</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +48,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Pemeriksaan</value>
-      <webElementGuid>b10bd0cb-2ca2-4e1c-88d5-4b83293d39d7</webElementGuid>
+      <webElementGuid>d37dd117-4dca-4350-9f93-3fd3ed401622</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,15 +56,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;b3-$b3&quot;)/div[2]/div[@class=&quot;margin-top-m overflow-x-scroll&quot;]/table[@class=&quot;table&quot;]/tbody[1]/tr[@class=&quot;table-row&quot;]/td[7]/div[@class=&quot;text-align-center&quot;]/button[@class=&quot;btn btn-pemeriksaan&quot;]</value>
-      <webElementGuid>d08a5bc1-500f-4cf6-85db-2c74b4b8bad3</webElementGuid>
+      <webElementGuid>59ad237e-0931-4880-8366-d08d5572cd5c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='button'])[2]</value>
-      <webElementGuid>3666766a-7265-47d7-91bd-43c4eaa89f63</webElementGuid>
+      <webElementGuid>90731993-0bb8-415d-8fe1-eed5b81c798d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +72,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='b3-$b3']/div[2]/div/table/tbody/tr/td[7]/div/button</value>
-      <webElementGuid>37747e95-6533-489e-9e5f-20f39bd366ce</webElementGuid>
+      <webElementGuid>586d324f-6309-4e88-9ba0-775f2fe6d5f7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +80,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='DALAM PROSES'])[1]/following::button[1]</value>
-      <webElementGuid>eb9b8a52-ae8c-433b-b26b-2c0a1c9d370f</webElementGuid>
+      <webElementGuid>bc9c260f-968c-445c-845c-cce6e8e92818</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +88,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tugas Harian'])[1]/following::button[1]</value>
-      <webElementGuid>6c6f98cd-bc57-4f24-ae2c-411889eacb37</webElementGuid>
+      <webElementGuid>b8a9e652-b799-4759-a220-acea117bc113</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +96,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='CBU/P2.1/02/26/003'])[1]/preceding::button[1]</value>
-      <webElementGuid>67f30263-d2aa-4a7f-93fc-615da1ebb8be</webElementGuid>
+      <webElementGuid>e20ee1d4-219a-4498-8e93-02af2974609a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +104,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[7]/div/button</value>
-      <webElementGuid>24a7ee44-7183-44a2-ad7f-4b28a255b733</webElementGuid>
+      <webElementGuid>0350dab2-9390-4a0b-8d9e-7c8a2185808f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,6 +112,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Pemeriksaan' or . = 'Pemeriksaan')]</value>
-      <webElementGuid>a6634ab4-78d7-4876-8701-4923d02e8d6a</webElementGuid>
+      <webElementGuid>88af3aef-8df4-49e0-93fc-04d97919a9c9</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

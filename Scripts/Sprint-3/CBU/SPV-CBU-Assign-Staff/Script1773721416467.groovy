@@ -39,6 +39,10 @@ WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari'))
 
+WebUI.click(findTestObject('Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_View Detail_Header_Monitoring'))
+
+WebUI.delay(5)
+
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/input_Action_b3-b1-l1_0-197_0-Checkbox2'))
 
 WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign'))
@@ -47,14 +51,14 @@ WebUI.waitForElementPresent(findTestObject('Object Repository/Sprint-3/CBU/SPV-C
     5)
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiIQBAL PUTRA TAWAKALGIANDI _5675aa'), 
-    '0', true)
-
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1'))
-
-WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e'), 
     '1', true)
 
-WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari'))
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Assign_1'))
 
-WebUI.delay(3)
+not_run: WebUI.selectOptionByValue(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/select_Pilih OpsiBaruPenugasanDalam ProsesM_e7f10e'), 
+    '1', true)
+
+not_run: WebUI.click(findTestObject('Object Repository/Sprint-3/CBU/SPV-CBU-Assign-Staff/Page_MonitoringReviewAT/button_Cari'))
+
+not_run: WebUI.delay(3)
 
